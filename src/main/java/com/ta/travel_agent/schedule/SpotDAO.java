@@ -3,6 +3,7 @@ package com.ta.travel_agent.schedule;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
 import com.ta.travel_agent.MyBatis;
+import com.ta.travel_agent.schedule.spot.ScheduleSpotDTO;
 import com.ta.travel_agent.schedule.spot.SpotDTO;
 import org.apache.ibatis.session.SqlSession;
 
@@ -56,8 +57,8 @@ public class SpotDAO {
             params.put("spot_category", req.getParameter("spot_category"));
             params.put("spot_subcategory", req.getParameter("spot_subcategory"));
 
-            List<SpotDTO> spot = ss.selectOne("bo.isSpot", req.getParameter("spot_spotcode"));
-            if (spot.isEmpty()) {
+            SpotDTO spot = ss.selectOne("bo.isSpot", req.getParameter("spot_spotcode"));
+            if (spot != null ) {
                 int rows = ss.insert("bo.addSpot", params);
                 if( rows == 1 ) {
                     System.out.println("spot added successfully");
@@ -86,13 +87,13 @@ public class SpotDAO {
 
             String t_no = req.getParameter("t_no");
 
-            List<SpotDTO> spots = ss.selectList("bo.getSpots", t_no);
+            List<ScheduleSpotDTO> spots = ss.selectList("bo.getSpots", t_no);
 
             System.out.println(spots);
             JsonObject obj = new JsonObject();
             JsonParser parser = new JsonParser();
             ArrayList<String> spots_json = new ArrayList<>();
-            for (SpotDTO spotDTO : spots) {
+            for (ScheduleSpotDTO spotDTO : spots) {
                 spots_json.add(spotDTO.toJSON());
             }
             obj.add("spots", parser.parse(spots_json.toString()));
