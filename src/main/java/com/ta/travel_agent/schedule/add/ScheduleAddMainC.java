@@ -21,7 +21,8 @@ public class ScheduleAddMainC extends HttpServlet {
     }
 
     public void doPost(HttpServletRequest req, HttpServletResponse res) throws IOException, ServletException {
-        ScheduleDAO.addSchedule(req);
+        // ajax 처리 하는게 맞을 듯
+        //        ScheduleDAO.addSchedule(req);
 
         res.sendRedirect("/schedule/add/main");
     }

@@ -1,44 +1,32 @@
-function handleViewPlace(dom) {
-    // detail db에서 가져오기
 
-    const no = $(dom).data("no");
-
-    $.ajax({
-        url: '/spot/detail',
-        data: {
-            spot_no: no
-        }
-    }).done((res) => {
-        console.log(res);
-
-        $('#place').val(res.spot.spot_name);
-        $('#memo').val(res.spot.spot_address);
-
-    }).fail((err) => {
-        console.error("error:", err);
-    })
-}
-
-function addSpot(){
+function addSpot() {
     console.log('data : ', data);
+
+    const s_no = $("#add-spot-btn").data("s_no");
+    if (s_no === "" || s_no === null || s_no === undefined) {
+        console.log("error : no s_no");
+        return;
+    }
 
     $.ajax({
         url: '/spot/add',
         method: 'POST',
         data: {
-            spot_name : data.spot_name,
-            spot_address: data.spot_address,
-            spot_latitude : data.spot_latitude,
-            spot_longitude : data.spot_longitude,
-            spot_spotcode: data.spot_spotcode,
-            spot_phone : data.spot_phone,
-            spot_postal : data.spot_postal,
-            spot_category: data.spot_category,
-            spot_subcategory: data.spot_subcategory
+            s_no: s_no,
+            spot_name: data.spot_name ?? "",
+            spot_address: data.spot_address ?? "",
+            spot_latitude: data.spot_latitude ?? "",
+            spot_longitude: data.spot_longitude ?? "",
+            spot_spotcode: data.spot_spotcode ?? "",
+            spot_phone: data.spot_phone ?? "",
+            spot_postal: data.spot_postal ?? "",
+            spot_category: data.spot_category ?? "",
+            spot_subcategory: data.spot_subcategory ?? ""
         }
     }).done((res) => {
         console.log(res);
 
+        getSpots();
     }).fail((err) => {
         console.error("error:", err);
     })

@@ -16,7 +16,7 @@
     </div>
     <div>
         <button onclick="location.href='/schedule/list/others'">다른 회원 일정 찾아보기</button>
-        <button>내 일정 수정 및 삭제</button>
+        <button onclick="location.href='/schedule/list/edit'">내 일정 수정 및 삭제</button>
     </div>
 </div>
 
