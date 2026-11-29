@@ -5,8 +5,31 @@
 <mapper namespace="bo">
 
     <!-- 일정 추가 -->
-    <insert id="addTravel">
+    <!-- 초기 일정 추가 -->
+    <insert id="initTravel">
+        insert into travel values(travel_seq.nextval, #{r_no}, #{u_id}, #{title}, null, #{startDate}, #{endDate}, sysdate, sysdate)
+    </insert>
 
+    <insert id="initSchedule">
+        insert into schedule values(schedule_seq.nextval, travel_seq.currval, #{startDate}, 1)
+    </insert>
+
+    <select id="getTravelSeqNumber" resultType="java.lang.Integer">
+        select travel_seq.currval from dual
+    </select>
+
+    <select id="getScheduleNumber" resultType="java.lang.Integer">
+        select s_no from schedule where s_t_no = #{t_no}
+    </select>
+
+    <!-- 추후 일정 추가 -->
+    <insert id="addSchedule">
+        insert into schedule values(schedule_seq.nextval, #{t_no}, #{date}, #{day})
+    </insert>
+
+    <!-- addSpot 이후 전제 -->
+    <insert id="addSchedulePlace">
+        insert into schedule_place values(schedule_place_seq.nextval, #{s_no}, #{spot_no}, #{visit_order}, 0)
     </insert>
 
     <!-- 일정 조회 -->
@@ -32,6 +55,7 @@
         where s_p_s_no = s_no
         AND S_P_SPOT_NO = spot_no
         AND s_t_no = #{travel_no}
+        ORDER BY S_day, s_p_visit_order
     </select>
 
     <!-- 장소 조회 spot api관련 -->
@@ -46,6 +70,10 @@
     <insert id="addSpot">
         insert into spot values(spot_seq.nextval, #{spot_name}, #{spot_address}, #{spot_latitude}, #{spot_longitude}, #{spot_spotcode}, #{spot_phone}, #{spot_postal}, #{spot_category}, #{spot_subcategory})
     </insert>
+
+    <select id="getScheduleVisitOrder" resultType="java.lang.Integer">
+        select count(*) from schedule_place where s_p_s_no = #{s_no}
+    </select>
 
     <select id="getSpots" resultType="com.ta.travel_agent.schedule.spot.ScheduleSpotDTO">
         select *

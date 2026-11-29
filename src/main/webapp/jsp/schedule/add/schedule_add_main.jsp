@@ -12,26 +12,26 @@
 <body>
 
 <div style="display: flex; flex-direction: row; width: 100%; margin-top : 20px">
-    <div style="display:flex; flex-direction: column; justify-content:center; align-items:center; gap:16px;min-width: 50%;">
-        <div class="route-container">
-            <button class="route-point start" id="dep">
-                <span class="point-icon">S</span>
-                <span>출발지</span>
-            </button>
+    <div style="display:flex; flex-direction: column; justify-content:center; align-items:center; gap:16px;min-width: 50%;" id="all-spot-list">
+<%--        <div class="route-container">--%>
+<%--            <button class="route-point start" id="dep">--%>
+<%--                <span class="point-icon">S</span>--%>
+<%--                <span>출발지</span>--%>
+<%--            </button>--%>
 
-            <div id="spot-list">
+<%--            <div id="spot-list">--%>
 
-            </div>
+<%--            </div>--%>
 
-            <button class="add-spot">+</button>
+<%--            <button class="add-spot">+</button>--%>
 
-            <div class="route-line"></div>
+<%--            <div class="route-line"></div>--%>
 
-            <button class="route-point end" id="dest">
-                <span class="point-icon">E</span>
-                <span>도착지</span>
-            </button>
-        </div>
+<%--            <button class="route-point end" id="dest">--%>
+<%--                <span class="point-icon">E</span>--%>
+<%--                <span>도착지</span>--%>
+<%--            </button>--%>
+<%--        </div>--%>
     </div>
 
     <div style="display:flex; flex-direction:column; align-items:center; justify-content:center;  min-width: 50%;">
@@ -60,12 +60,13 @@
         <textarea id="memo"></textarea>
 
         <div style="display: flex; align-items: center; justify-content: center; gap: 16px">
-            <button onclick="addSpot()">등록</button>
+            <button id="add-spot-btn" data-s_no="" onclick="addSpot()">등록</button>
             <button>취소</button>
         </div>
     </div>
 </div>
 </body>
 <script src="/js/schedule/google_map.js"></script>
+<script src="/js/schedule/schedule_get_spots.js"></script>
 <script src="/js/schedule/schedule_add_main.js"></script>
 </html>

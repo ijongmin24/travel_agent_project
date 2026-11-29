@@ -21,8 +21,11 @@ public class ScheduleAddPreC extends HttpServlet {
     }
 
     public void doPost(HttpServletRequest req, HttpServletResponse res) throws IOException, ServletException {
-        ScheduleDAO.addSchedule(req);
+        req.setCharacterEncoding("UTF-8");
 
-        res.sendRedirect("/schedule/add/main?travel_no=1");
+        int t_no = ScheduleDAO.initTravel(req);
+        String r_no = req.getParameter("r_no");
+
+        res.sendRedirect("/schedule/add/main?t_no=" + t_no + "&r_no=" + r_no);
     }
 }

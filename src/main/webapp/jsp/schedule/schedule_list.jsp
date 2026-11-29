@@ -21,7 +21,7 @@
             <div>수정한 날짜</div>
         </div>
         <c:forEach items="${travels}" var="t">
-            <div class="board" style="display: flex; gap: 20px;">
+            <div class="board" style="display: flex; gap: 20px;" onclick="location.href='/schedule/detail?t_no='+${t.t_no}">
                 <div>${t.r_name}</div>
                 <div>${t.t_title}</div>
                 <div>${t.t_start_date}</div>

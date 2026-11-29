@@ -14,10 +14,10 @@ import java.io.IOException;
 public class SpotListC extends HttpServlet {
 
     public void doGet(HttpServletRequest req, HttpServletResponse res) throws IOException, ServletException {
-        JsonObject obj = SpotDAO.getSpots(req, res);
+        JsonObject json = SpotDAO.getSpots(req, res);
 
         res.setContentType("application/json; charset=UTF-8");
-        res.getWriter().println(obj);
+        res.getWriter().println(json);
     }
 
     public void doPost(HttpServletRequest req, HttpServletResponse res) throws IOException, ServletException {
