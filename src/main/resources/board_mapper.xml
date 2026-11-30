@@ -154,9 +154,18 @@
         b_region_no,
         b_cg_no
         FROM board
-        WHERE b_no = #{b_no}
+        WHERE b_no = #{b_no}    q
         AND b_status = 'Y'
     </select>
+
+    <!-- 댓글 수정 -->
+    <update id="editComment">
+        UPDATE comments
+        SET
+        c_content = #{c_content},
+        c_updated_date = SYSDATE
+        WHERE c_no = #{c_no}
+    </update>
 </mapper>
 
 

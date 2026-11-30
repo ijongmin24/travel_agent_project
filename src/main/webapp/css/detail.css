@@ -437,3 +437,18 @@
     gap: 8px;
     margin-top: 12px;
 }
+
+.editCommentContent {
+    display: block;
+    width: 100%;
+    min-height: 100px;
+    padding: 13px;
+    box-sizing: border-box;
+    border: 1px solid #d9dee7;
+    border-radius: 5px;
+    background-color: #fff;
+    font-size: 14px;
+    line-height: 1.6;
+    resize: vertical;
+    outline: none;
+}

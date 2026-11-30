@@ -361,11 +361,6 @@ public class BoardDAO {
             ss = MyBatis.connect();
 
             BoardDTO boards = new BoardDTO();
-            System.out.println("b_no = " + request.getParameter("b_no"));
-            System.out.println("b_title = " + request.getParameter("b_title"));
-            System.out.println("b_content = " + request.getParameter("b_content"));
-            System.out.println("b_region_no = " + request.getParameter("b_region_no"));
-            System.out.println("b_cg_no = " + request.getParameter("b_cg_no"));
 
             boards.setB_no(Integer.parseInt(request.getParameter("b_no")));
             boards.setB_title(request.getParameter("b_title"));
@@ -389,6 +384,37 @@ public class BoardDAO {
                 ss.close();
             }
         }
+    }
+
+    public static void editComment(HttpServletRequest request, HttpServletResponse response) {
+        SqlSession ss = null;
+
+        try {
+            ss = MyBatis.connect();
+
+            String c_no = request.getParameter("c_no");
+            String c_content = request.getParameter("c_content");
+
+            Map<String, String> params = new HashMap<>();
+            params.put("c_no", c_no);
+            params.put("c_content", c_content);
+
+            if (ss.update("jmqqq.editComment", params) == 1) {
+                ss.commit();
+                response.setContentType("text/plain;charset=UTF-8");
+                response.getWriter().print("success");
+            } else {
+                ss.rollback();
+                response.getWriter().print("fail");
+            }
+
+        } catch (Exception e) {
+            throw new RuntimeException(e);
+        } finally {
+            ss.close();
+        }
+
+
     }
 }
 

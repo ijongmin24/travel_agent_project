@@ -49,12 +49,19 @@ $(function () {
                 
                 <div class="comment_content">
                      ${comments.c_content}
+                     <div class="reply-edit-btn">
                     <button type="button"
                              class="deleteCommentBtn"
                              data-no="${comments.c_no}"
                              data-b_no="${no}">
                             삭제
                      </button>
+                     <button type="button"
+                            class="editCommentBtn"
+                            data-no="${comments.c_no}">
+                            수정
+                     </button>
+                     </div>
                 </div>
                 
                 <div class="comment_info">
@@ -267,5 +274,109 @@ $(function () {
             alert("삭제 요청 중 오류가 발생했습니다.");
         });
 
+    });
+    // 댓글 및 답글 수정
+    $(document).on("click", ".editCommentBtn", function () {
+
+        let button = $(this);
+
+        let commentItem = button.closest(".comment_item");
+        let replyItem = button.closest(".reply_item");
+
+        let target = replyItem.length > 0 ? replyItem : commentItem;
+
+        let contentBox = target.children(".comment_content");
+
+        // 기존 댓글 내용 가져오기
+        let oldContent = contentBox.clone()
+            .children()
+            .remove()
+            .end()
+            .text()
+            .trim();
+
+        let no = button.data("no");
+
+        let html = `
+        <textarea class="editCommentContent">${oldContent}</textarea>
+
+         <div class="reply-edit-btn">
+        <button type="button" class="editSubmitBtn" data-no="${no}">
+            수정 완료
+        </button>
+
+        <button type="button" class="editCancelBtn">
+            취소
+        </button>
+        </div>`
+        ;
+
+        contentBox.html(html);
+    });
+    // 수정 취소
+    $(document).on("click", ".editCancelBtn", function () {
+        location.reload();
+
+    });
+
+// 수정 완료 버튼
+    $(document).on("click", ".editSubmitBtn", function () {
+
+        let no = $(this).data("no");
+        let contentBox = $(this).closest(".comment_content");
+        let content = contentBox.find(".editCommentContent").val().trim();
+
+        if (content === "") {
+            alert("댓글 내용을 입력해주세요.");
+            return;
+        }
+
+        $.ajax({
+            url: "/board/detail",
+            method: "POST",
+            data: {
+                action: "editComment" ,
+                c_no: no,
+                c_content: content
+            }
+        }).done(function (result) {
+
+            if (result.trim() === "success") {
+
+                let b_no = $("#c_content").data("no");
+
+                contentBox.empty();
+
+                contentBox.append(document.createTextNode(content));
+
+                let buttonBox = $("<div>").addClass("reply-edit-btn");
+
+                // 수정 버튼
+                $("<button>", {
+                    type: "button",
+                    class: "editCommentBtn",
+                    text: "수정"
+                }).attr("data-no", no)
+                    .appendTo(buttonBox);
+
+                // 삭제 버튼
+                $("<button>", {
+                    type: "button",
+                    class: "deleteCommentBtn",
+                    text: "삭제"
+                }).attr("data-no", no)
+                    .attr("data-b_no", b_no)
+                    .appendTo(buttonBox);
+
+                // 버튼 영역을 댓글 내용에 추가
+                contentBox.append(buttonBox);
+
+            } else {
+                alert("수정에 실패했습니다.");
+            }
+
+        }).fail(function () {
+            alert("수정 요청 중 오류가 발생했습니다.");
+        });
     });
 });
