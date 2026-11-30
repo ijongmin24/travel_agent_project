@@ -50,14 +50,6 @@ select * from BIG_AREA;
 
 update BIG_AREA
 set BA_IMG = ''
-where ba_r_no=11;
-
-update BIG_AREA
-set BA_IMG = ''
-where ba_r_no=12;
-
-update BIG_AREA
-set BA_IMG = ''
 where ba_r_no=13;
 
 update BIG_AREA
