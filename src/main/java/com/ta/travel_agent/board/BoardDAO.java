@@ -315,6 +315,12 @@ public class BoardDAO {
 
         request.setAttribute("currentPage", pageNum);
         int total = boards.size();
+
+        if (total == 0) {
+            request.setAttribute("totalPage", 1);
+            request.setAttribute("boards", new ArrayList<BoardDTO>());
+            return;
+        }
         int cnt = 5;
 
         int totalPage = (int)Math.ceil((double)total / cnt);
