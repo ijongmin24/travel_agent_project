@@ -72,7 +72,7 @@
                         "location.href='/board?p=${currentPage-1}'">이전</button>
             </c:when>
             <c:otherwise>
-                <button class="board-btn pn shake" type="button">이전</button>
+                <button class="board-btn pn shake" type="button" disabled>이전</button>
             </c:otherwise>
         </c:choose>
         <c:choose>
@@ -81,7 +81,7 @@
                 "location.href='/board?p=${currentPage + 1}'">다음</button>
             </c:when>
             <c:otherwise>
-                <button class="board-btn pn shake" type="button">다음</button>
+                <button class="board-btn pn shake" type="button" disabled>다음</button>
             </c:otherwise>
         </c:choose>
     </div>

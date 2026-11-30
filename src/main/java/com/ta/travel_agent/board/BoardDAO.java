@@ -45,6 +45,7 @@ public class BoardDAO {
         }
     }
 
+
     public static int add(HttpServletRequest request) {
         SqlSession ss = null;
 
@@ -178,6 +179,14 @@ public class BoardDAO {
             List<BoardDTO> boards = ss.selectList("jmqqq.detailBoard", b_no);
             request.setAttribute("boards",boards);
 
+            // 지역 목록 조회
+            List<RegionDTO> regions = ss.selectList("jmqqq.getRegion");
+            request.setAttribute("regions", regions);
+
+            // 카테고리 목록 조회
+            List<CategoryDTO> categories = ss.selectList("jmqqq.getCategory");
+            request.setAttribute("categories", categories);
+
             List<BoardImgDTO> images = ss.selectList("jmqqq.getImages", b_no);
 
 
@@ -254,7 +263,7 @@ public class BoardDAO {
         }
     }
 
-    public static void update(HttpServletRequest request) {
+    public static void deleteBoard(HttpServletRequest request) {
         SqlSession ss = null;
 
         try {
@@ -262,7 +271,7 @@ public class BoardDAO {
 
             int b_no = Integer.parseInt(request.getParameter("b_no"));
 
-            ss.update("jmqqq.updateBoard", b_no);
+            ss.update("jmqqq.deleteBoard", b_no);
 
             ss.commit();
 
@@ -275,7 +284,7 @@ public class BoardDAO {
         }
     }
 
-    public static int updateComment(HttpServletRequest request) {
+    public static int deleteComment(HttpServletRequest request) {
         SqlSession ss = null;
 
         try {
@@ -283,7 +292,7 @@ public class BoardDAO {
 
             int c_no = Integer.parseInt(request.getParameter("c_no"));
 
-            int result = ss.update("jmqqq.updateComment", c_no);
+            int result = ss.update("jmqqq.deleteComment", c_no);
 
             ss.commit();
 
@@ -325,6 +334,16 @@ public class BoardDAO {
 
         int totalPage = (int)Math.ceil((double)total / cnt);
         request.setAttribute("totalPage", totalPage);
+        if (totalPage == 0) {
+            totalPage = 1;
+        }
+        if (pageNum > totalPage) {
+            pageNum = totalPage;
+        }
+        if (pageNum < 1) {
+            pageNum = 1;
+        }
+
         int start = total - (cnt * (pageNum - 1));
         int end = (pageNum == totalPage) ? -1 : start - (cnt + 1);
 
@@ -333,6 +352,43 @@ public class BoardDAO {
             items.add((boards.get(i)));
         }
         request.setAttribute("boards", items);
+    }
+
+    public static void editBoard(HttpServletRequest request) {
+        SqlSession ss = null;
+
+        try {
+            ss = MyBatis.connect();
+
+            BoardDTO boards = new BoardDTO();
+            System.out.println("b_no = " + request.getParameter("b_no"));
+            System.out.println("b_title = " + request.getParameter("b_title"));
+            System.out.println("b_content = " + request.getParameter("b_content"));
+            System.out.println("b_region_no = " + request.getParameter("b_region_no"));
+            System.out.println("b_cg_no = " + request.getParameter("b_cg_no"));
+
+            boards.setB_no(Integer.parseInt(request.getParameter("b_no")));
+            boards.setB_title(request.getParameter("b_title"));
+            boards.setB_content(request.getParameter("b_content"));
+            boards.setB_region_no(Integer.parseInt(request.getParameter("b_region_no")));
+            boards.setB_cg_no(Integer.parseInt(request.getParameter("b_cg_no")));
+
+            int result = ss.update("jmqqq.editBoard", boards);
+
+            if (result == 1) {
+                request.setAttribute("boards", "success");
+            } else  {
+                request.setAttribute("boards", "fail");
+            }
+
+            ss.commit();
+        } catch (Exception e) {
+            e.printStackTrace();
+        } finally {
+            if (ss != null) {
+                ss.close();
+            }
+        }
     }
 }
 

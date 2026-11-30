@@ -11,6 +11,7 @@ import java.io.IOException;
 public class MainC extends HttpServlet {
 
     public void doGet(HttpServletRequest request, HttpServletResponse response) throws IOException, ServletException {
+//       페이징
         String p = request.getParameter("p");
 
         int pageNum = 1;

@@ -4,10 +4,11 @@
         "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
 <mapper namespace="jmqqq">
 
+<!--    지역 선택 -->
     <select id="getRegion" resultType="com.ta.travel_agent.board.RegionDTO">
         select * from region
     </select>
-
+<!--주제 선택 -->
     <select id="getCategory" resultType="com.ta.travel_agent.board.CategoryDTO">
         select * from category
     </select>
@@ -17,6 +18,7 @@
         SELECT board_seq.nextval FROM dual
     </select>
 
+<!--    게시글 추가 -->
     <insert id="addBoard" >
         insert into board values (#{b_no}, #{b_title}, #{b_content}, #{b_view},
         sysdate, sysdate, #{b_status}, #{b_u_id},
@@ -57,6 +59,7 @@
         ORDER BY b_created_date DESC
     </select>
 
+<!--    게시글 조회 -->
     <select id="detailBoard" resultType="com.ta.travel_agent.board.BoardDTO">
         select *
         from board, region, category
@@ -66,6 +69,7 @@
               b_status = 'Y'
     </select>
 
+<!--    댓글 -->
     <insert id="addComment" >
         insert into COMMENTS
         values (comments_seq.nextval,#{c_content}, sysdate,
@@ -73,6 +77,7 @@
         #{c_u_id})
     </insert>
 
+<!--    -->
     <select id="selectComment" resultType="com.ta.travel_agent.board.CommentsDTO">
         select *
         from comments
@@ -82,6 +87,7 @@
         ORDER BY c_created_date DESC, c_no DESC
     </select>
 
+<!--    대댓글 -->
     <insert id="addReply">
         insert into COMMENTS
         values (comments_seq.nextval,#{c_content}, sysdate,
@@ -89,6 +95,7 @@
         #{c_u_id})
     </insert>
 
+<!--    대댓글 -->
     <select id="replyComment" resultType="com.ta.travel_agent.board.CommentsDTO">
         select *
         from comments
@@ -97,6 +104,7 @@
         order by c_created_date ASC
     </select>
 
+<!--    이미지 삽입-->
     <insert id="addImage">
         insert into image
         values (image_seq.nextval, #{i_b_no},
@@ -110,18 +118,45 @@
         ORDER BY i_sequence
     </select>
 
-    <update id="updateBoard">
+<!--    게시글 삭제 -->
+    <update id="deleteBoard">
         update board
         set b_status = 'N'
         WHERE b_no = #{b_no}
     </update>
 
-    <update id="updateComment">
+<!--   댓글 삭제 -->
+    <update id="deleteComment">
         update comments
         set c_status = 'N'
         where c_no = #{c_no}
     </update>
 
+<!--    게시글 수정 -->
+    <update id="editBoard" >
+        UPDATE board
+        SET
+        b_title = #{b_title},
+        b_content = #{b_content},
+        b_region_no = #{b_region_no},
+        b_cg_no = #{b_cg_no},
+        b_updated_date = SYSDATE
+        WHERE b_no = #{b_no}
+    </update>
+
+    <!-- 수정할 게시글 조회 -->
+    <select id="getBoardDetail"
+            resultType="com.ta.travel_agent.board.BoardDTO">
+        SELECT
+        b_no,
+        b_title,
+        b_content,
+        b_region_no,
+        b_cg_no
+        FROM board
+        WHERE b_no = #{b_no}
+        AND b_status = 'Y'
+    </select>
 </mapper>
 
 

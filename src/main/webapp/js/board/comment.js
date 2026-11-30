@@ -48,7 +48,13 @@ $(function () {
                 </div>
                 
                 <div class="comment_content">
-                    ${comments.c_content}
+                     ${comments.c_content}
+                    <button type="button"
+                             class="deleteCommentBtn"
+                             data-no="${comments.c_no}"
+                             data-b_no="${no}">
+                            삭제
+                     </button>
                 </div>
                 
                 <div class="comment_info">
@@ -230,7 +236,7 @@ $(function () {
         let button = $(this);
 
         $.ajax({
-            url: "/board/update",
+            url: "/board/delete",
             method: "POST",
             data: {
                 b_no: b_no,
