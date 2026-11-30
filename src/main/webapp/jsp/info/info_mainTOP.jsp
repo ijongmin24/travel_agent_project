@@ -114,10 +114,10 @@
     <div class="main-right">
         <span style="color: #263B50"><h1>어떤걸 보시겠어요?</h1></span>
         <div>
-            <button onclick="location.href='/info/product?r_no=1'">지역 특산품 소개</button>
+            <button onclick="location.href='/info/product?r_no=${param.r_no}'">지역 특산품 소개</button>
         </div>
         <div>
-            <button onclick="location.href='/info/area?r_no=1'">지역별 소도시 소개</button>
+            <button onclick="location.href='/info/area?r_no=${param.r_no}'">지역별 소도시 소개</button>
         </div>
         <div>
             <button onclick="location.href='/info/restaurant?r_no=1'">지역 맛집 소개</button>
