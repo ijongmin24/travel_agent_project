@@ -14,7 +14,7 @@ import java.io.IOException;
 public class SpotListC extends HttpServlet {
 
     public void doGet(HttpServletRequest req, HttpServletResponse res) throws IOException, ServletException {
-        JsonObject json = SpotDAO.getSpots(req, res);
+        String json = SpotDAO.getSpots(req, res);
 
         res.setContentType("application/json; charset=UTF-8");
         res.getWriter().println(json);
