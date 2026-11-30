@@ -4,6 +4,7 @@ import com.google.gson.Gson;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
 import com.ta.travel_agent.MyBatis;
+import com.ta.travel_agent.schedule.spot.ScheduleDTO;
 import com.ta.travel_agent.schedule.spot.ScheduleSpotDTO;
 import com.ta.travel_agent.schedule.spot.SpotDTO;
 import org.apache.ibatis.session.SqlSession;
@@ -91,7 +92,7 @@ public class SpotDAO {
 
     }
 
-    public static JsonObject getSpots(HttpServletRequest req, HttpServletResponse res) {
+    public static String getSpots(HttpServletRequest req, HttpServletResponse res) {
         SqlSession ss = null;
 
         try {
@@ -99,23 +100,73 @@ public class SpotDAO {
 
             String t_no = req.getParameter("t_no");
 
-            List<ScheduleSpotDTO> spots = ss.selectList("bo.getSpots", t_no);
-            List <Integer> s_no_list = ss.selectList("bo.getScheduleNumber", t_no);
-
-            ArrayList<String> spots_json = new ArrayList<>();
-            for( ScheduleSpotDTO spot : spots){
-                spots_json.add(spot.toJSON());
+            List<ScheduleDTO> schedules = ss.selectList("bo.getSchedule", t_no);
+            for( ScheduleDTO schedule : schedules ){
+                int s_no = schedule.getS_no();
+                List<SpotDTO> spotList = ss.selectList("bo.getSpotsFromSchedule", s_no);
+                schedule.setSpotList(spotList);
             }
+            List<Integer> s_no_list = ss.selectList("bo.getScheduleNumber", t_no);
 
-            JsonObject obj = new JsonObject();
-            JsonParser jsonParser = new JsonParser();
-            obj.add("spots", jsonParser.parse(spots_json.toString()) );
+            String isMoreDay = ss.selectOne("bo.isMoreDay", t_no);
+
+            Map<String, Object> result = new HashMap<>();
+
+            result.put("spots", schedules);
 
             if(s_no_list.size() == 1){
-                obj.addProperty("s_no", s_no_list.get(0) );
+                result.put("s_no", s_no_list.get(0));
+            }
+            result.put("t_no", Integer.parseInt(t_no));
+            result.put("isMoreDay", isMoreDay);
+
+            String json = new Gson().toJson(result);
+
+            return json;
+        } catch (Exception e) {
+            e.printStackTrace();
+        } finally {
+            ss.close();
+        }
+        return null;
+    }
+
+    public static String addDay(HttpServletRequest req, HttpServletResponse res) {
+        SqlSession ss = null;
+
+        try {
+            ss = MyBatis.connect();
+
+            String t_no = req.getParameter("t_no");
+
+            ScheduleDTO lastSchedule = ss.selectOne("bo.getLastDay", t_no);
+            Date lastDate = lastSchedule.getDate();
+            int lastDay = lastSchedule.getS_day();
+            Calendar cal = Calendar.getInstance();
+            cal.setTime(lastDate);
+            cal.add(Calendar.DATE, 1);
+
+            Date newDate = cal.getTime();
+            int newDay = lastDay+1;
+
+            Map<String, Object> params = new HashMap<>();
+            params.put("t_no", t_no);
+            params.put("date", newDate);
+            params.put("day", newDay);
+
+            int row = ss.insert("bo.addDay", params);
+            if( row == 1 ){
+                System.out.println("add schedule successfully");
+                ss.commit();
             }
 
-            return obj;
+            Map<String, Object> result = new HashMap<>();
+
+//            result.put("spots", schedules);
+
+            String json = new Gson().toJson(result);
+
+            return json;
         } catch (Exception e) {
             e.printStackTrace();
         } finally {

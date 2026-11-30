@@ -7,6 +7,7 @@
     <script src="https://code.jquery.com/jquery-3.8.0.js"
             integrity="sha256-/kBJEgNvXFuC0vfFREdzfv7vyPT1es3X+YuHXzwOmtA=" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="/css/schedule/schedule_spot.css">
+    <script src="/js/date_share.js"></script>
     <script src="/js/debounce.js"></script>
 </head>
 <body>

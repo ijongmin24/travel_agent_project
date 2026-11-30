@@ -1,17 +1,25 @@
-function initPlace(spot){
+let INIT_PLACE_BOOL = false;
+
+function initPlace(spot) {
     if (
         window.location.pathname.includes("schedule/detail") ||
-        (window.location.pathname.includes("schedule/add/main") && url.searchParams.get("r_no") === null )
+        (window.location.pathname.includes("schedule/add/main") && url.searchParams.get("r_no") === null)
     ) {
+        if(INIT_PLACE_BOOL){
+            return;
+        }
+        console.log("initPlace", spot.spot_latitude, spot.spot_longitude);
         // detail 페이지와 add/main에서 r_no 없을 때 실행
         map.setCenter({
             lat: spot.spot_latitude,
             lng: spot.spot_longitude
         });
+        map.setZoom(16);
+        INIT_PLACE_BOOL = true;
     }
 }
 
-function renderAddSpot(s_no){
+function renderAddSpot(s_no) {
     if (!window.location.pathname.includes("schedule/detail")) {
         return `<button class="add-spot" data-s_no="${s_no}">+</button>`
     }
@@ -93,50 +101,69 @@ function getSpots() {
 
         console.log("getSpots", res)
 
-        if (res.spots.length > 0) {
-            const grouped = res.spots.reduce((acc, curr) => {
-                (acc[curr.s_no] ??= []).push(curr);
-                return acc;
-            }, {});
+        res.spots.forEach((v) => {
+            let first_spot;
+            let last_spot;
+            if (v.spotList.length >= 2) {
+                first_spot = v.spotList[0].spot_name;
+                last_spot = v.spotList[v.spotList.length - 1].spot_name;
+            } else {
+                first_spot = "없음";
+                last_spot = "없음";
+            }
 
-            initPlace(res.spots[0]);
 
-            Object.entries(grouped).forEach(([k, v]) => {
-                let first_spot = v[0];
-                let last_spot = v[v.length - 1];
-
-                all_spot_list.append(`
+            all_spot_list.append(`
                     <div class="route-container">
+                    <div>day ${v.s_day} ${formatDate(v.s_date)}</div>
                     <button class="route-point start" id="dep">
                         <span class="point-icon">S</span>
-                        <span>${first_spot.spot_name} → ${last_spot.spot_name}</span>
+                        <span>${first_spot} → ${last_spot}</span>
                     </button>
         
                     <div class="spot-list">
-                        ${renderSpot(v)}
+                        ${renderSpot(v.spotList)}
                     </div>
         
-                    ${renderAddSpot(k)}
+                    ${renderAddSpot(v.s_no)}
         
                     <div class="route-line"></div>
         
                     <button class="route-point end" id="dest">
                         <span class="point-icon">E</span>
-                        <span>${last_spot.spot_name} → ${first_spot.spot_name}</span>
+                        <span>${last_spot} → ${first_spot}</span>
                     </button>
                 </div>
                 `);
-            })
-        } else {
-            all_spot_list.append(`
-                <div class="route-container">
-                    <button class="add-spot" data-s_no="${res.s_no}">+</button>
-                </div>
-            `);
-        }
+        })
 
         addEventSpotList();
 
+        let isMoreDay = Number(res.isMoreDay);
+        if (isMoreDay && !window.location.pathname.includes("schedule/detail")) {
+            all_spot_list.append(`
+                <button class="add-day-btn" onclick="addDay()">+</button>
+            `);
+        }
+
+        initPlace(res.spots[0].spotList[0])
+
+    }).fail((err) => {
+        console.error("error:", err);
+    })
+}
+
+function addDay() {
+    let t_no = url.searchParams.get("t_no");
+
+    $.ajax({
+        url: '/schedule/add/day',
+        method: "post",
+        data: {
+            t_no: t_no
+        }
+    }).done((res) => {
+        getSpots();
     }).fail((err) => {
         console.error("error:", err);
     })
@@ -144,8 +171,8 @@ function getSpots() {
 
 function addEventSpotList() {
     if (document.querySelector(".spot-list")) {
-        document.querySelector(".spot-list")
-            .addEventListener("click", (e) => {
+        document.querySelectorAll(".spot-list").forEach((btn) => {
+            btn.addEventListener("click", (e) => {
 
                 const spot = e.target.closest(".spot-item");
 
@@ -153,26 +180,35 @@ function addEventSpotList() {
 
                 document.querySelectorAll(".spot-item")
                     .forEach(item => item.classList.remove("active"));
+                document.querySelectorAll(".add-spot")
+                    .forEach(item => item.classList.remove("active"));
 
                 spot.classList.add("active");
 
                 handleViewPlace(spot);
             });
+        })
     }
 
-    if (document.querySelector(".add-spot")) {
-        document.querySelector(".add-spot")
-            .addEventListener("click", (e) => {
+    if (document.querySelectorAll(".add-spot")) {
+        document.querySelectorAll(".add-spot").forEach(btn => {
+            btn.addEventListener("click", (e) => {
 
                 console.log($(e.currentTarget).data("s_no"));
 
                 document.querySelectorAll(".spot-item")
                     .forEach(item => item.classList.remove("active"));
+                document.querySelectorAll(".add-spot")
+                    .forEach(item => item.classList.remove("active"));
+
+                const btn = e.target.closest(".add-spot");
+                btn.classList.add("active");
 
                 $("#place").val("");
                 $("#memo").val("");
                 $("#add-spot-btn").data("s_no", $(e.currentTarget).data("s_no"));
             })
+        })
     }
 }
 
