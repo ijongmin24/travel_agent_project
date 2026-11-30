@@ -47,8 +47,83 @@ insert into BIG_AREA values (BIG_AREA_SEQ.nextval,46,'가고시마','가고시�
 insert into BIG_AREA values (BIG_AREA_SEQ.nextval,47,'오키나와','오키나와','오키나와');
 
 select * from BIG_AREA;
-select * from REGION;
 
 update BIG_AREA
-set BA_IMG = 'https://search.pstatic.net/common/?src=http%3A%2F%2Fcafefiles.naver.net%2FMjAyMDAzMDZfMjUx%2FMDAxNTgzNDI1MDQ1NjI0.zADmgCbz0fWa6PDba-iFJMPBylcvgp9NKfhcvHRYuaIg.u0g81G_MebwyaXWmih3j7ObVd5sNlvlhrvwcNozwy30g.JPEG%2F20170123_105947.jpg&type=sc960_832'
-where ba_r_no=1;
+set BA_IMG = ''
+where ba_r_no=11;
+
+update BIG_AREA
+set BA_IMG = ''
+where ba_r_no=12;
+
+update BIG_AREA
+set BA_IMG = ''
+where ba_r_no=13;
+
+update BIG_AREA
+set BA_IMG = ''
+where ba_r_no=14;
+
+update BIG_AREA
+set BA_IMG = ''
+where ba_r_no=15;
+
+update BIG_AREA
+set BA_IMG = ''
+where ba_r_no=16;
+
+update BIG_AREA
+set BA_IMG = ''
+where ba_r_no=17;
+
+update BIG_AREA
+set BA_IMG = ''
+where ba_r_no=18;
+
+update BIG_AREA
+set BA_IMG = ''
+where ba_r_no=19;
+
+update BIG_AREA
+set BA_IMG = ''
+where ba_r_no=20;
+
+update BIG_AREA
+set BA_IMG = ''
+where ba_r_no=21;
+
+update BIG_AREA
+set BA_IMG = ''
+where ba_r_no=22;
+
+update BIG_AREA
+set BA_IMG = ''
+where ba_r_no=23;
+
+update BIG_AREA
+set BA_IMG = ''
+where ba_r_no=24;
+
+update BIG_AREA
+set BA_IMG = ''
+where ba_r_no=25;
+
+update BIG_AREA
+set BA_IMG = ''
+where ba_r_no=26;
+
+update BIG_AREA
+set BA_IMG = ''
+where ba_r_no=27;
+
+update BIG_AREA
+set BA_IMG = ''
+where ba_r_no=28;
+
+update BIG_AREA
+set BA_IMG = ''
+where ba_r_no=29;
+
+update BIG_AREA
+set BA_IMG = ''
+where ba_r_no=30;
