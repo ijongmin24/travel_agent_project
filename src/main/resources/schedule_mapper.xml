@@ -7,7 +7,8 @@
     <!-- 일정 추가 -->
     <!-- 초기 일정 추가 -->
     <insert id="initTravel">
-        insert into travel values(travel_seq.nextval, #{r_no}, #{u_id}, #{title}, null, #{startDate}, #{endDate}, sysdate, sysdate)
+        insert into travel values(travel_seq.nextval, #{r_no}, #{u_id}, #{title}, null, #{startDate}, #{endDate},
+        sysdate, sysdate)
     </insert>
 
     <insert id="initSchedule">
@@ -68,21 +69,65 @@
     </select>
 
     <insert id="addSpot">
-        insert into spot values(spot_seq.nextval, #{spot_name}, #{spot_address}, #{spot_latitude}, #{spot_longitude}, #{spot_spotcode}, #{spot_phone}, #{spot_postal}, #{spot_category}, #{spot_subcategory})
+        insert into spot values(spot_seq.nextval, #{spot_name}, #{spot_address}, #{spot_latitude}, #{spot_longitude},
+        #{spot_spotcode}, #{spot_phone}, #{spot_postal}, #{spot_category}, #{spot_subcategory})
     </insert>
 
     <select id="getScheduleVisitOrder" resultType="java.lang.Integer">
         select count(*) from schedule_place where s_p_s_no = #{s_no}
     </select>
 
+<!--    추후 삭제 예정-->
     <select id="getSpots" resultType="com.ta.travel_agent.schedule.spot.ScheduleSpotDTO">
         select *
         from schedule_place, spot, schedule
         where s_p_spot_no = spot_no
-            and s_no = s_p_s_no
-            and s_t_no = #{t_no}
+        and s_no = s_p_s_no
+        and s_t_no = #{t_no}
         order by s_day, s_p_visit_order asc
     </select>
+
+    <select id="getSchedule" resultType="com.ta.travel_agent.schedule.spot.ScheduleDTO">
+        select *
+        from schedule
+        where s_t_no = #{t_no}
+        order by s_day asc
+    </select>
+
+    <select id="getSpotsFromSchedule" resultType="com.ta.travel_agent.schedule.spot.SpotDTO">
+        select *
+        from schedule_place, spot
+        where s_p_spot_no = spot_no
+        and s_p_s_no = #{s_no}
+        order by s_p_visit_order asc
+    </select>
+
+    <!-- 일정 추가 Day 추가 -->
+    <select id="isMoreDay" resultType="java.lang.String">
+        select
+            CASE
+            WHEN MAX(s_date) &lt; T_END_DATE THEN 1
+            ELSE 0
+            END AS isMoreDay
+        from schedule,
+            travel
+        where s_t_no = t_no
+            and t_no = #{t_no}
+        group by t_no,T_END_DATE
+    </select>
+
+    <select id="getLastDay" resultType="com.ta.travel_agent.schedule.spot.ScheduleDTO">
+        select *
+        from SCHEDULE
+        where s_t_no = #{t_no}
+        and s_day = (select Max(s_day)
+        from schedule
+        where s_t_no = #{t_no})
+    </select>
+
+    <insert id="addDay">
+        insert into Schedule values(schedule_seq.nextval, #{t_no}, #{date}, #{day})
+    </insert>
 
 </mapper>
 
