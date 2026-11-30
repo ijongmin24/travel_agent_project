@@ -1,15 +1,17 @@
 package com.ta.travel_agent.schedule;
 
+import com.google.gson.Gson;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
 import com.ta.travel_agent.MyBatis;
+import com.ta.travel_agent.schedule.spot.ScheduleSpotDTO;
 import com.ta.travel_agent.schedule.spot.SpotDTO;
 import org.apache.ibatis.session.SqlSession;
 
 import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
-import java.util.HashMap;
-import java.util.Map;
+import java.util.*;
+import java.util.stream.Collectors;
 
 public class SpotDAO {
 
@@ -44,6 +46,8 @@ public class SpotDAO {
 
             Map<String, String> params = new HashMap<>();
 
+            params.put("s_no", req.getParameter("s_no"));
+
             params.put("spot_name", req.getParameter("spot_name"));
             params.put("spot_address", req.getParameter("spot_address"));
             params.put("spot_latitude", req.getParameter("spot_latitude"));
@@ -54,11 +58,25 @@ public class SpotDAO {
             params.put("spot_category", req.getParameter("spot_category"));
             params.put("spot_subcategory", req.getParameter("spot_subcategory"));
 
-            int rows = ss.insert("bo.addSpot", params);
-            if( rows == 1 ) {
-                System.out.println("spot added successfully");
-                ss.commit();
+            System.out.println(params);
+
+            SpotDTO isSpot = ss.selectOne("bo.isSpot", req.getParameter("spot_spotcode"));
+            if (isSpot == null ) {
+                int rows = ss.insert("bo.addSpot", params);
+                if( rows == 1 ) {
+                    System.out.println("spot added successfully");
+                    ss.commit();
+                }
             }
+
+            SpotDTO spot = ss.selectOne("bo.isSpot", req.getParameter("spot_spotcode"));
+            int spot_no = spot.getSpot_no();
+            int visit_order = ss.selectOne("bo.getScheduleVisitOrder", req.getParameter("s_no") );
+
+            params.put("spot_no", String.valueOf(spot_no));
+            params.put("visit_order", String.valueOf(visit_order));
+            ss.insert("bo.addSchedulePlace", params);
+            ss.commit();
 
             JsonObject obj = new JsonObject();
             obj.addProperty("msg", "success");
@@ -71,5 +89,38 @@ public class SpotDAO {
         }
         return null;
 
+    }
+
+    public static JsonObject getSpots(HttpServletRequest req, HttpServletResponse res) {
+        SqlSession ss = null;
+
+        try {
+            ss = MyBatis.connect();
+
+            String t_no = req.getParameter("t_no");
+
+            List<ScheduleSpotDTO> spots = ss.selectList("bo.getSpots", t_no);
+            List <Integer> s_no_list = ss.selectList("bo.getScheduleNumber", t_no);
+
+            ArrayList<String> spots_json = new ArrayList<>();
+            for( ScheduleSpotDTO spot : spots){
+                spots_json.add(spot.toJSON());
+            }
+
+            JsonObject obj = new JsonObject();
+            JsonParser jsonParser = new JsonParser();
+            obj.add("spots", jsonParser.parse(spots_json.toString()) );
+
+            if(s_no_list.size() == 1){
+                obj.addProperty("s_no", s_no_list.get(0) );
+            }
+
+            return obj;
+        } catch (Exception e) {
+            e.printStackTrace();
+        } finally {
+            ss.close();
+        }
+        return null;
     }
 }

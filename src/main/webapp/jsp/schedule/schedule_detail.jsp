@@ -1,0 +1,57 @@
+<%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
+<%@ page contentType="text/html;charset=UTF-8" language="java" %>
+<html>
+<head>
+    <title>Title</title>
+    <script src="/js/config.js"></script>
+    <script src="https://code.jquery.com/jquery-3.8.0.js"
+            integrity="sha256-/kBJEgNvXFuC0vfFREdzfv7vyPT1es3X+YuHXzwOmtA=" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="/css/schedule/schedule_spot.css">
+    <script src="/js/debounce.js"></script>
+</head>
+<body>
+
+<div style="display: flex; flex-direction: row; width: 100%; margin-top : 20px">
+    <div style="display:flex; flex-direction: column; justify-content:center; align-items:center; gap:16px;min-width: 50%;" id="all-spot-list">
+<%--        <div class="route-container">--%>
+<%--            <button class="route-point start" id="dep">--%>
+<%--                <span class="point-icon">S</span>--%>
+<%--                <span>출발지</span>--%>
+<%--            </button>--%>
+
+<%--            <div id="spot-list">--%>
+
+<%--            </div>--%>
+
+<%--            <button class="add-spot">+</button>--%>
+
+<%--            <div class="route-line"></div>--%>
+
+<%--            <button class="route-point end" id="dest">--%>
+<%--                <span class="point-icon">E</span>--%>
+<%--                <span>도착지</span>--%>
+<%--            </button>--%>
+<%--        </div>--%>
+    </div>
+
+    <div style="display:flex; flex-direction:column; align-items:center; justify-content:center;  min-width: 50%;">
+        <div style="display: flex; width: 100%; gap :12px; justify-content:center; margin-bottom: 20px">
+            <button>보조 기능</button>
+            <div>상세 보기</div>
+            <button>다른 사람 일정 가져오기</button>
+        </div>
+
+        <div id="map-container" style="height: 400px; width: 400px;"></div>
+
+        <label for="startDate">날짜</label>
+        <input type="date" id="startDate">
+        <label for="place">장소</label>
+        <input type="text" id="place">
+        <label for="memo">메모</label>
+        <textarea id="memo"></textarea>
+    </div>
+</div>
+</body>
+<script src="/js/schedule/google_map.js"></script>
+<script src="/js/schedule/schedule_get_spots.js"></script>
+</html>

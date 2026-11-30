@@ -6,17 +6,32 @@
     <script src="/js/config.js"></script>
     <script src="https://code.jquery.com/jquery-3.8.0.js"
             integrity="sha256-/kBJEgNvXFuC0vfFREdzfv7vyPT1es3X+YuHXzwOmtA=" crossorigin="anonymous"></script>
-
+    <link rel="stylesheet" href="/css/schedule/schedule_spot.css">
+    <script src="/js/debounce.js"></script>
 </head>
 <body>
 
 <div style="display: flex; flex-direction: row; width: 100%; margin-top : 20px">
-    <div style="display:flex; flex-direction: column; justify-content:center; align-items:center; gap:16px;min-width: 50%;">
-        <button>출발지</button>
-        <button onclick="handleViewPlace(this)" data-no="1">히루젠</button>
-        <button onclick="handleViewPlace(this)" data-no="2">구라시키 미관지구</button>
-        <button>+</button>
-        <button>도착지</button>
+    <div style="display:flex; flex-direction: column; justify-content:center; align-items:center; gap:16px;min-width: 50%;" id="all-spot-list">
+<%--        <div class="route-container">--%>
+<%--            <button class="route-point start" id="dep">--%>
+<%--                <span class="point-icon">S</span>--%>
+<%--                <span>출발지</span>--%>
+<%--            </button>--%>
+
+<%--            <div id="spot-list">--%>
+
+<%--            </div>--%>
+
+<%--            <button class="add-spot">+</button>--%>
+
+<%--            <div class="route-line"></div>--%>
+
+<%--            <button class="route-point end" id="dest">--%>
+<%--                <span class="point-icon">E</span>--%>
+<%--                <span>도착지</span>--%>
+<%--            </button>--%>
+<%--        </div>--%>
     </div>
 
     <div style="display:flex; flex-direction:column; align-items:center; justify-content:center;  min-width: 50%;">
@@ -31,26 +46,27 @@
             <input
                     type="text"
                     id="text-input"
-                    placeholder="Search for a place" />
-            <input type="button" id="text-input-button" value="Search" />
+                    placeholder="Search for a place"/>
+            <input type="button" id="text-input-button" value="Search"/>
+
+            <div id="suggestions"></div>
         </div>
-        <div id="map"></div>
 
         <label for="startDate">날짜</label>
         <input type="date" id="startDate">
         <label for="place">장소</label>
-        <%--    검색 및 등록--%>
         <input type="text" id="place">
         <label for="memo">메모</label>
         <textarea id="memo"></textarea>
 
         <div style="display: flex; align-items: center; justify-content: center; gap: 16px">
-            <button onclick="addSpot()">등록</button>
+            <button id="add-spot-btn" data-s_no="" onclick="addSpot()">등록</button>
             <button>취소</button>
         </div>
     </div>
 </div>
 </body>
 <script src="/js/schedule/google_map.js"></script>
+<script src="/js/schedule/schedule_get_spots.js"></script>
 <script src="/js/schedule/schedule_add_main.js"></script>
 </html>

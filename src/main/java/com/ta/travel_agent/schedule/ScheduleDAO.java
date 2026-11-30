@@ -10,18 +10,35 @@ import org.apache.ibatis.session.SqlSession;
 
 import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 
 public class ScheduleDAO {
 
-    public static void addSchedule(HttpServletRequest req) {
+    public static int initTravel(HttpServletRequest req) {
         SqlSession ss = null;
 
         try {
             ss = MyBatis.connect();
 
-//            ss.insert("")
+            Map<String, String> params = new HashMap<>();
+            params.put("r_no", req.getParameter("r_no"));
+//            params.put("u_id", req.getParameter("u_id"));
+            params.put("u_id", "bo");
+            params.put("title", req.getParameter("title"));
+            params.put("startDate", req.getParameter("startDate"));
+            params.put("endDate", req.getParameter("endDate"));
 
+            if( ss.insert("initTravel", params) == 1 ){
+                if( ss.insert("initSchedule", params) == 1 ){
+                    int t_no = ss.selectOne("getTravelSeqNumber");
+
+                    ss.commit();
+
+                    return t_no;
+                }
+            }
 
         } catch (Exception e) {
             e.printStackTrace();
@@ -29,6 +46,7 @@ public class ScheduleDAO {
             ss.close();
         }
 
+        return 0;
     }
 
     public static void getRegion(HttpServletRequest req) {
@@ -55,12 +73,10 @@ public class ScheduleDAO {
         try {
             ss = MyBatis.connect();
 
-            String travel_no = req.getParameter("travel_no");
+            String t_no = req.getParameter("t_no");
 
-            List<ScheduleSpotDTO> places = ss.selectList("bo.getAllPlace", travel_no);
+            List<ScheduleSpotDTO> places = ss.selectList("bo.getAllPlace", t_no);
             req.setAttribute("places", places);
-
-
         } catch (Exception e) {
             e.printStackTrace();
         } finally {

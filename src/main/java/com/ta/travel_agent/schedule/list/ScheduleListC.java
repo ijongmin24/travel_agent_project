@@ -1,4 +1,6 @@
-package com.ta.travel_agent.schedule;
+package com.ta.travel_agent.schedule.list;
+
+import com.ta.travel_agent.schedule.ScheduleDAO;
 
 import javax.servlet.ServletException;
 import javax.servlet.annotation.WebServlet;
@@ -14,7 +16,7 @@ public class ScheduleListC extends HttpServlet {
 
         ScheduleDAO.getMyTravelList(req);
 
-        req.setAttribute("content", "/jsp/schedule/schedule_my_list.jsp");
+        req.setAttribute("content", "/jsp/schedule/schedule_list.jsp");
 
         req.getRequestDispatcher("/index.jsp").forward(req, res);
     }
