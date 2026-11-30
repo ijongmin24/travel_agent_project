@@ -147,3 +147,80 @@
         text-decoration: underline;
     }
 }
+
+/* =========================
+   페이징 버튼
+========================= */
+
+.page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 30px 0 15px;
+}
+
+.board-btn.pn {
+    padding: 8px 18px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: white;
+    color: #333;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.board-btn.pn:hover:not(:disabled) {
+    background-color: #333;
+    color: white;
+}
+
+/* 비활성화된 이전/다음 버튼 */
+.board-btn.pn:disabled {
+    background-color: #f5f5f5;
+    color: #bbb;
+    border-color: #eee;
+    cursor: default;
+}
+
+/* =========================
+   페이지 번호
+========================= */
+
+.pageNum {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin: 15px 0 40px;
+}
+
+.pageNum a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 32px;
+    height: 32px;
+    padding: 0 8px;
+    box-sizing: border-box;
+
+    text-decoration: none;
+    color: #555;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.pageNum a:hover {
+    background-color: #eee;
+    color: #222;
+}
+
+/* 현재 페이지 */
+.pageNum a.active {
+    background-color: #333;
+    color: white;
+    border-color: #333;
+}

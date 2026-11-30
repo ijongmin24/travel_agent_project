@@ -412,3 +412,43 @@
     box-sizing: border-box;
     margin-bottom: 15px;
 }
+/* =========================
+   수정 / 삭제 버튼
+========================= */
+
+.wrap button,
+.comment_content button {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+    /* 게시글 수정 / 삭제 버튼 오른쪽 정렬 */
+    .wrap > div:first-child button {
+        float: right;
+        margin-left: 8px;
+    }
+
+    /*답글 버튼*/
+.reply-edit-btn {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.editCommentContent {
+    display: block;
+    width: 100%;
+    min-height: 100px;
+    padding: 13px;
+    box-sizing: border-box;
+    border: 1px solid #d9dee7;
+    border-radius: 5px;
+    background-color: #fff;
+    font-size: 14px;
+    line-height: 1.6;
+    resize: vertical;
+    outline: none;
+}

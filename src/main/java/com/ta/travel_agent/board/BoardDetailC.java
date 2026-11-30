@@ -11,7 +11,9 @@ import java.io.IOException;
 public class BoardDetailC extends HttpServlet {
 
     public void doGet(HttpServletRequest request, HttpServletResponse response) throws IOException, ServletException {
-//        게시글 조회
+
+
+        //        게시글 조회
         BoardDAO.detail(request);
 
         request.setAttribute("content", "/jsp/board/board_detail.jsp");
@@ -19,8 +21,17 @@ public class BoardDetailC extends HttpServlet {
     }
 
     public void doPost(HttpServletRequest request, HttpServletResponse response) throws IOException, ServletException {
-//        댓글
+        // 댓글
         request.setCharacterEncoding("UTF-8");
+
+        String action = request.getParameter("action");
+
+
+        // 댓글 수정
+        if ("editComment".equals(action)) {
+            BoardDAO.editComment(request, response);
+            return;
+        }
 
         BoardDAO.addComment(request, response);
 

@@ -14,9 +14,12 @@
     <c:forEach items="${boards}" var="b">
     <div class="wrap">
         <div>${b.b_title}
+            <button type="button" onclick="location.href='${pageContext.request.contextPath}/board/edit?b_no=${b.b_no}'">
+                수정</button>
             <button type="button"
                     onclick="if(confirm('정말 삭제하시겠습니까?')) {
-                            location.href='${pageContext.request.contextPath}/board/update?b_no=${b.b_no}';
+                            location.href=
+                            '${pageContext.request.contextPath}/board/delete?b_no=${b.b_no}';
                             }">
                 삭제
             </button>
@@ -52,12 +55,20 @@
                 <div class="comment_item">
                     <div class="comment_writer"> ${com.c_u_id} </div>
                     <div class="comment_content"> ${com.c_content}
+                        <div class="reply-edit-btn">
                         <button type="button"
                                 class="deleteCommentBtn"
                                 data-no="${com.c_no}"
                                 data-b_no="${boards[0].b_no}">
                             삭제
                         </button>
+                        <button type="button"
+                                class="editCommentBtn"
+                                data-no="${com.c_no}"
+                                data-b_no="${boards[0].b_no}">
+                            수정
+                        </button>
+                    </div>
                     </div>
                     <div class="comment_info">
                         <span><fmt:formatDate value="${com.c_created_date}" pattern="yyyy-MM-dd"/></span>

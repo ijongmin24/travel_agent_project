@@ -15,7 +15,7 @@ public class BoardAddC extends HttpServlet {
     public void doGet(HttpServletRequest request, HttpServletResponse response) throws IOException, ServletException {
         BoardDAO.select(request);
 
-        request.setAttribute("content", "/jsp/board/add.jsp");
+        request.setAttribute("content", "/jsp/board/board_add.jsp");
         request.getRequestDispatcher("/index.jsp").forward(request, response);
     }
 
