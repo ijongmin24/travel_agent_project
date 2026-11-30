@@ -99,6 +99,7 @@ form .container > div:last-child {
     justify-content: flex-end;
     margin-top: 30px;
     margin-bottom: 0;
+    gap: 5px;
 }
 
 /* 완료 버튼 */
