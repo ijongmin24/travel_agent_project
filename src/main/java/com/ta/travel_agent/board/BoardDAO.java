@@ -308,5 +308,26 @@ public class BoardDAO {
         }
         return 0;
     }
+
+    public static void paging(int pageNum, HttpServletRequest request) {
+
+        List<BoardDTO> boards = (List<BoardDTO>) request.getAttribute("boards");
+
+        request.setAttribute("currentPage", pageNum);
+        int total = boards.size();
+        int cnt = 5;
+
+        int totalPage = (int)Math.ceil((double)total / cnt);
+        request.setAttribute("totalPage", totalPage);
+        int start = total - (cnt * (pageNum - 1));
+        int end = (pageNum == totalPage) ? -1 : start - (cnt + 1);
+
+        ArrayList<BoardDTO> items = new ArrayList<>();
+        for (int i = start - 1;  i > end; i--) {
+            items.add((boards.get(i)));
+        }
+        request.setAttribute("boards", items);
+    }
 }
+
 
