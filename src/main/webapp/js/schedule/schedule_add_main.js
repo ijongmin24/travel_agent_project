@@ -31,3 +31,27 @@ function addSpot() {
         console.error("error:", err);
     })
 }
+
+function deleteSpot(){
+    const s_no = $("#delete-spot-btn").data("s_no");
+    const spot_no = $("#delete-spot-btn").data("spot_no");
+    if (s_no === "" || s_no === null || s_no === undefined) {
+        console.log("error : no s_no");
+        return;
+    }
+
+    $.ajax({
+        url: '/spot/delete',
+        method: 'POST',
+        data: {
+            s_no: s_no,
+            spot_no : spot_no
+        }
+    }).done((res) => {
+        console.log(res);
+
+        getSpots();
+    }).fail((err) => {
+        console.error("error:", err);
+    })
+}

@@ -273,3 +273,34 @@
 .add-day-btn:active {
     transform: scale(0.99);
 }
+
+/* 드래그앤 드랍 */
+
+.spot-item {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 12px;
+}
+
+.drag-handle {
+    cursor: grab;
+    color: #888;
+    font-size: 24px;
+    user-select: none;
+}
+
+.drag-handle:active {
+    cursor: grabbing;
+}
+
+/* 드래그 중 원래 위치 */
+.sortable-ghost {
+    opacity: 0.3;
+    background: #ddd;
+}
+
+/* 드래그 중 실제 움직이는 요소 */
+.sortable-drag {
+    opacity: 0.9;
+}

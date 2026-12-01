@@ -9,28 +9,30 @@
     <link rel="stylesheet" href="/css/schedule/schedule_spot.css">
     <script src="/js/date_share.js"></script>
     <script src="/js/debounce.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.6/Sortable.min.js"></script>
 </head>
 <body>
 
 <div style="display: flex; flex-direction: row; width: 100%; margin-top : 20px">
     <div style="display:flex; flex-direction: column; justify-content:center; align-items:center; gap:16px;min-width: 50%;" id="all-spot-list">
 <%--        <div class="route-container">--%>
+<%--            <div>day ${v.s_day} ${formatDate(v.s_date)}</div>--%>
 <%--            <button class="route-point start" id="dep">--%>
 <%--                <span class="point-icon">S</span>--%>
-<%--                <span>출발지</span>--%>
+<%--                <span>${first_spot} → ${last_spot}</span>--%>
 <%--            </button>--%>
 
-<%--            <div id="spot-list">--%>
-
+<%--            <div class="spot-list">--%>
+<%--                ${renderSpot(v.spotList)}--%>
 <%--            </div>--%>
 
-<%--            <button class="add-spot">+</button>--%>
+<%--            ${renderAddSpot(v.s_no)}--%>
 
 <%--            <div class="route-line"></div>--%>
 
 <%--            <button class="route-point end" id="dest">--%>
 <%--                <span class="point-icon">E</span>--%>
-<%--                <span>도착지</span>--%>
+<%--                <span>${last_spot} → ${first_spot}</span>--%>
 <%--            </button>--%>
 <%--        </div>--%>
     </div>
@@ -62,7 +64,7 @@
 
         <div style="display: flex; align-items: center; justify-content: center; gap: 16px">
             <button id="add-spot-btn" data-s_no="" onclick="addSpot()">등록</button>
-            <button>취소</button>
+            <button id="delete-spot-btn" data-s_no="" data-spot_no="" data-spot_visit_order="" onclick="deleteSpot()">삭제</button>
         </div>
     </div>
 </div>

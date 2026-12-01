@@ -129,6 +129,33 @@
         insert into Schedule values(schedule_seq.nextval, #{t_no}, #{date}, #{day})
     </insert>
 
+    <update id="updateVisitOrder">
+        update schedule_place
+        set s_p_visit_order = #{order}
+        where s_p_spot_no = #{spotNo}
+            and s_p_s_no = #{s_no}
+    </update>
+
+    <select id="getVisitOrder" resultType="java.lang.Integer">
+        select s_p_visit_order
+        from schedule_place
+        where s_p_s_no = #{s_no}
+            and s_p_spot_no = #{spot_no}
+    </select>
+
+    <delete id="deleteSchedulePlace">
+        DELETE schedule_place
+        WHERE s_p_s_no = #{s_no}
+        AND s_p_spot_no = #{spot_no}
+    </delete>
+
+    <update id="updateVisitOrderAfterDelete">
+        UPDATE schedule_place
+        SET s_p_visit_order = s_p_visit_order - 1
+        WHERE s_p_s_no = #{s_no}
+        AND s_p_visit_order > #{visit_order}
+    </update>
+
 </mapper>
 
 

@@ -3,16 +3,20 @@ package com.ta.travel_agent.schedule;
 import com.google.gson.Gson;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
+import com.google.gson.reflect.TypeToken;
 import com.ta.travel_agent.MyBatis;
 import com.ta.travel_agent.schedule.spot.ScheduleDTO;
 import com.ta.travel_agent.schedule.spot.ScheduleSpotDTO;
 import com.ta.travel_agent.schedule.spot.SpotDTO;
+import com.ta.travel_agent.schedule.spot.SpotOrderDTO;
 import org.apache.ibatis.session.SqlSession;
 
 import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
+import java.io.BufferedReader;
 import java.util.*;
 import java.util.stream.Collectors;
+import java.lang.reflect.Type;
 
 public class SpotDAO {
 
@@ -78,6 +82,46 @@ public class SpotDAO {
             params.put("visit_order", String.valueOf(visit_order));
             ss.insert("bo.addSchedulePlace", params);
             ss.commit();
+
+            JsonObject obj = new JsonObject();
+            obj.addProperty("msg", "success");
+
+            return obj;
+        } catch (Exception e) {
+            e.printStackTrace();
+        } finally {
+            ss.close();
+        }
+        return null;
+
+    }
+
+    public static JsonObject deleteSpot(HttpServletRequest req, HttpServletResponse res) {
+        SqlSession ss = null;
+
+        try {
+            ss = MyBatis.connect();
+
+            Map<String, Object> params = new HashMap<>();
+
+            params.put("s_no", req.getParameter("s_no"));
+            params.put("spot_no", req.getParameter("spot_no"));
+
+            System.out.println(params);
+
+            ss.getConnection()
+                    .createStatement()
+                    .execute("ALTER SESSION DISABLE PARALLEL DML");
+
+            int visitOrder = ss.selectOne("bo.getVisitOrder", params);
+            params.put("visit_order", visitOrder);
+
+            int row = ss.delete("bo.deleteSchedulePlace", params);
+            if(row == 1){
+                ss.update("bo.updateVisitOrderAfterDelete", params);
+
+                ss.commit();
+            }
 
             JsonObject obj = new JsonObject();
             obj.addProperty("msg", "success");
@@ -162,11 +206,63 @@ public class SpotDAO {
 
             Map<String, Object> result = new HashMap<>();
 
-//            result.put("spots", schedules);
-
             String json = new Gson().toJson(result);
 
             return json;
+        } catch (Exception e) {
+            e.printStackTrace();
+        } finally {
+            ss.close();
+        }
+        return null;
+    }
+
+    public static String updateVisitOrder(HttpServletRequest req, HttpServletResponse res) {
+        SqlSession ss = null;
+
+        try {
+            ss = MyBatis.connect();
+
+            StringBuilder sb = new StringBuilder();
+            String line;
+
+            try (BufferedReader reader = req.getReader()) {
+                while ((line = reader.readLine()) != null) {
+                    sb.append(line);
+                }
+            }
+
+            String json = sb.toString();
+
+            // JSON 파싱
+            Gson gson = new Gson();
+
+            Type listType = new TypeToken<List<SpotOrderDTO>>() {}.getType();
+
+            List<SpotOrderDTO> orderList =
+                    gson.fromJson(json, listType);
+
+            // 데이터 확인
+            for (SpotOrderDTO spot : orderList) {
+                System.out.println(
+                        spot.getSpotNo() + " : " + spot.getOrder() + " : " + spot.getS_no()
+                );
+            }
+
+            // 데이터 변경
+            ss.getConnection()
+                    .createStatement()
+                    .execute("ALTER SESSION DISABLE PARALLEL DML");
+
+            for (SpotOrderDTO spot : orderList) {
+                ss.update("bo.updateVisitOrder", spot);
+            }
+
+            ss.commit();
+
+            res.setContentType("application/json");
+            res.setCharacterEncoding("UTF-8");
+            res.getWriter().write("{\"success\":true}");
         } catch (Exception e) {
             e.printStackTrace();
         } finally {

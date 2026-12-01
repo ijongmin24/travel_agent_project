@@ -61,13 +61,34 @@ async function handleViewPlace(dom) {
 
     $('#place').val(spot_name);
     $('#memo').val(spot_address);
+
+    if( $("#delete-spot-btn") ){
+        $("#delete-spot-btn").data("s_no", $(dom).data("s_no") );
+        $("#delete-spot-btn").data("spot_no", $(dom).data("spot_no") );
+    }
 }
 
-function renderSpot(spots) {
+function renderButton(v){
+    if (!window.location.pathname.includes("schedule/detail")) {
+        return `
+            <span class="drag-handle">⠿</span>
+            <span class="point-icon">${v.s_p_visit_order}</span>
+            <span>${v.spot_name}</span>
+        `;
+    }
+    return `
+        <span class="point-icon">${v.s_p_visit_order}</span>
+        <span>${v.spot_name}</span>
+    `;
+}
+
+function renderSpot(spots, s_no) {
+    console.log(spots, s_no)
 
     return spots.map((v) => {
         return `
             <button class="route-point spot-item"
+                data-s_no="${s_no}"
                 data-spot_no="${v.spot_no}"
                 data-spot_name="${v.spot_name}"
                 data-spot_address="${v.spot_address}"
@@ -79,8 +100,7 @@ function renderSpot(spots) {
                 data-spot_category="${v.spot_category}"
                 data-spot_subcategory="${v.spot_subcategory}"
             >
-                <span class="point-icon">${v.s_p_visit_order}</span>
-                <span>${v.spot_name}</span>
+                ${renderButton(v)}
             </button>
         `
     }).join('');
@@ -114,7 +134,7 @@ function getSpots() {
 
 
             all_spot_list.append(`
-                    <div class="route-container">
+                <div class="route-container">
                     <div>day ${v.s_day} ${formatDate(v.s_date)}</div>
                     <button class="route-point start" id="dep">
                         <span class="point-icon">S</span>
@@ -122,7 +142,7 @@ function getSpots() {
                     </button>
         
                     <div class="spot-list">
-                        ${renderSpot(v.spotList)}
+                        ${renderSpot(v.spotList, v.s_no)}
                     </div>
         
                     ${renderAddSpot(v.s_no)}
@@ -169,6 +189,30 @@ function addDay() {
     })
 }
 
+function updateSpotOrder(order) {
+
+    fetch("/spot/order", {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify(order)
+    })
+        .then(res => {
+            if (!res.ok) {
+                throw new Error("순서 변경 실패");
+            }
+            return res.json();
+        })
+        .then(data => {
+            getSpots();
+        })
+        .catch(error => {
+            console.error(error);
+            alert("일정 순서 변경에 실패했습니다.");
+        });
+}
+
 function addEventSpotList() {
     if (document.querySelector(".spot-list")) {
         document.querySelectorAll(".spot-list").forEach((btn) => {
@@ -188,6 +232,45 @@ function addEventSpotList() {
                 handleViewPlace(spot);
             });
         })
+    }
+
+    if (!window.location.pathname.includes("schedule/detail")) {
+        document.querySelectorAll(".spot-list").forEach(list => {
+
+            new Sortable(list, {
+                animation: 150,
+
+                // 핸들을 잡았을 때만 드래그 가능
+                handle: ".drag-handle",
+
+                // 드래그 중 CSS 클래스
+                ghostClass: "sortable-ghost",
+
+                // 드래그 시작 시
+                onStart: function (evt) {
+                    console.log("드래그 시작");
+                },
+
+                // 드래그 종료 시
+                onEnd: function (evt) {
+
+                    const items = [...evt.to.children];
+
+                    console.log(items[0].dataset);
+                    const order = items.map((item, index) => ({
+                        spotNo: item.dataset.spot_no,
+                        s_no: item.dataset.s_no,
+                        order: index + 1
+                    }));
+
+                    console.log(order);
+
+                    // 서버에 변경된 순서 전달
+                    updateSpotOrder(order);
+                }
+            });
+
+        });
     }
 
     if (document.querySelectorAll(".add-spot")) {
