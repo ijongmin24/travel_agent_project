@@ -54,7 +54,6 @@
         <if test="keyword != null and keyword != ''">
             AND LOWER(board.b_title) LIKE '%' || LOWER(#{keyword}) || '%'
         </if>
-
         ORDER BY b_created_date DESC
     </select>
 
@@ -109,7 +108,7 @@
         from comments
         where c_parent_comment = #{value}
         and c_status = 'Y'
-        order by c_created_date ASC
+        order by c_created_date DESC
     </select>
 
 <!--    이미지 삽입-->

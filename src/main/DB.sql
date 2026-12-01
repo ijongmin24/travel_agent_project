@@ -444,3 +444,5 @@ ORDER BY column_id;
 SELECT sequence_name
 FROM user_sequences
 WHERE sequence_name LIKE '%LIKE%';
+
+select * from BOARD_SCRAP;

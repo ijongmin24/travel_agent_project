@@ -329,34 +329,35 @@ public class BoardDAO {
         List<BoardDTO> boards = (List<BoardDTO>) request.getAttribute("boards");
 
         request.setAttribute("currentPage", pageNum);
-        int total = boards.size();
 
-        if (total == 0) {
-            request.setAttribute("totalPage", 1);
-            request.setAttribute("boards", new ArrayList<BoardDTO>());
-            return;
-        }
+        int total = boards.size();
         int cnt = 8;
 
-        int totalPage = (int)Math.ceil((double)total / cnt);
-        request.setAttribute("totalPage", totalPage);
+        int totalPage = (int) Math.ceil((double) total / cnt);
+
         if (totalPage == 0) {
             totalPage = 1;
         }
+
         if (pageNum > totalPage) {
             pageNum = totalPage;
         }
+
         if (pageNum < 1) {
             pageNum = 1;
         }
 
-        int start = total - (cnt * (pageNum - 1));
-        int end = (pageNum == totalPage) ? -1 : start - (cnt + 1);
+        int start = (pageNum - 1) * cnt;
+        int end = Math.min(start + cnt, total);
 
         ArrayList<BoardDTO> items = new ArrayList<>();
-        for (int i = start - 1;  i > end; i--) {
-            items.add((boards.get(i)));
+
+        for (int i = start; i < end; i++) {
+            items.add(boards.get(i));
         }
+
+        request.setAttribute("currentPage", pageNum);
+        request.setAttribute("totalPage", totalPage);
         request.setAttribute("boards", items);
     }
 
