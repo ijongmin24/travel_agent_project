@@ -65,6 +65,8 @@ async function handleViewPlace(dom) {
     if( $("#delete-spot-btn") ){
         $("#delete-spot-btn").data("s_no", $(dom).data("s_no") );
         $("#delete-spot-btn").data("spot_no", $(dom).data("spot_no") );
+        $("#delete-spot-btn").prop("disabled", false);
+        $("#add-spot-btn").prop("disabled", true);
     }
 }
 
@@ -290,6 +292,8 @@ function addEventSpotList() {
                 $("#place").val("");
                 $("#memo").val("");
                 $("#add-spot-btn").data("s_no", $(e.currentTarget).data("s_no"));
+                $("#add-spot-btn").prop("disabled", false);
+                $("#delete-spot-btn").prop("disabled", true);
             })
         })
     }

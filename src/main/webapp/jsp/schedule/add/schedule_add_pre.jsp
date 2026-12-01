@@ -3,9 +3,10 @@
 <html>
 <head>
     <title>Title</title>
+    <link rel="stylesheet" href="/css/schedule/schedule_add_pre.css">
 </head>
 <body>
-<form action="/schedule/add/pre" method="post"
+<form class="schedule-pre-form" action="/schedule/add/pre" method="post"
       style="display: flex; align-items: center; justify-content: center; width: 100%; height: 300px; gap : 16px">
     <label for="region">지역</label>
     <select name="r_no" id="region" required>

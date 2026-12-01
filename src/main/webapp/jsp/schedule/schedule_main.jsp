@@ -21,14 +21,14 @@
 </div>
 
 <div class="banner-slider-wrapper">
-    <button type="button" class="custom-prev">❮</button>
+    <button type="button" class="custom-prev" id="slide1-prev">❮</button>
     <div class="banner-slider">
         <%--        forEach--%>
         <div><img src="img/info/slider-event/matsuyama.jpeg"></div>
         <div><img src="img/info/slider-event/nagasaki.jpeg"></div>
         <div><img src="img/info/slider-event/yakusima.jpeg"></div>
     </div>
-    <button type="button" class="custom-next">❯</button>
+    <button type="button" class="custom-next" id="slide1-next">❯</button>
 </div>
 
 <h1>다른 회원들이 많이 본 일정</h1>
@@ -36,7 +36,7 @@
 <h1><span>모몽가</span> 님을 위한 추천</h1>
 
 <div class="recommend-slider-wrapper">
-    <button type="button" class="custom-prev">❮</button>
+    <button type="button" class="custom-prev" id="slide2-prev">❮</button>
     <div class="recommend-slider">
         <%--        forEach--%>
         <div><img src="img/info/slider-event/matsuyama.jpeg"></div>
@@ -45,7 +45,7 @@
             <div><img src="img/info/slider-event/matsuyama.jpeg"></div>
             <div><img src="img/info/slider-event/yakusima.jpeg"></div>
     </div>
-    <button type="button" class="custom-next">❯</button>
+    <button type="button" class="custom-next" id="slide2-next">❯</button>
 </div>
 
 </body>

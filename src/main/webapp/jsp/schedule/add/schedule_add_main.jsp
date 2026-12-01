@@ -6,7 +6,7 @@
     <script src="/js/config.js"></script>
     <script src="https://code.jquery.com/jquery-3.8.0.js"
             integrity="sha256-/kBJEgNvXFuC0vfFREdzfv7vyPT1es3X+YuHXzwOmtA=" crossorigin="anonymous"></script>
-    <link rel="stylesheet" href="/css/schedule/schedule_spot.css">
+    <link rel="stylesheet" href="/css/schedule/schedule_add_main.css">
     <script src="/js/date_share.js"></script>
     <script src="/js/debounce.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.6/Sortable.min.js"></script>
@@ -63,8 +63,8 @@
         <textarea id="memo"></textarea>
 
         <div style="display: flex; align-items: center; justify-content: center; gap: 16px">
-            <button id="add-spot-btn" data-s_no="" onclick="addSpot()">등록</button>
-            <button id="delete-spot-btn" data-s_no="" data-spot_no="" data-spot_visit_order="" onclick="deleteSpot()">삭제</button>
+            <button id="add-spot-btn" data-s_no="" onclick="addSpot()" disabled>등록</button>
+            <button id="delete-spot-btn" data-s_no="" data-spot_no="" data-spot_visit_order="" onclick="deleteSpot()" disabled>삭제</button>
         </div>
     </div>
 </div>
