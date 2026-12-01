@@ -34,6 +34,11 @@
                                 ${cg.cg_name}</option>
                     </c:forEach>
                 </select>
+                <select name="sort" id="sort">
+                    <option value="date" ${sort == 'date' ? 'selected' : ''}>최신순</option>
+                    <option value="view" ${sort == 'view' ? 'selected' : ''}>조회순</option>
+                    <option value="like" ${sort == 'like' ? 'selected' : ''}>좋아요순</option>
+                </select>
             </div>
             <div class="search">
                 <input type="text" id="searchInput" placeholder="검색어를 입력하세요">

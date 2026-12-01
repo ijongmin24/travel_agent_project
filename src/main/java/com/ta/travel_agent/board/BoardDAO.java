@@ -28,23 +28,31 @@ public class BoardDAO {
             String place = request.getParameter("place");
             String category = request.getParameter("category");
             String keyword = request.getParameter("keyword");
+            String sort = request.getParameter("sort");
+
+            // 기본 정렬은 최신순
+            if (sort == null || sort.isEmpty()) {
+                sort = "date";
+            }
 
             Map<String, String> params = new HashMap<>();
             params.put("place", place);
             params.put("category", category);
             params.put("keyword", keyword);
+            params.put("sort", sort);
             List<BoardDTO> boards = ss.selectList("jmqqq.getBoard", params);
 
             request.setAttribute("regions",regions);
             request.setAttribute("categories",categories);
             request.setAttribute("boards",boards);
+            request.setAttribute("sort", sort);
+
         } catch (Exception e) {
             e.printStackTrace();
         } finally {
             ss.close();
         }
     }
-
 
     public static int add(HttpServletRequest request) {
         SqlSession ss = null;
