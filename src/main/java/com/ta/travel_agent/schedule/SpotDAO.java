@@ -79,7 +79,7 @@ public class SpotDAO {
             int visit_order = ss.selectOne("bo.getScheduleVisitOrder", req.getParameter("s_no") );
 
             params.put("spot_no", String.valueOf(spot_no));
-            params.put("visit_order", String.valueOf(visit_order));
+            params.put("visit_order", String.valueOf(visit_order+1));
             ss.insert("bo.addSchedulePlace", params);
             ss.commit();
 
