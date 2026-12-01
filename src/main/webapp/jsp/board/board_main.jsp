@@ -15,8 +15,6 @@
     <div class="content">
         <div class="flex-box" style="display: flex; gap: 16px;">
             <button onclick="location.href='/board/add'">글쓰기</button>
-            <button>목록별로 보기</button>
-            <button>사진별로 보기</button>
             <div class="drop_down">
                 <select name="place" id="place">
                     <option value="">전체</option>
