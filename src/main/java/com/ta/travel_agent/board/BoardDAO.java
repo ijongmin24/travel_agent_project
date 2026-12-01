@@ -354,11 +354,14 @@ public class BoardDAO {
         request.setAttribute("boards", items);
     }
 
-    public static void editBoard(HttpServletRequest request) {
+    public static int editBoard(HttpServletRequest request) {
         SqlSession ss = null;
+        int b_no = Integer.parseInt(request.getParameter("b_no"));
 
         try {
             ss = MyBatis.connect();
+
+//            List<BoardDTO> boards = new ArrayList<>();
 
             BoardDTO boards = new BoardDTO();
 
@@ -371,14 +374,18 @@ public class BoardDAO {
             int result = ss.update("jmqqq.editBoard", boards);
 
             if (result == 1) {
-                request.setAttribute("boards", "success");
+                ss.commit();
+                return b_no;
             } else  {
-                request.setAttribute("boards", "fail");
+                ss.rollback();
+                return 0;
             }
-
-            ss.commit();
         } catch (Exception e) {
             e.printStackTrace();
+            if (ss != null) {
+                ss.rollback();
+            }
+            return 0;
         } finally {
             if (ss != null) {
                 ss.close();
