@@ -15,6 +15,7 @@ private int sa_ba_no;
 private String sa_img;
 private String sa_name;
 private String sa_info;
+private String sa_jp_name;
 
 // 소도시 안에 특산품 포함
 private List<InfoProductDTO> products;
