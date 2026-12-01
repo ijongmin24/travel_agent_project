@@ -129,6 +129,13 @@
         insert into Schedule values(schedule_seq.nextval, #{t_no}, #{date}, #{day})
     </insert>
 
+    <update id="updateVisitOrder">
+        update schedule_place
+        set s_p_visit_order = #{order}
+        where s_p_spot_no = #{spotNo}
+            and s_p_s_no = #{s_no}
+    </update>
+
 </mapper>
 
 
