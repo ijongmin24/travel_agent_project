@@ -96,6 +96,46 @@ public class SpotDAO {
 
     }
 
+    public static JsonObject deleteSpot(HttpServletRequest req, HttpServletResponse res) {
+        SqlSession ss = null;
+
+        try {
+            ss = MyBatis.connect();
+
+            Map<String, Object> params = new HashMap<>();
+
+            params.put("s_no", req.getParameter("s_no"));
+            params.put("spot_no", req.getParameter("spot_no"));
+
+            System.out.println(params);
+
+            ss.getConnection()
+                    .createStatement()
+                    .execute("ALTER SESSION DISABLE PARALLEL DML");
+
+            int visitOrder = ss.selectOne("bo.getVisitOrder", params);
+            params.put("visit_order", visitOrder);
+
+            int row = ss.delete("bo.deleteSchedulePlace", params);
+            if(row == 1){
+                ss.update("bo.updateVisitOrderAfterDelete", params);
+
+                ss.commit();
+            }
+
+            JsonObject obj = new JsonObject();
+            obj.addProperty("msg", "success");
+
+            return obj;
+        } catch (Exception e) {
+            e.printStackTrace();
+        } finally {
+            ss.close();
+        }
+        return null;
+
+    }
+
     public static String getSpots(HttpServletRequest req, HttpServletResponse res) {
         SqlSession ss = null;
 

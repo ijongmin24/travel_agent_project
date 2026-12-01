@@ -61,6 +61,25 @@ async function handleViewPlace(dom) {
 
     $('#place').val(spot_name);
     $('#memo').val(spot_address);
+
+    if( $("#delete-spot-btn") ){
+        $("#delete-spot-btn").data("s_no", $(dom).data("s_no") );
+        $("#delete-spot-btn").data("spot_no", $(dom).data("spot_no") );
+    }
+}
+
+function renderButton(v){
+    if (!window.location.pathname.includes("schedule/detail")) {
+        return `
+            <span class="drag-handle">⠿</span>
+            <span class="point-icon">${v.s_p_visit_order}</span>
+            <span>${v.spot_name}</span>
+        `;
+    }
+    return `
+        <span class="point-icon">${v.s_p_visit_order}</span>
+        <span>${v.spot_name}</span>
+    `;
 }
 
 function renderSpot(spots, s_no) {
@@ -81,9 +100,7 @@ function renderSpot(spots, s_no) {
                 data-spot_category="${v.spot_category}"
                 data-spot_subcategory="${v.spot_subcategory}"
             >
-                <span class="drag-handle">⠿</span>
-                <span class="point-icon">${v.s_p_visit_order}</span>
-                <span>${v.spot_name}</span>
+                ${renderButton(v)}
             </button>
         `
     }).join('');
@@ -217,42 +234,44 @@ function addEventSpotList() {
         })
     }
 
-    document.querySelectorAll(".spot-list").forEach(list => {
+    if (!window.location.pathname.includes("schedule/detail")) {
+        document.querySelectorAll(".spot-list").forEach(list => {
 
-        new Sortable(list, {
-            animation: 150,
+            new Sortable(list, {
+                animation: 150,
 
-            // 핸들을 잡았을 때만 드래그 가능
-            handle: ".drag-handle",
+                // 핸들을 잡았을 때만 드래그 가능
+                handle: ".drag-handle",
 
-            // 드래그 중 CSS 클래스
-            ghostClass: "sortable-ghost",
+                // 드래그 중 CSS 클래스
+                ghostClass: "sortable-ghost",
 
-            // 드래그 시작 시
-            onStart: function (evt) {
-                console.log("드래그 시작");
-            },
+                // 드래그 시작 시
+                onStart: function (evt) {
+                    console.log("드래그 시작");
+                },
 
-            // 드래그 종료 시
-            onEnd: function (evt) {
+                // 드래그 종료 시
+                onEnd: function (evt) {
 
-                const items = [...evt.to.children];
+                    const items = [...evt.to.children];
 
-                console.log(items[0].dataset);
-                const order = items.map((item, index) => ({
-                    spotNo: item.dataset.spot_no,
-                    s_no : item.dataset.s_no,
-                    order: index + 1
-                }));
+                    console.log(items[0].dataset);
+                    const order = items.map((item, index) => ({
+                        spotNo: item.dataset.spot_no,
+                        s_no: item.dataset.s_no,
+                        order: index + 1
+                    }));
 
-                console.log(order);
+                    console.log(order);
 
-                // 서버에 변경된 순서 전달
-                updateSpotOrder(order);
-            }
+                    // 서버에 변경된 순서 전달
+                    updateSpotOrder(order);
+                }
+            });
+
         });
-
-    });
+    }
 
     if (document.querySelectorAll(".add-spot")) {
         document.querySelectorAll(".add-spot").forEach(btn => {

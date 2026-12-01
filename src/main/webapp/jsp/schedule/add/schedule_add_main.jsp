@@ -64,7 +64,7 @@
 
         <div style="display: flex; align-items: center; justify-content: center; gap: 16px">
             <button id="add-spot-btn" data-s_no="" onclick="addSpot()">등록</button>
-            <button>취소</button>
+            <button id="delete-spot-btn" data-s_no="" data-spot_no="" data-spot_visit_order="" onclick="deleteSpot()">삭제</button>
         </div>
     </div>
 </div>
