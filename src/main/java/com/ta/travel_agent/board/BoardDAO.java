@@ -175,7 +175,13 @@ public class BoardDAO {
             ss = MyBatis.connect();
 
             String b_no = request.getParameter("b_no");
+            ss.commit();
 
+            // 조회수 증가
+            ss.update("jmqqq.increaseView", b_no);
+            ss.commit();
+
+            // 게시글 조회
             List<BoardDTO> boards = ss.selectList("jmqqq.detailBoard", b_no);
             request.setAttribute("boards",boards);
 
@@ -330,7 +336,7 @@ public class BoardDAO {
             request.setAttribute("boards", new ArrayList<BoardDTO>());
             return;
         }
-        int cnt = 5;
+        int cnt = 8;
 
         int totalPage = (int)Math.ceil((double)total / cnt);
         request.setAttribute("totalPage", totalPage);
@@ -420,9 +426,54 @@ public class BoardDAO {
         } finally {
             ss.close();
         }
-
-
     }
+
+    public static void like(HttpServletRequest request, HttpServletResponse response) {
+        SqlSession ss = null;
+
+        try {
+            ss = MyBatis.connect();
+
+            String b_no = request.getParameter("b_no");
+
+            // 임시 로그인 사용자
+            String u_id = "bo";
+
+            Map<String, String> data = new HashMap<>();
+            data.put("b_no", b_no);
+            data.put("u_id", u_id);
+
+            // 좋아요 여부 확인
+            int check = ss.selectOne("jmqqq.checkLike", data);
+
+            if (check == 0) {
+                ss.insert("jmqqq.addLike", data);
+            } else {
+                ss.delete("jmqqq.deleteLike", data);
+            }
+
+            // 변경사항 저장
+            ss.commit();
+
+            // 변경 후 좋아요 수 조회
+            int count = ss.selectOne("jmqqq.countLike", data);
+
+            response.setContentType("text/plain; charset=UTF-8");
+            response.getWriter().print(count);
+
+        } catch (Exception e) {
+            if (ss != null) {
+                ss.rollback();
+            }
+            e.printStackTrace();
+
+        } finally {
+            if (ss != null) {
+                ss.close();
+            }
+        }
+    }
+
 }
 
 

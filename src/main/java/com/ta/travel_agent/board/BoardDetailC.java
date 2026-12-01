@@ -16,6 +16,7 @@ public class BoardDetailC extends HttpServlet {
         //        게시글 조회
         BoardDAO.detail(request);
 
+
         request.setAttribute("content", "/jsp/board/board_detail.jsp");
         request.getRequestDispatcher("/index.jsp").forward(request, response);
     }
@@ -34,9 +35,6 @@ public class BoardDetailC extends HttpServlet {
         }
 
         BoardDAO.addComment(request, response);
-
-        
-
 
 //        request.setAttribute("content", "/jsp/board/board_detail.jsp");
 //        request.getRequestDispatcher("/index.jsp").forward(request, response);
