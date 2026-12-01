@@ -26,9 +26,8 @@
     </insert>
 
     <select id="getBoard" resultType="com.ta.travel_agent.board.BoardDTO">
-        select board.b_no, b_u_id, r_name, b_title, b_like, b_scrap, B_CREATED_DATE
-        from board,
-        region,
+        select board.b_no, b_u_id, r_name, b_title, b_like, b_scrap, b_view, B_CREATED_DATE
+        from board, region,
         (select b_no, count(*) as b_like
         From BOARD,
         Board_like
@@ -43,7 +42,7 @@
         and board.b_no = board_like.B_NO(+)
         and board.b_no = board_scrap.B_NO(+)
         and board.b_status = 'Y'
-
+        <!--    주제 선택하고 고정 되게     -->
         <if test="place != null and place != ''">
             AND b_region_no = #{place}
         </if>
@@ -55,18 +54,37 @@
         <if test="keyword != null and keyword != ''">
             AND LOWER(board.b_title) LIKE '%' || LOWER(#{keyword}) || '%'
         </if>
-
-        ORDER BY b_created_date DESC
+        <!-- 좋아요, 조회 순 -->
+        <choose>
+            <when test="sort == 'view'">
+                ORDER BY b_view DESC, b_created_date DESC
+            </when>
+            <when test="sort == 'like'">
+                ORDER BY NVL(board_like.b_like, 0) DESC, b_created_date DESC
+            </when>
+            <otherwise>
+                ORDER BY b_created_date DESC
+            </otherwise>
+        </choose>
     </select>
 
 <!--    게시글 조회 -->
     <select id="detailBoard" resultType="com.ta.travel_agent.board.BoardDTO">
-        select *
-        from board, region, category
-        where b_region_no = r_no and
-              b_cg_no = cg_no and
-              b_no = #{b_no} and
-              b_status = 'Y'
+        SELECT board.*,
+        r_name,
+        cg_name,
+        NVL(board_like.b_like, 0) AS b_like
+        FROM board, region, category,
+        (
+        SELECT b_l_b_no, COUNT(*) AS b_like
+        FROM board_like
+        GROUP BY b_l_b_no
+        ) board_like
+        WHERE b_region_no = r_no
+        AND b_cg_no = cg_no
+        AND board.b_no = board_like.b_l_b_no(+)
+        AND board.b_no = #{b_no}
+        AND b_status = 'Y'
     </select>
 
 <!--    댓글 -->
@@ -101,7 +119,7 @@
         from comments
         where c_parent_comment = #{value}
         and c_status = 'Y'
-        order by c_created_date ASC
+        order by c_created_date DESC
     </select>
 
 <!--    이미지 삽입-->
@@ -154,7 +172,7 @@
         b_region_no,
         b_cg_no
         FROM board
-        WHERE b_no = #{b_no}    q
+        WHERE b_no = #{b_no}
         AND b_status = 'Y'
     </select>
 
@@ -166,6 +184,46 @@
         c_updated_date = SYSDATE
         WHERE c_no = #{c_no}
     </update>
+
+<!--    게시글 조회수 증가 -->
+    <update id="increaseView">
+        update board
+        set b_view = NVL(b_view,0) + 1
+        where b_no = #{value}
+    </update>
+
+    <!-- 좋아요 여부 확인 -->
+    <select id="checkLike" resultType="int">
+        SELECT COUNT(*)
+        FROM BOARD_LIKE
+        WHERE B_L_B_NO = #{b_no}
+        AND B_L_U_ID = #{u_id}
+    </select>
+
+    <!-- 좋아요 등록 -->
+    <insert id="addLike">
+        INSERT INTO BOARD_LIKE
+        (B_L_NO, B_L_CREATED_DATE, B_L_B_NO, B_L_U_ID)
+        VALUES
+        (BOARD_LIKE_SEQ.NEXTVAL, SYSDATE, #{b_no}, #{u_id})
+    </insert>
+
+    <!-- 좋아요 취소 -->
+    <delete id="deleteLike">
+        DELETE FROM BOARD_LIKE
+        WHERE B_L_B_NO = #{b_no}
+        AND B_L_U_ID = #{u_id}
+    </delete>
+
+    <!-- 좋아요 수 조회 -->
+    <select id="countLike" resultType="int">
+        SELECT COUNT(*)
+        FROM BOARD_LIKE
+        WHERE B_L_B_NO = #{b_no}
+    </select>
+
+
+
 </mapper>
 
 

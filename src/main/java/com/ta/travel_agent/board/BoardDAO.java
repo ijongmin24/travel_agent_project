@@ -28,23 +28,31 @@ public class BoardDAO {
             String place = request.getParameter("place");
             String category = request.getParameter("category");
             String keyword = request.getParameter("keyword");
+            String sort = request.getParameter("sort");
+
+            // 기본 정렬은 최신순
+            if (sort == null || sort.isEmpty()) {
+                sort = "date";
+            }
 
             Map<String, String> params = new HashMap<>();
             params.put("place", place);
             params.put("category", category);
             params.put("keyword", keyword);
+            params.put("sort", sort);
             List<BoardDTO> boards = ss.selectList("jmqqq.getBoard", params);
 
             request.setAttribute("regions",regions);
             request.setAttribute("categories",categories);
             request.setAttribute("boards",boards);
+            request.setAttribute("sort", sort);
+
         } catch (Exception e) {
             e.printStackTrace();
         } finally {
             ss.close();
         }
     }
-
 
     public static int add(HttpServletRequest request) {
         SqlSession ss = null;
@@ -175,7 +183,13 @@ public class BoardDAO {
             ss = MyBatis.connect();
 
             String b_no = request.getParameter("b_no");
+            ss.commit();
 
+            // 조회수 증가
+            ss.update("jmqqq.increaseView", b_no);
+            ss.commit();
+
+            // 게시글 조회
             List<BoardDTO> boards = ss.selectList("jmqqq.detailBoard", b_no);
             request.setAttribute("boards",boards);
 
@@ -323,42 +337,46 @@ public class BoardDAO {
         List<BoardDTO> boards = (List<BoardDTO>) request.getAttribute("boards");
 
         request.setAttribute("currentPage", pageNum);
+
         int total = boards.size();
+        int cnt = 8;
 
-        if (total == 0) {
-            request.setAttribute("totalPage", 1);
-            request.setAttribute("boards", new ArrayList<BoardDTO>());
-            return;
-        }
-        int cnt = 5;
+        int totalPage = (int) Math.ceil((double) total / cnt);
 
-        int totalPage = (int)Math.ceil((double)total / cnt);
-        request.setAttribute("totalPage", totalPage);
         if (totalPage == 0) {
             totalPage = 1;
         }
+
         if (pageNum > totalPage) {
             pageNum = totalPage;
         }
+
         if (pageNum < 1) {
             pageNum = 1;
         }
 
-        int start = total - (cnt * (pageNum - 1));
-        int end = (pageNum == totalPage) ? -1 : start - (cnt + 1);
+        int start = (pageNum - 1) * cnt;
+        int end = Math.min(start + cnt, total);
 
         ArrayList<BoardDTO> items = new ArrayList<>();
-        for (int i = start - 1;  i > end; i--) {
-            items.add((boards.get(i)));
+
+        for (int i = start; i < end; i++) {
+            items.add(boards.get(i));
         }
+
+        request.setAttribute("currentPage", pageNum);
+        request.setAttribute("totalPage", totalPage);
         request.setAttribute("boards", items);
     }
 
-    public static void editBoard(HttpServletRequest request) {
+    public static int editBoard(HttpServletRequest request) {
         SqlSession ss = null;
+        int b_no = Integer.parseInt(request.getParameter("b_no"));
 
         try {
             ss = MyBatis.connect();
+
+//            List<BoardDTO> boards = new ArrayList<>();
 
             BoardDTO boards = new BoardDTO();
 
@@ -371,14 +389,18 @@ public class BoardDAO {
             int result = ss.update("jmqqq.editBoard", boards);
 
             if (result == 1) {
-                request.setAttribute("boards", "success");
+                ss.commit();
+                return b_no;
             } else  {
-                request.setAttribute("boards", "fail");
+                ss.rollback();
+                return 0;
             }
-
-            ss.commit();
         } catch (Exception e) {
             e.printStackTrace();
+            if (ss != null) {
+                ss.rollback();
+            }
+            return 0;
         } finally {
             if (ss != null) {
                 ss.close();
@@ -413,9 +435,55 @@ public class BoardDAO {
         } finally {
             ss.close();
         }
-
-
     }
+
+    public static void like(HttpServletRequest request, HttpServletResponse response) {
+        SqlSession ss = null;
+
+        try {
+            ss = MyBatis.connect();
+
+            String b_no = request.getParameter("b_no");
+
+            // 임시 로그인 사용자
+            String u_id = "bo";
+
+            Map<String, String> data = new HashMap<>();
+            data.put("b_no", b_no);
+            data.put("u_id", u_id);
+
+            // 좋아요 여부 확인
+//            int check = ss.selectOne("jmqqq.checkLike", data);
+
+//            if (check == 0) {
+                ss.insert("jmqqq.addLike", data);
+//            }
+//            else {
+//                ss.delete("jmqqq.deleteLike", data);
+//            }
+
+            // 변경사항 저장
+            ss.commit();
+
+            // 변경 후 좋아요 수 조회
+            int count = ss.selectOne("jmqqq.countLike", data);
+
+            response.setContentType("text/plain; charset=UTF-8");
+            response.getWriter().print(count);
+
+        } catch (Exception e) {
+            if (ss != null) {
+                ss.rollback();
+            }
+            e.printStackTrace();
+
+        } finally {
+            if (ss != null) {
+                ss.close();
+            }
+        }
+    }
+
 }
 
 
