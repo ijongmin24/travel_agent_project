@@ -15,8 +15,6 @@
     <div class="content">
         <div class="flex-box" style="display: flex; gap: 16px;">
             <button onclick="location.href='/board/add'">글쓰기</button>
-            <button>목록별로 보기</button>
-            <button>사진별로 보기</button>
             <div class="drop_down">
                 <select name="place" id="place">
                     <option value="">전체</option>
@@ -33,6 +31,11 @@
                         ${param.category == cg.cg_no ? 'selected' : ''}>
                                 ${cg.cg_name}</option>
                     </c:forEach>
+                </select>
+                <select name="sort" id="sort">
+                    <option value="date" ${sort == 'date' ? 'selected' : ''}>최신순</option>
+                    <option value="view" ${sort == 'view' ? 'selected' : ''}>조회순</option>
+                    <option value="like" ${sort == 'like' ? 'selected' : ''}>좋아요순</option>
                 </select>
             </div>
             <div class="search">

@@ -431,3 +431,18 @@ select * from image;
 update comments
 set c_status = 'Y'
 where c_status = 'N';
+
+SELECT b_no, b_view
+FROM board
+WHERE b_no = 81;
+
+SELECT column_name, data_type
+FROM user_tab_columns
+WHERE table_name = 'BOARD_LIKE'
+ORDER BY column_id;
+
+SELECT sequence_name
+FROM user_sequences
+WHERE sequence_name LIKE '%LIKE%';
+
+select * from BOARD_SCRAP;

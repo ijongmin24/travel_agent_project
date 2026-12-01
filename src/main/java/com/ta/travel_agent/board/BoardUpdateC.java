@@ -23,6 +23,8 @@ public class BoardUpdateC extends HttpServlet {
 
         BoardDAO.editBoard(request);
 
-        response.sendRedirect(request.getContextPath() + "/board");
+        int b_no = BoardDAO.editBoard(request);
+
+        response.sendRedirect("/board/detail?b_no=" + b_no);
     }
 }

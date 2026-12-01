@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="/css/detail.css">
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script src="/js/board/comment.js"></script>
+    <script src="/js/board/like.js"></script>
 </head>
 <body>
 <div class="container">
@@ -27,7 +28,6 @@
         <div>${b.cg_name}</div>
         <div>${b.r_name}</div>
         <div class="board_content">${b.b_content}</div>
-        </c:forEach>
         <%-- 이미지 출력 --%>
         <div class="board_images">
             <c:forEach items="${images}" var="img">
@@ -35,6 +35,22 @@
             </c:forEach>
         </div>
     </div>
+
+        <!-- 좋아요 / 스크랩 -->
+        <div class="board-actions">
+            <button type="button" id="likeBtn" data-no="${b.b_no}">
+                <img id="heartIcon"
+                     src="${pageContext.request.contextPath}/img/board/heart_empty.jpg"
+                     alt="좋아요"
+                     width="22">
+                좋아요 <span id="likeCount">${b.b_like}</span>
+            </button>
+
+            <button type="button" id="scrapBtn">
+                저장
+            </button>
+        </div>
+    </c:forEach>
 
 
     <div class="comment_write">
