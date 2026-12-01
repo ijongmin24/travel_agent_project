@@ -1,108 +1,1175 @@
-insert into EVENT values (EVENT_SEQ.nextval,2,1,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20130111_245%2Fschatje_1357834818982nEsLT_JPEG%2Fb_JSG_0557-6_%25BB%25E7%25BA%25BB.JPG&type=sc960_832','오타루 눈빛 거리 축제','오타루 운하 및 시내 일대', '매년 2월','눈과 얼음으로 만든 촛불 조형물로 도시를 밝히는 겨울 축제');
-insert into EVENT values (EVENT_SEQ.nextval,2,1,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTEwMDNfMjU4%2FMDAxNTcwMDg1NDIzMTk4.k08fWzNvEIVBh7oWVosjwCVcQaoLzZQ3qg4OS9HQqPMg.bJorPFmH-ag-x6eUl57L5OU_AWmeUSXPdAGfs-oohDQg.JPEG.net_suji%2FDSC00562.JPG&type=sc960_832','오타루 우시오 축제','오타루 항구 및 시내 중심부', '매년 7월 말','시민들이 춤과 퍼레이드에 참여하는 대표 여름 축제');
-insert into EVENT values (EVENT_SEQ.nextval,2,1,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNzEyMDlfMTAx%2FMDAxNTEyODIyMjQ4Mzgz.i-dSWfSSSPmm1Hjjd8uM4ZhZQbcYn7m4TVATO1cddcIg.icqb6owmYBHA-WTOI_P6SYoxPfstsDTf8DOtgmnXO_Qg.JPEG.lrishsc%2F%25BF%25C0%25C5%25B8%25B7%25E7%25BF%25EE%25C7%25CF05.jpg&type=sc960_832','오타루 운하 일루미네이션','오타루 운하', '겨울철','운하 주변의 역사적인 건물과 수변을 조명으로 장식하는 행사');
-insert into EVENT values (EVENT_SEQ.nextval,2,2,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA3MjZfMTQz%2FMDAxNzg1MDU5MDQwNzA2.oC53QlLDWjH9Hvv_7cQB4atj9RvKJQrJVps2E3Q99J8g.CKJ5r3IBWVnhHLDNPMHHtACMTolgJPer2p-kmKjr1x0g.PNG%2Fclipboard.png&type=sc960_832','하코다테 항구 축제','하코다테 시내 중심부','매년 8월 1~5일경','시민 퍼레이드와 불꽃놀이가 열리는 대표 여름 축제');
-insert into EVENT values (EVENT_SEQ.nextval,2,2,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAzMDZfMTY2%2FMDAxNzcyNzU2MTE0MTQ2.BYjdmhH0_914sx0q6nYrH0SictL97sZWvjHkDprtyLIg.0heD3ZKfb8h_TzMWJ4nvHv46QcoFasxeHxGgcNXgI4gg.JPEG%2FImage_fx_%25283%2529.jpg&type=sc960_832','고료카쿠 축제','고료카쿠 공원 및 주변','매년 5월','하코다테의 역사와 막부 말기 시대를 재현하는 역사 축제');
-insert into EVENT values (EVENT_SEQ.nextval,2,2,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTExMDdfMjk4%2FMDAxNzYyNDc4OTQ4OTI2.0Eym9seN_Tu5_sek-WkmlTNV19QcBaRRilqTc8SSJQIg.KQIiwalWXJHkPYoZnLq1HwuXeIQpASsWOFrCmd0Ex1Qg.JPEG%2FIMG_3453.jpeg&type=sc960_832','하코다테 크리스마스 판타지','하코다테 베이 에어리어','매년 12월','바다 위에 설치된 대형 크리스마스트리와 조명 행사');
-insert into EVENT values (EVENT_SEQ.nextval,2,21,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA1MjJfMjIw%2FMDAxNzE2MzUwNzA5Nzgx.0i8l-4wjil-0-zsVpg7jXSpEmBLztKobsDH0FGfjZ6wg.-SZ1gQ8d8G1eT8j95r1ioHKALljCO46SSk_ogGYqwNcg.PNG%2Fimage.png&type=sc960_832','후라노 라벤더 축제','팜 도미타 및 후라노 일대','6월 말~7월','보랏빛 라벤더 꽃밭과 향기 체험을 즐길 수 있는 행사');
-insert into EVENT values (EVENT_SEQ.nextval,2,21,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDExMDNfMzcg%2FMDAxNjA0MzM4NDU1MDE0.hhfM2sHRhdAihhc5SHkeup1U2_MI-ic2c7y8YakMmxsg.ID_fempgQIiZ3d4Jp3IjN6A394enIzRNvIeP86YVnXwg.JPEG.sneedle%2FDSC00286.JPG&type=sc960_832','후라노 배꼽 축제','후라노 시내','매년 7월 28~29일경','배에 얼굴을 그려 춤추는 독특한 지역 전통 축제');
-insert into EVENT values (EVENT_SEQ.nextval,2,21,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20110913_70%2Fsongnunsub_1315892709757dBs9l_JPEG%2FIMG_4640.JPG&type=sc960_832','후라노 와인·포도 축제','후라노 와인 공장 주변','매년 9월','지역 와인과 포도를 주제로 시음과 체험 행사를 진행');
-insert into EVENT values (EVENT_SEQ.nextval,2,22,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTAzMTFfNjYg%2FMDAxNzQxNjczMTEyNzk2._aNExpTZ86iPEExVWU7UW17JGCahji7P3WAe7V5R1rwg.XJfEYLaDR6w99cnK2NnYjMmBSHvYbESMYvDybJefZDgg.JPEG%2Fshutterstock_2547802535.jpg&type=sc960_832','비에이 헤이와 축제','비에이 시내','매년 8월','지역 주민과 관광객이 함께하는 여름 축제');
-insert into EVENT values (EVENT_SEQ.nextval,2,22,'https://search.pstatic.net/sunny/?src=https%3A%2F%2Fimg1.kakaocdn.net%2Fthumb%2FR1280x0.fjpg%2F%3Ffname%3Dhttp%3A%2F%2Ft1.kakaocdn.net%2Fbrunch%2Fservice%2Fuser%2FgU33%2Fimage%2FvzBE6JRKunzGVwnsxzT0JVlkJsw.jpg&type=sc960_832','비에이 건강 마라톤','비에이 시내 및 주변 농촌 지역','매년 6월','아름다운 언덕과 농촌 풍경을 달리는 마라톤 행사');
-insert into EVENT values (EVENT_SEQ.nextval,2,22,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEwMzBfMjEz%2FMDAxNzkzMzY0NDM3NTU3.otYorf8cnbtMoNiNnzKD2V0eA3MncKYycITWhMcTL3gg.CQrgSATFJF9sJHO22oflhdYnlVhXrwFmCdHhpIYQwvgg.PNG%2F%25BD%25BA%25C5%25A9%25B8%25B0%25BC%25A6_2026-10-30_213536.png&type=sc960_832','비에이 겨울 축제','비에이 시내','겨울철','눈과 얼음을 활용한 겨울 체험 및 지역 행사');
-insert into EVENT values (EVENT_SEQ.nextval,2,23,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMTJfMTA2%2FMDAxNzk0NDgzMTQwMjA3.PQuKEQYOASB1fubzJcTqW_9HaI-UzbGuMkzdm8VoYR0g.pd-TQ3PtbSLhifZ0CR_WEoGNBdQgwg7jZuzPwMgSBp8g.PNG%2F735ff13d-35cf-4a62-b474-ff613f91481c.png&type=sc960_832','아사히카와 겨울 축제','이시카리강 아사히바시 주변','매년 2월','대형 눈 조각상과 눈썰매 등 겨울 체험을 즐기는 축제');
-insert into EVENT values (EVENT_SEQ.nextval,2,23,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTEwMTRfMTcw%2FMDAxNTcxMDUyNDI1MzY1.ky8TTQQsW4zuerGrquZsKCHh-DOevCGtsT5s9ppqO40g.peyPazOlIunrVTvrkInzgwMeggDXm6T-frp_8HJzjn0g.JPEG.rsh12781%2F20190803_194906.jpg&type=sc960_832','아사히카와 여름 축제','아사히카와 시내','매년 7~8월','퍼레이드와 시민 참여형 행사가 열리는 여름 축제');
-insert into EVENT values (EVENT_SEQ.nextval,2,23,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20150421_248%2Ftmart0302_1429627524770Kqkgq_JPEG%2F116048.jpg&type=sc960_832','아사히카와 디자인 위크','아사히카와 시내 디자인 관련 시설','매년 여름철','가구와 공예품 등 지역 디자인 산업을 소개하는 행사');
-insert into EVENT values (EVENT_SEQ.nextval,2,24,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMjEyMThfMTcg%2FMDAxNjcxMzQ2NTU4MDk3.cPK0EMI0hVeY3HrYSdupINzrSHGk7xF9TzVeq0DJ4JEg.1G_yYazKRDmHe5E7yk3gyMe6eteMMODk3Nt2N8Zzqycg.JPEG.nanzzang00%2F12-20-6.jpg&type=sc960_832','지옥 축제','노보리베쓰 온천 거리','매년 8월 마지막 주','지옥 계곡의 전설을 바탕으로 한 도깨비 퍼레이드와 공연');
-insert into EVENT values (EVENT_SEQ.nextval,2,24,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20160809_163%2Fjunef_1470742895364XzowV_JPEG%2FIMG_0944.JPG&type=sc960_832','노보리베쓰 온천 축제','노보리베쓰 온천 거리','매년 2월','온천의 번영과 건강을 기원하는 전통 행사');
-insert into EVENT values (EVENT_SEQ.nextval,2,24,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20151028_181%2Fdr_hwang_1446017515750tlgpr_JPEG%2FIMG_9940.JPG&type=sc960_832','노보리베쓰 오니비 축제','노보리베쓰 온천 거리','겨울철','도깨비를 테마로 한 불빛과 전통 공연 행사');
-insert into EVENT values (EVENT_SEQ.nextval,2,25,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20110402_102%2Fmsec79_1301672582682YsuIk_JPEG%2FDSC07511.JPG&type=sc960_832','구시로 항구 축제','구시로 시내 및 항구 주변','매년 8월','퍼레이드와 불꽃놀이가 진행되는 여름 축제');
-insert into EVENT values (EVENT_SEQ.nextval,2,25,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxODA5MDRfMTI3%2FMDAxNTM2MDM2NTM3OTM1.JXooDXikFrTFitBnFLwpfiym2FIj4ijVJoFHXjwWu4Qg.i77CuXHAhQ16IqlEKlaDqHnznVK92zuXFlefJIBbweMg.JPEG.nhkuhak%2F17bd7639a0e11bbfa9dbf6fd643eb704.jpg&type=sc960_832','마리모 축제','아칸호 주변','매년 10월','아칸호의 천연기념물 마리모를 보호하기 위한 전통 행사');
-insert into EVENT values (EVENT_SEQ.nextval,2,25,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTA3MTJfNTgg%2FMDAxNTYyOTQzMDk3NTcw.Mu7f0DPBC36gZaobpwSDkrlDuByWeSCRew3ICM7spjYg.hVLmgnHn2zHoz9oC08sd2N-zVBOva64G_UfxCi6EEFIg.JPEG.frances700%2Foutput_3733208187.jpg&type=sc960_832','아칸호 얼음 축제','아칸호 온천 지역','매년 2~3월','얼어붙은 호수에서 겨울 풍경과 다양한 체험을 즐기는 축제');
-insert into EVENT values (EVENT_SEQ.nextval,2,26,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA3MjJfMTQ3%2FMDAxNzg0NzAwODM0MDky.PzBDBF2aUdBPDybmYGaCU-yIvomJjdBaWsfC5anx_D0g.H_9T8oYJc1WXG0561sy_zmQpJMH3xZcosPeje55yj0wg.JPEG%2F900_20260717_201859.jpg&type=sc960_832','시레토코 파노라마 축제','우토로 온천 지역','여름~가을','시레토코의 자연과 지역 먹거리를 즐기는 관광 행사');
-insert into EVENT values (EVENT_SEQ.nextval,2,26,'https://search.pstatic.net/common/?src=http%3A%2F%2Fcafefiles.naver.net%2FMjAxODExMjhfMjMz%2FMDAxNTQzMzg2OTI1MTk4.9qfTqBECuJSkvFMLooUkUNt0LaxE01VhluTot5Nfe0Yg.ta1PZtKoNRa_D5I2HkLYKZ8eVyjoZdf1iFrP5lCxyJog.JPEG.mangopp51%2FIMG_20170206_184038.jpg&type=sc960_832','시레토코 유빙 페스티벌','시레토코 우토로 지역','매년 2월','겨울철 유빙을 주제로 한 조명과 체험 행사');
-insert into EVENT values (EVENT_SEQ.nextval,2,26,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA1MTBfMTI5%2FMDAxNzQ2ODc3Mzk1NjIy.bWpA9pouehpswVkcji6hIBIws_MpsbxMdqloD4mrMawg.rocsZp1ArwzRgcYso4ak8hk3X5FwEeIolfKa4MSSEzsg.JPEG%2FIMG_7570.jpg&type=sc960_832','시레토코 연어 축제','샤리정 일대','매년 9월경','지역의 대표 수산물인 연어를 주제로 한 먹거리 행사');
-insert into EVENT values (EVENT_SEQ.nextval,2,27,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20150510_236%2Fchecil00_1431224263073w9xR1_JPEG%2FNaverBlog_20150510_111742_11.jpg&type=sc960_832','니세코 하나조노 불꽃놀이','니세코 하나조노 리조트','여름철','산과 자연을 배경으로 펼쳐지는 불꽃놀이 행사');
-insert into EVENT values (EVENT_SEQ.nextval,2,27,'https://search.pstatic.net/common/?src=http%3A%2F%2Fcafefiles.naver.net%2F20130822_92%2Foospyal_1377111498064jOPjc_JPEG%2F%25C3%25E0%25C1%25A61.jpg&type=sc960_832','니세코 가을 식문화 축제','니세코 지역','매년 9월경','지역 농산물과 먹거리를 소개하는 행사');
-insert into EVENT values (EVENT_SEQ.nextval,2,27,'https://search.pstatic.net/sunny/?src=https%3A%2F%2Fres.klook.com%2Fimage%2Fupload%2Fw_750%2Ch_469%2Cc_fill%2Cq_85%2Fw_80%2Cx_15%2Cy_15%2Cg_south_west%2Cl_Klook_water_br_trans_yhcmh3%2Factivities%2Fd56ayr2ugbzwoh2qso7z.jpg&type=sc960_832','니세코 스노우 시즌 이벤트','니세코 스키 리조트 일대','12월~3월','겨울철 눈과 지역 관광을 중심으로 진행되는 체험 행사');
-insert into EVENT values (EVENT_SEQ.nextval,2,28,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20130328_154%2Fjapanian_yum_1364435525143W0iHT_JPEG%2F19825a.jpg&type=sc960_832','도야호 롱런 불꽃놀이','도야호 호숫가','매년 4월 말~10월 말','약 6개월 동안 매일 밤 진행되는 호수 위 불꽃놀이');
-insert into EVENT values (EVENT_SEQ.nextval,2,28,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA4MjVfMjA4%2FMDAxNzg3NjQwNTU0NTQz.0QRK7Mz4NLBXP7vSwvHUqSQvoPSqvYnZ9XmJWerSyrAg.BBjxeWsc_MLPnNQ2r8ZQJrJl9C_KDkrRupSTyyDa4_8g.PNG%2F%25B5%25B5%25BE%25DF%25C8%25A3_%25BA%25D2%25B2%25C9%25B3%25EE%25C0%25CC.png&type=sc960_832','도야호 온천 여름 축제','도야호 온천 거리','매년 여름','지역 주민과 관광객이 함께하는 여름철 행사');
-insert into EVENT values (EVENT_SEQ.nextval,2,28,'https://search.pstatic.net/common/?src=http%3A%2F%2Fcafefiles.naver.net%2F20160331_160%2Fstoryofaki_1459390206365iV8oz_JPEG%2Fcontent_004.jpg&type=sc960_832','도야호 만화·애니메이션 축제','도야호 온천 거리','여름철','만화와 애니메이션을 주제로 한 전시와 코스프레 행사');
-insert into EVENT values (EVENT_SEQ.nextval,14,29,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxODEwMzBfMjM5%2FMDAxNTQwODc5NDA0OTAx.g3EB_YamtEzmtmeYGRGJQZuQ_ksp3SSoLZSBo_ubBzog.IPA_5w5nBQcACNokuu5vl-UNK24hUWvYByaqFBqVqKog.JPEG.hyosun1214%2FIMG_4671.JPG&type=sc960_832','기치조지 가을 축제','무사시노 하치만구 및 기치조지 시내','매년 9월','신을 모신 가마인 미코시를 들고 거리를 행진하는 전통 축제');
-insert into EVENT values (EVENT_SEQ.nextval,14,29,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMjAzMTlfMjQ2%2FMDAxNjQ3NjgwMzcwNDk4.DOLr2Sl4it2dE-cb5vm-PRxVwbCG_EAX--ambiGuq3gg.89W3Cbok6faqYHaL9f9fjshaecE9jMpzCP35o359S4cg.JPEG.bmjkorean%2F116.jpg&type=sc960_832','이노카시라 공원 벚꽃 축제','이노카시라 공원','매년 3~4월','벚꽃 개화 시기에 맞춰 공원에서 봄철 행사가 진행됨');
-insert into EVENT values (EVENT_SEQ.nextval,14,29,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA5MDRfMjQ3%2FMDAxNzI1NDUyNzQ2OTE0.bcJsBKtpfDKQspdAPX20t6I0YONMafpBH8s3jHEWdOAg.M7gKxJEBv218SZrAkiBSh3VWDWxZhtgUGNdUQKIdnb4g.PNG%2F1.png&type=sc960_832','기치조지 음악 축제','기치조지 역 주변','매년 가을','거리 곳곳에서 음악 공연을 즐길 수 있는 지역 행사');
-insert into EVENT values (EVENT_SEQ.nextval,14,30,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20150306_174%2Fswdresort_1425605967910qhJls_JPEG%2F4.jpg&type=sc960_832','오메 매화 축제','요시노 바이코 일대','매년 2~3월','매화꽃이 만개하는 시기에 열리는 봄철 관광 행사');
-insert into EVENT values (EVENT_SEQ.nextval,14,30,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTAxMDVfMTgg%2FMDAxNzM2MDM1MDgzMTA0.4xYytobBNZwW06_sdNctcmTic88dvzdJ8i40IHvfS80g.kpGjkn0k13zIJxt9qRnugSM7H3cJt9cmZZveRc5ijBYg.JPEG%2FIMG_1446.jpg&type=sc960_832','오메 다루마 시장','JR 오메역 주변','매년 1월 12일','일본 전통 행운 장식품인 다루마를 판매하는 시장');
-insert into EVENT values (EVENT_SEQ.nextval,14,30,'https://search.pstatic.net/common/?src=http%3A%2F%2Fcafefiles.naver.net%2FMjAxNzAxMTdfMjEg%2FMDAxNDg0NjE2MTMzMzUy.9n2qJT7GuUvknnyjra0m4_wx0wlhK60Nu6kZF8dzHeog.z8CoCP9n0NsI1uWlyl_qIcNH5TN3KmBCyTlkrmbuuhEg.JPEG.jh820227%2Flife-size-patlabor-watched-over-tokyo-marathon-2015.jpg&type=sc960_832','오메 마라톤','오메 시내','매년 2월','오메의 자연과 시내 풍경을 달리는 지역 마라톤 대회');
-insert into EVENT values (EVENT_SEQ.nextval,14,31,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA0MTFfMjcy%2FMDAxNzc1ODM3ODA2MTU4.fo1ZX-QMZuoWYHBWmJYxbSXzXvdOiMumHKn6Jobier0g.0d3xHBjloaBcdzNm13Vtl0yMp-DC6jrC6poF3P0pz1kg.JPEG%2F%25BD%25BA%25C5%25A9%25B8%25B0%25BC%25A6_11-4-2026_11022_www.japan.travel.jpeg&type=sc960_832','다카오산 봄 축제','다카오산 야쿠오인','매년 4월','봄을 맞아 전통 의식과 공연이 진행되는 행사');
-insert into EVENT values (EVENT_SEQ.nextval,14,31,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20090819_180%2Fsulistar_1250690413830Krdh5_jpg%2F4_sulistar.jpg&type=sc960_832','다카오산 신록 축제','다카오산 및 케이블카 주변','매년 4~5월','신록이 아름다운 봄철에 자연을 즐기는 관광 행사');
-insert into EVENT values (EVENT_SEQ.nextval,14,31,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDEwMjhfMjYy%2FMDAxNzMwMTIxNzE1MTc3.OcaPIRJ8kv8tFxioGnwKz-byANToN7o-eAbibHpQ4rcg.xP4JhvGeH5OQYAOZA5PZCJM2EPfg6ONvV_RfiyoC47Qg.JPEG%2F1916475.jpg&type=sc960_832','다카오산 단풍 축제','다카오산','매년 11월','산 전체의 단풍을 감상할 수 있는 가을철 행사');
-insert into EVENT values (EVENT_SEQ.nextval,14,32,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA3MDdfNTQg%2FMDAxNzgzMzkzMzI4ODI4.-Da3DnSKAtICrAU77QcR3FoT7uZ7PrCKyAphfkordDgg.1qv5N-UxWnX3kezaEsmCsucAn0Os0BAo4cseWGKtzPgg.JPEG%2Fh28_00003.jpg&type=sc960_832','오쿠타마 납량 불꽃놀이','오쿠타마역 주변','매년 8월','산과 강을 배경으로 진행되는 여름 불꽃놀이 행사');
-insert into EVENT values (EVENT_SEQ.nextval,14,32,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20101123_49%2Fdhken_1290491218793SPcze_JPEG%2FSAM_2063.JPG&type=sc960_832','오쿠타마 단풍 축제','오쿠타마 호수 및 주변 지역','매년 11월','아름다운 단풍과 자연을 즐기는 가을 관광 행사');
-insert into EVENT values (EVENT_SEQ.nextval,14,32,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20120710_114%2Fsr120505_1341880511164DoKOK_JPEG%2FIMG_1688.JPG&type=sc960_832','오쿠타마 관광 축제','오쿠타마 지역 관광 명소','봄~가을','지역 특산품과 자연 체험을 소개하는 관광 행사');
-insert into EVENT values (EVENT_SEQ.nextval,14,33,'https://search.pstatic.net/common/?src=http%3A%2F%2Fcafefiles.naver.net%2FMjAxODA3MjRfMjMy%2FMDAxNTMyNDEwNTgxMjcy.js5CEXS23ORR5D8NG9nSBWo0qd5VoIWNvRKi9izJTlgg.Th6v-uHwfSNGuJCXRMWL2fk3JWG1vd8GabGqruAzMhMg.JPEG.drj4tre%2Ff4.jpg&type=sc960_832','하치오지 축제','하치오지역 주변 시내','매년 8월','화려한 수레와 전통 공연이 펼쳐지는 대규모 여름 축제');
-insert into EVENT values (EVENT_SEQ.nextval,14,33,'https://search.pstatic.net/common/?src=http%3A%2F%2Fcafefiles.naver.net%2FMjAxOTA4MjhfMjIx%2FMDAxNTY2OTYxMjI3OTA0.RGnnajz8PE3zS-vBD2ZB0xzHXEsNafYOGYjzNcIWb1Qg.4fl4b1RBaC7-7iurSbeCtagN61j-hB-R0m69JA1dBRkg.JPEG%2F001.jpg&type=sc960_832','하치오지 은행나무 축제','고슈 가도 은행나무 거리','매년 11월','은행나무 가로수의 단풍과 지역 먹거리를 즐기는 행사');
-insert into EVENT values (EVENT_SEQ.nextval,14,33,'https://search.pstatic.net/common/?src=http%3A%2F%2Fcafefiles.naver.net%2FMjAxOTA5MDNfNzEg%2FMDAxNTY3NDc2MDg1NTMw.YPTRLC7mtwapume-unZ4LBLf-obmbnuEkccbKKu-JFUg.FLKLLDMSkO3nlaMtojtIw7ulssG-6M270jj9g8fKzwYg.PNG%2F%25C4%25B8%25C3%25B3_2019_08_25_09_55_42_334.png&type=sc960_832','하치오지 불꽃놀이','후지모리 공원 주변','매년 7~8월','여름밤을 장식하는 대규모 불꽃놀이 행사');
-insert into EVENT values (EVENT_SEQ.nextval,14,34,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20160320_108%2Fyumichuuu_1458484428006yHXkk_JPEG%2FC360_2015-09-12-16-37-59-128.jpg&type=sc960_832','미타카 시민 축제','미타카역 주변 및 시내','매년 10월','지역 주민들의 공연과 먹거리 부스가 운영되는 행사');
-insert into EVENT values (EVENT_SEQ.nextval,14,34,'https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F005%2F2018%2F08%2F23%2F201808231837_11150923998052_1_20180823183904834.jpg&type=sc960_832','미타카 국제 애니메이션 페스티벌','미타카시 내 문화시설','개최 회차별 상이','애니메이션 작품과 영상 문화를 소개하는 지역 문화 행사');
-insert into EVENT values (EVENT_SEQ.nextval,14,34,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzAzMjhfMTMg%2FMDAxNjc5OTc3MDg3MDE2.NIHgSlGph6GJkp_01ZBd0S50FSfIgLJUAnMoAs112I8g.oJNk572mGcGQH1KzQs1Jwd6a3JGmGI6gfxd0kiK0hLYg.JPEG.donguli2%2FIMG_2261.jpg&type=sc960_832','이노카시라 공원 벚꽃 행사','이노카시라 공원','매년 3~4월','미타카와 무사시노 지역에 걸쳐 있는 공원에서 열리는 봄철 행사');
-insert into EVENT values (EVENT_SEQ.nextval,14,35,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTA2MTVfMzgg%2FMDAxNTYwNTUyODM2NTY4.4TW4Ph_IK2bU6t1X3oSf_CoAc9jMLgluNKhpVhE_7dMg.z5nNzJw4GzDPBDCButhmj8m-MR0xuLyqrAoJsHoJjiAg.JPEG.vxzxz%2F20190612_160243.jpg&type=sc960_832','시바마타 타이샤쿠텐 절 행사','시바마타 타이샤쿠텐','연중 특정 행사일','오래된 사찰을 중심으로 전통 의식과 지역 행사가 진행됨');
-insert into EVENT values (EVENT_SEQ.nextval,14,35,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNzA4MDlfMjk3%2FMDAxNTAyMjgwMzU1MzEx.uRMWrsaOhDsvSnXCT5tX-cFJlaLJ8prsAh-YqsrnL9og.JtteQoV4KKCbQBZF_BD0Y-OIXY48IVqN1LYhlPUDtkgg.JPEG.crop0302%2F301.JPG&type=sc960_832','가쓰시카 불꽃놀이','에도가와 강변','매년 7월','시바마타 인근 강변에서 펼쳐지는 대규모 여름 불꽃놀이');
-insert into EVENT values (EVENT_SEQ.nextval,14,35,'https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F056%2F2017%2F01%2F05%2F20170105_01_2_99_20170201174608.jpg&type=sc960_832','시바마타 지역 축제','시바마타 상점가 및 주변','가을철','전통 상점가와 지역 문화를 체험할 수 있는 행사');
-insert into EVENT values (EVENT_SEQ.nextval,14,36,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTA1MDZfMTM3%2FMDAxNTU3MTI2NzUzNTg1.2bFpL4-tlTQJ07UnDVKrHYKUGZydcW40Fd_jCbwMTEEg.HmxodGkSY-9o1zopMKhKHZ_LFTLyryWFPuMekdipN80g.JPEG.bb00dd%2F19.jpg&type=sc960_832','네즈 신사 철쭉 축제','네즈 신사','매년 4~5월','다양한 철쭉꽃을 감상할 수 있는 봄철 꽃 축제');
-insert into EVENT values (EVENT_SEQ.nextval,14,36,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNzA4MzBfMjIy%2FMDAxNTA0MDYzNDY4MTEy.XAFxZQzlHTlcrBuhgA44C-g1-okWgcGtPbHqdOzDcnYg.tHoYvKvJtXJ_XAMVbjETjf3MOwGhbw3oWxMnKdYmiGEg.JPEG.zenzang75%2FP1011390.jpg&type=sc960_832','야나카 지역 축제','야나카 긴자 상점가','여름~가을','전통 상점가를 중심으로 진행되는 지역 행사');
-insert into EVENT values (EVENT_SEQ.nextval,14,36,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEwMjRfMjQ0%2FMDAxNzkyNzkyMTIzNjUz.2UYbX8D_U5BUKKxxXv3MdX2uzM1MDmSXly3GN-nBVJsg.xJvSIEfb_iQ4C0PEdYBIzHzO-lQmCAF5A1OGTNH1ji0g.PNG%2Fimage.png&type=sc960_832','도리노이치 축제','도쿄도 내 각 신사 및 사찰','매년 11월','행운을 부르는 갈퀴 장식품을 판매하는 일본 전통 시장 행사');
-insert into EVENT values (EVENT_SEQ.nextval,14,37,'https://search.pstatic.net/common/?src=http%3A%2F%2Fcafefiles.naver.net%2FMjAxODAyMDdfNjIg%2FMDAxNTE3OTcwMjM5Njk3.SQYnIGDkpAt5nwvedFceN-0MGBh2dVjctR_ozDQSxEcg.3Nnvew5z_cIVS_5LPHzXxMF4nbj7m2bMNH3RxrpHJWAg.JPEG.jh820227%2F1-1.jpg&type=sc960_832','이즈오시마 동백 축제','오시마 공원 및 섬 일대','매년 1~3월','섬 곳곳에 피는 동백꽃을 감상하는 대표적인 겨울·봄 축제');
-insert into EVENT values (EVENT_SEQ.nextval,14,37,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDA0MjhfNzQg%2FMDAxNTg4MDgwNDYzODIz.iRrtFD-zQAgAYVYyHtxFwodcSjHT2NVVOV6VEJJVUTUg.ewj34GQEHEkZecjAjz5rKvQyh57YYcsV1yFicosC0e4g.JPEG.boyswish%2F%25BF%25C0%25BD%25C3%25B8%25B6_66.jpg&type=sc960_832','이즈오시마 여름 축제','모토마치 항 주변','매년 여름','전통 공연과 지역 주민들의 참여로 이루어지는 여름 행사');
-insert into EVENT values (EVENT_SEQ.nextval,14,37,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20130815_159%2Fdkrktkfkd_1376493620896sj29m_JPEG%2FiPad_14.jpg&type=sc960_832','오시마 불꽃놀이','이즈오시마 해안 지역','여름철','섬의 바다를 배경으로 진행되는 여름 불꽃놀이');
-insert into EVENT values (EVENT_SEQ.nextval,14,38,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA3MjJfODcg%2FMDAxNzIxNjAxNjgyMzA3.EWRfGc3w9MSn1cUecYiGc9OYPLoi_y_-3KVaRPaRUJkg.5O8aBSv74lhcw7eZbgk401Xy1fPMDo66wx8jAmAn-Nog.JPEG%2FIMG_0569.jpg&type=sc960_832','보닌 페스티벌','지치지마 오가사와라','매년 여름','섬의 전통 음악과 춤, 지역 문화를 소개하는 축제');
-insert into EVENT values (EVENT_SEQ.nextval,14,38,'https://search.pstatic.net/common/?src=http%3A%2F%2Fimage.nmv.naver.net%2Fblogucc28%2F2017%2F11%2F18%2F80%2F0c68662a1e59bff9f7e78e3f544369cae776_ugcvideo_270P_01_16x9_logo.jpg&type=sc960_832','오가사와라 축제','지치지마 및 하하지마','여름철','지역 주민과 관광객이 함께 즐기는 섬 문화 행사');
-insert into EVENT values (EVENT_SEQ.nextval,14,38,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEwMzFfMzAg%2FMDAxNzkzNDQ0NjA4ODU4.JKnARQIGayYBJhD2lyU_3rrrVM2eGKW5_hPoo8mhbAUg.h9TTXrPU-kEeobaJYATAUwy8OZINyr6vty48--8NIqkg.JPEG%2Fimg1.jpg&type=sc960_832','오가사와라 고래 관찰 시즌 행사','지치지마 주변 해역','겨울~봄','섬 주변 바다를 찾는 고래를 관찰하는 자연 관광 행사');
-insert into EVENT values (EVENT_SEQ.nextval,28,39,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxODEwMTBfMTQ4%2FMDAxNTM5MTI5MDY2NTcx.L3lMSlhV4n9dtarlKwlXtLZ8J7qk6mWujf9apNMJfFYg.nvTiIUO9BU6d2mBLYhzgHQ1uRTjtUd20DGK6Zou-i-8g.JPEG.haatz2009%2Fshutterstock_1075555790.jpg&type=sc960_832','도요노 가을 축제','도요노정 지역 신사 및 마을','매년 10월','지역 주민들이 참여하는 전통 가을 행사');
-insert into EVENT values (EVENT_SEQ.nextval,28,39,'https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F469%2F2018%2F06%2F05%2F0000304706_001_20180606044935863.jpg&type=sc960_832','도요노 반딧불이 관찰 행사','도요노정 하천 및 자연 지역','매년 6월경','여름밤 반딧불이를 관찰하는 자연 체험 행사');
-insert into EVENT values (EVENT_SEQ.nextval,28,39,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTExMTBfMjU3%2FMDAxNTczMzU5NDE1NTQ1.8xo-z2nA9KQRpuLI4rRtaMP_JKTIsfD6zmN75CMO7xog.rAOBxV3brT-H4drs9kz8FHSsDSReaMPXzrOd3KabNBAg.JPEG.osso1220%2F20191110_101309.jpg&type=sc960_832','도요노 농산물 축제','도요노정 관광 안내 시설 및 지역 행사장','가을철','지역에서 생산한 농산물과 먹거리를 소개하는 행사');
-insert into EVENT values (EVENT_SEQ.nextval,28,40,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNzA4MDVfMjI3%2FMDAxNTAxOTExODM5MjI4.mZqnJEtiF1nef15mlEKg6V0Gwo4Kh54aU0mncyzEP8Eg.EPQsdurpXRC5kRCfimxwJWwlToBHbVkYBTfmez93QHMg.JPEG.bpkarijju%2F11.jpg&type=sc960_832','사카이 축제','사카이 시내 중심부','매년 10월','역사 퍼레이드와 전통 공연이 펼쳐지는 대표적인 지역 축제');
-insert into EVENT values (EVENT_SEQ.nextval,28,40,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20121129_35%2Fsuni2park_1354116807652lPpbp_JPEG%2F03.%25BB%25E7%25C4%25AB%25C0%25CC.21.jpg&type=sc960_832','다이센 공원 녹색 축제','다이센 공원','봄~가을','꽃과 정원, 지역 녹지 문화를 소개하는 행사');
-insert into EVENT values (EVENT_SEQ.nextval,28,40,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20160308_258%2Fjjangyu1004_145741608559244fGv_JPEG%2Fyjuert.jpg&type=sc960_832','하베스트 힐 계절 꽃 축제','사카이 녹색 뮤지엄 하베스트 힐','계절별 개최','코스모스 등 계절 꽃을 감상하고 농촌 체험을 즐기는 행사');
-insert into EVENT values (EVENT_SEQ.nextval,28,41,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20130524_283%2Ftjddbsgl11_1369374708613V6SA3_JPEG%2F3.jpg&type=sc960_832','스이타 축제','스이타 시내','매년 7월','퍼레이드와 춤, 공연 등이 열리는 시민 참여형 여름 축제');
-insert into EVENT values (EVENT_SEQ.nextval,28,41,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDEwMTdfMTU1%2FMDAxNzI5MTUyNTkwNzY0.b5ngspA0WIgcorHa2r51xDaIAxXr9L3588yb5wNKMZIg.3-BBYnfLEz6PI70V4KlE2af-mMyhlwWe3PO3zL5MCwQg.JPEG%2F25381993_s.jpg&type=sc960_832','엑스포 기념공원 벚꽃 축제','엑스포 기념공원','매년 3~4월','넓은 공원에서 벚꽃과 봄철 야외 행사를 즐기는 축제');
-insert into EVENT values (EVENT_SEQ.nextval,28,41,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20130524_76%2Ftjddbsgl11_1369374708469vrMkx_JPEG%2F2.jpg&type=sc960_832','스이타 시민 축제','스이타 시내 행사장','가을철','지역 문화와 시민들의 공연을 소개하는 행사');
-insert into EVENT values (EVENT_SEQ.nextval,28,42,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA5MjBfMjA2%2FMDAxNzU4MzYxMzk1NDcy.LrGXtuiE7lOdyvA4QluBHZjzj_w3yQydDN-WbNs94hkg.0yCrL6PzFDW0SNKH-vLGBec4aeHQhS1XmbgK5l6UksEg.JPEG%2F20240915_184652.jpg&type=sc960_832','히라카타 시민 축제','히라카타 시내','매년 8월','지역 주민들의 공연과 다양한 먹거리 부스가 열리는 축제');
-insert into EVENT values (EVENT_SEQ.nextval,28,42,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA4MTlfNjYg%2FMDAxNjkyNDAwNTM0MTU3.fn-HxGZAc9Q1j5Kvmhpp86gsxM2ocS0xIx07pWSvTnIg.XG7ey-VLxZ7ngHUofPBZeV5wx12jftl7tIfxVRPYy_Eg.JPEG.obackaei%2F1_2.jpg&type=sc960_832','히라카타 공원 계절 이벤트','히라카타 파크','연중 계절별','계절에 맞춰 꽃과 조명, 문화 행사가 진행되는 테마파크 이벤트');
-insert into EVENT values (EVENT_SEQ.nextval,28,42,'https://search.pstatic.net/common/?src=http%3A%2F%2Fimage.nmv.naver.net%2Fblog_2022_07_02_1627%2Fc22c353c-f9fa-11ec-a120-505dacfbaa5c_01.jpg&type=sc960_832','요도가와 강변 행사','요도가와 하천 주변','봄~가을','강변에서 지역 주민과 관광객이 즐기는 야외 행사');
-insert into EVENT values (EVENT_SEQ.nextval,28,43,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA1MDVfNjYg%2FMDAxNzc3OTM2NzQ1Mzg2.RxuTKuubptLmk_YnUoH5oGCHQDyStKex905kIsl1GQUg.D7sHvVkJs5glyeKuF7SV7K-iSsZXN4N9A22K9_oFyCwg.JPEG%2F900_1777936734871.jpg&type=sc960_832','다카쓰키 재즈 스트리트','다카쓰키역 주변 시내','매년 5월','거리 곳곳에서 다양한 재즈 공연이 진행되는 음악 축제');
-insert into EVENT values (EVENT_SEQ.nextval,28,43,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA1MDVfMTE4%2FMDAxNzc3OTM2NzQ3MTQ2.KJOIAlGMcYsOmkCSC-OfF_8ZSTgfkxEDw1EPVQ7TBTog.zqq0teAF1c_a1WfPK_iyThZdccAO4aU9ipYTgbsRc1kg.JPEG%2F900_1777936734665.jpg&type=sc960_832','다카쓰키 축제','다카쓰키 시내','매년 8월','지역 주민들의 퍼레이드와 공연, 먹거리 행사가 진행됨');
-insert into EVENT values (EVENT_SEQ.nextval,28,43,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTAzMjlfMTQy%2FMDAxNTUzODI3MTM3NzQx.g3rJ8SKpi_OdM0sxudzUdnnfe0knjQ-iIlByQJOttREg.siEW_K_q6wC5OH-_LXNw088e60vXKYG525eMhcfI96Mg.JPEG.happyjin7900%2F201_right.jpg&type=sc960_832','아쿠타가와 벚꽃 축제','아쿠타가와 강변','매년 3~4월','강변을 따라 피는 벚꽃을 감상하는 봄철 행사');
-insert into EVENT values (EVENT_SEQ.nextval,28,44,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA5MTNfMjU4%2FMDAxNzU3NzM1OTk4NzU2.ckP0TpLu4tElN_X5UK8vWDoftmSY6AKIX-JRcsivQvMg.6dQQeV72q3PN86ERsjgR8Ii3OmY6c7giDZ4t01ydsUgg.JPEG%2FIMG_0590.jpg&type=sc960_832','기시와다 단지리 축제','기시와다 시내 및 기시와다성 주변','매년 9월','거대한 전통 수레인 단지리를 끌고 거리를 행진하는 유명 축제');
-insert into EVENT values (EVENT_SEQ.nextval,28,44,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MjRfMTY3%2FMDAxNzkwMjM4Mjc2ODY2.TT_lA1SsGyAFlRtPR6DW5xCTX0BPVHV7MW5XoZY0KeUg.MnQ_m09FMyfYo84ijbaLVhjlkSDLbhWrZ4npT-CC1hAg.JPEG%2FIMG_3075.jpeg&type=sc960_832','기시와다 봄 축제','기시와다 시내 신사 및 마을','매년 봄','지역 전통과 주민 문화를 소개하는 봄철 행사');
-insert into EVENT values (EVENT_SEQ.nextval,28,44,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA1MTFfMjAw%2FMDAxNzc4NDk0Nzg3NTk4.NWTf-0_YuMCM8P6eZuKRkbIK7v5irWOQ4sBL_VawlRog.XI-9XRyMeUnFqeaeFyqMNFaDP8BNLtROSYHoVm9Ec68g.JPEG%2FIMG%25A3%25DF4130.jpg&type=sc960_832','기시와다 성 축제','기시와다성','가을철','기시와다성의 역사와 지역 문화를 소개하는 행사');
-insert into EVENT values (EVENT_SEQ.nextval,28,45,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxODA3MTlfMjQ4%2FMDAxNTMxOTY1OTQwMDgy.39VwAkHIfA-vBo63lUgmxLKKomMD0197-SeGE9DepKIg.A6vduFyJPGCguS2Vr6jrTlS5Uj--zzU-019i8VuZCfEg.JPEG.puck40%2F20180715_180537.jpg&type=sc960_832','이즈미사노 시민 축제','이즈미사노 시내','매년 10월','지역 주민들이 참여하는 퍼레이드와 문화 행사');
-insert into EVENT values (EVENT_SEQ.nextval,28,45,'https://search.pstatic.net/sunny/?src=https%3A%2F%2Fimage.kkday.com%2Fv2%2Fimage%2Fget%2Fc_fit%252Cq_55%252Ct_webp%252Cw_960%2Fs1.kkday.com%2Fproduct_268834%2F20250212030733_ZZSWJ%2Fjpg&type=sc960_832','린쿠 지역 불꽃놀이 행사','린쿠 공원 및 해안 주변','여름철','바다를 배경으로 진행되는 불꽃놀이 행사');
-insert into EVENT values (EVENT_SEQ.nextval,28,45,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTExMTBfMTc1%2FMDAxNzYyNzQwNTY3NjE5.aKei1WNVjMmH7AHtqwDPVbFDvqZgyaTA841_axYVRz4g.ilTrD3AC3YxmNjrWbwHO4db6zNAU4vnMmzFli5Wj9eMg.PNG%2Fimage_f4cdca89.png&type=sc960_832','이누나키산 단풍 행사','이누나키산 주변','매년 11월','산의 단풍과 자연경관을 즐기는 가을철 관광 행사');
-insert into EVENT values (EVENT_SEQ.nextval,28,46,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20160828_152%2Fjungmibaba_1472393795102NJnPg_JPEG%2FattachImage_3876909144.jpeg&type=sc960_832','돈다바야시 진나이마치 축제','진나이마치 전통 건축물 보존 지구','매년 11월경','에도 시대의 전통 거리와 역사적인 건축물을 소개하는 행사');
-insert into EVENT values (EVENT_SEQ.nextval,28,46,'https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5411%2F2022%2F07%2F11%2F0000002952_001_20220711070602236.jpg&type=sc960_832','돈다바야시 가을 축제','돈다바야시 시내','매년 10월','지역 주민들의 전통 행렬과 공연을 볼 수 있는 축제');
-insert into EVENT values (EVENT_SEQ.nextval,28,46,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAzMjJfMjc4%2FMDAxNzc0MTU2NTgyNzI3.oMVUHg8jPnvoAtVxvGYGNO4SGE1ztUTGHaUDTaySj00g.5LmNFniV12OioaGTsmIn_rXhcD0HPJ4-mm85jwQgWLEg.JPEG%2FIMG%25A3%25DF3092.JPG&type=sc960_832','돈다바야시 매화 행사','지역 공원 및 매화 명소','매년 2~3월','매화 개화 시기에 맞춰 자연을 감상하는 봄철 행사');
-insert into EVENT values (EVENT_SEQ.nextval,28,47,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMDJfMjA3%2FMDAxNzkzNjIwNjY4Mjk0.BnzGGyTsUh3iNWfhDmKUq40Kb8gwN3qIYDrhN8BrgZEg.H2Pa3Xaziw4vhtqkf4L3Bpi7PKP9iVAepcsW0ZKzB6kg.JPEG%2Fminoo_momiji_2025_Minoh6688.jpg&type=sc960_832','미노오 단풍 축제','미노오 공원 및 미노오 폭포 주변','매년 11월','아름다운 단풍과 폭포를 감상할 수 있는 대표 가을 행사');
-insert into EVENT values (EVENT_SEQ.nextval,28,47,'https://search.pstatic.net/common/?src=http%3A%2F%2Fcafefiles.naver.net%2F20160723_36%2Fbbass80_1469282635290hRGtC_JPEG%2F160723_4%25A4%25A9.jpg&type=sc960_832','미노오 여름 축제','미노오 시내','여름철','지역 주민들이 참여하는 공연과 전통 행사');
-insert into EVENT values (EVENT_SEQ.nextval,28,47,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNzA4MDVfNSAg%2FMDAxNTAxOTM5NTUyMDEx.GBdoSZAyAtPDtHbi4IWxdyQfdxvgYKf2yctdubqCMrkg.2liZzT7xulQoEjQh5cW0b65rAM3BTLbX9nIZD7pXJqwg.JPEG.wony_5133%2F2017-08-05-18-54-46.jpg&type=sc960_832','미노오 유자 축제','미노오 지역 농산물 행사장','가을~겨울','지역 특산품인 유자를 활용한 먹거리와 가공품을 소개하는 행사');
-insert into EVENT values (EVENT_SEQ.nextval,28,48,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxODA3MTlfOTMg%2FMDAxNTMxOTY2MDA4MTcx.bpZeXcCdjOVdffSYKrxPxjzW6nJomkg6dBB6N1qpAIwg.3vdl3DWLtyDsuWJ7bYysO-zGdfTC--XaFv8m6EMLkuMg.JPEG.puck40%2F20180715_181213.jpg&type=sc960_832','이즈미 시민 축제','이즈미 시내','매년 가을','지역 공연과 전통문화, 먹거리를 소개하는 시민 참여형 축제');
-insert into EVENT values (EVENT_SEQ.nextval,28,48,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDEwMDZfMTg0%2FMDAxNjAxOTUwMzk4MDYw.KNC4nyQ-vMselCf_gOdWeCvnajY2QRCROmj8lUukxeYg.zyYP5UBOQMK2Z8EGcZBhAmWO4l93zSbBs4qHJtzADwog.JPEG.kimjuni99%2F20201004_114827.jpg&type=sc960_832','이케가미 소네 유적 축제','이케가미 소네 유적 공원','개최 회차별 상이','야요이 시대의 유적과 고대 문화를 소개하는 역사 행사');
-insert into EVENT values (EVENT_SEQ.nextval,28,48,'https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMjAxMDdfMTU2%2FMDAxNjQxNTI4ODU3ODg4.DgxLO3-nyXKzjSxMfM8jbqjQ09w5IYRAt8CS8iQ34Twg.tr8wDYLqtwFDpFDf283gyWaPy8Q12rvAfWBwbt80pqQg.JPEG.nong-up%2F%25C6%25AB%25B8%25B32.jpg&type=sc960_832','하베스트 힐 계절 꽃 축제','사카이·이즈미 지역의 하베스트 힐','봄~가을','계절별 꽃과 농촌 체험을 즐길 수 있는 행사');
+-- ==================== 홋카이도 ====================
+-- ==================== 오타루 (sa_no = 1) ====================
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 2, 1, 'NULL', '오타루 눈빛 거리 축제 (小樽雪あかりの路)', '오타루 운하 및 오타루 시내 일대', '매년 2월', '눈으로 만든 조형물과 촛불을 거리와 운하 주변에 설치해 겨울 풍경을 밝히는 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 2, 1, 'NULL', '오타루 우시오 축제 (おたる潮まつり)', '오타루항 및 오타루 시내 중심부', '매년 7월 하순', '오타루를 대표하는 여름 축제로 시민 퍼레이드와 춤 행렬, 불꽃놀이 등이 열리는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 2, 1, 'NULL', '스미요시 신사 예대제 (住吉神社例大祭)', '오타루 스미요시 신사 및 주변 거리', '매년 7월 중순경', '오타루의 대표적인 신사 축제 중 하나로 미코시 행렬과 노점 등이 열리는 전통 행사');
+
+-- ==================== 하코다테 (sa_no = 2) ====================
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 2, 2, 'NULL', '하코다테 항구 축제 (函館港まつり)', '하코다테 시내 중심부 및 고료카쿠 일대', '매년 8월 1~5일경', '시민 퍼레이드와 오징어춤, 불꽃놀이 등이 열리는 하코다테의 대표 여름 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 2, 2, 'NULL', '하코다테 크리스마스 판타지 (はこだてクリスマスファンタジー)', '아카렌가 창고군 앞 베이 에리어', '매년 12월 1~25일', '항구에 설치한 대형 크리스마스트리 점등과 야간 불꽃놀이를 즐길 수 있는 겨울 이벤트');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 2, 2, 'NULL', '하코다테 고료카쿠 축제 (箱館五稜郭祭)', '고료카쿠 공원 및 고료카쿠 주변', '매년 5월 중순', '하코다테 전쟁과 막부 말기 역사를 기리는 행사로 시대 행렬과 기념 행사가 열리는 축제');
+
+-- ==================== 후라노 (sa_no = 21) ====================
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 2, 21, 'NULL', '홋카이 헤소 축제 (北海へそ祭り)', '후라노 시내 상점가', '매년 7월 28~29일', '배에 얼굴을 그린 참가자들이 춤을 추며 행진하는 후라노의 대표 여름 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 2, 21, 'NULL', '후라노 와인 포도 축제 (ふらのワインぶどう祭り)', '후라노 시내 행사장', '매년 9월경', '후라노산 포도와 와인, 지역 먹거리 등을 소개하고 시음과 무대 행사를 진행하는 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 2, 21, 'NULL', '후라노 치즈 축제 (ふらのチーズ祭り)', '후라노 치즈 공방 일대', '매년 가을경', '후라노 치즈와 유제품을 주제로 지역 먹거리와 체험을 즐길 수 있는 행사');
+
+-- ==================== 비에이 (sa_no = 22) ====================
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 2, 22, 'NULL', '미야사마 국제 스키 마라톤 (宮様国際スキーマラソン)', '비에이초 시내 스키 코스', '매년 2월 셋째 일요일', '설원을 달리는 크로스컨트리 스키 대회로 국내외 참가자가 함께하는 겨울 스포츠 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 2, 22, 'NULL', '나치·비에이 화제 축제 (那智・美瑛火祭り)', '비에이 신사 및 비에이초 시내', '매년 7월 24일', '나치 신앙과 비에이의 개척 역사를 기념하며 횃불 행렬 등을 진행하는 전통 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 2, 22, 'NULL', '도칸토 농업 축제 (どかんと農業まつり)', '비에이초 시내 행사장', '매년 8월 중순', '비에이의 농업과 지역 먹거리를 주제로 공연과 지역 교류 행사가 열리는 축제');
+
+-- ==================== 아사히카와 (sa_no = 23) ====================
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 2, 23, 'NULL', '아사히카와 겨울 축제 (旭川冬まつり)', '아사히바시 다리 주변 및 아사히카와 시내', '매년 2월 초순', '대형 눈 조각과 얼음 조각, 조명, 무대 행사 등을 즐길 수 있는 홋카이도 대표 겨울 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 2, 23, 'NULL', '아사히카와 여름 축제 (旭川夏まつり)', '아사히카와 중심 시가지 및 헤이와도리 일대', '매년 7월 말~8월 초', '불꽃놀이와 시민 퍼레이드, 신사 행렬, 칠석 축제 등 다양한 행사가 열리는 여름 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 2, 23, 'NULL', '키타노 메구미 타베 마르쉐 (北の恵み 食べマルシェ)', '아사히카와역 주변 및 헤이와도리 보행자 천국', '매년 9월경', '홋카이도 북부 지역의 식재료와 향토 음식을 한자리에서 소개하는 대규모 음식 이벤트');
+
+-- ==================== 노보리베쓰 (sa_no = 24) ====================
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 2, 24, 'NULL', '노보리베쓰 지옥 축제 (登別地獄まつり)', '노보리베쓰 온천 고쿠라쿠 거리 및 센겐 공원', '매년 8월 마지막 주 토·일요일', '지옥 계곡의 전설을 바탕으로 염라대왕 행렬과 오니 미코시, 북 공연과 춤 등이 열리는 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 2, 24, 'NULL', '노보리베쓰 온천 유마쓰리 (登別温泉湯まつり)', '노보리베쓰 온천 거리', '매년 2월 3~4일', '온천의 풍요와 무병장수를 기원하며 온천물을 나누는 전통 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 2, 24, 'NULL', '지옥 계곡의 오니 불꽃놀이 (地獄の谷の鬼花火)', '노보리베쓰 지옥 계곡 전망대', '매년 여름~초가을 지정일', '온천 수호신 유키진을 주제로 지옥 계곡의 밤하늘에 불꽃을 쏘아 올리는 이벤트');
+
+-- ==================== 구시로 (sa_no = 25) ====================
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 2, 25, 'NULL', '구시로 겨울 축제 (くしろ冬まつり)', '구시로 내진·여객선 터미널 및 관광국제교류센터 주변', '매년 2월경', '눈놀이와 얼음 조각, 겨울 먹거리 등 다양한 체험을 즐길 수 있는 겨울 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 2, 25, 'NULL', '구시로 항구 축제 (くしろ港まつり)', '구시로 시내 중심부 및 항구 주변', '매년 8월 초순', '항구 도시 구시로를 대표하는 여름 축제로 퍼레이드와 시민 참여 행사가 열리는 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 2, 25, 'NULL', '구시로 대어 돈파쿠 축제 (釧路大漁どんぱく)', '구시로 강 주변 및 구시로 시내 행사장', '매년 9월경', '구시로의 해산물과 지역 먹거리를 소개하고 대형 불꽃놀이 등을 진행하는 가을 축제');
+
+-- ==================== 시레토코 (sa_no = 26) ====================
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 2, 26, 'NULL', '시레토코 산업 축제 (しれとこ産業まつり)', '샤리초 시가지 행사장', '매년 가을경', '샤리 지역의 농수산물과 지역 산업을 소개하는 시레토코 지역 대표 가을 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 2, 26, 'NULL', '시레토코 샤리 네푸타 (しれとこ斜里ねぷた)', '샤리초 시가지', '매년 7월경', '우호도시 아오모리현 히로사키시와의 교류에서 시작된 대형 등불 수레 행렬 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 2, 26, 'NULL', '라우스다케 산 개장 행사 (羅臼岳山開き)', '시레토코 우토로 지역 및 라우스다케 등산로 입구', '매년 등산 시즌 시작 무렵', '시레토코 연산의 최고봉인 라우스다케의 등산 시즌 개방을 알리는 행사');
+
+-- ==================== 니세코 (sa_no = 27) ====================
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 2, 27, 'NULL', '니세코 다나바타 축제 (ニセコ七夕まつり)', '니세코초 시내 행사장', '매년 8월경', '전통 칠석 문화를 바탕으로 지역 공연과 불꽃놀이 등을 즐길 수 있는 여름 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 2, 27, 'NULL', '니세코 마라톤 페스티벌 (ニセコマラソンフェスティバル)', '니세코초 내 마라톤 코스', '매년 9월경', '니세코의 산과 전원 풍경을 배경으로 개최되는 지역 마라톤 대회');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 2, 27, 'NULL', '니세코 그래블 어텀 라이드 (NISEKO GRAVEL AUTUMN RIDE)', '니세코 지역 산악·전원 도로 코스', '매년 9월경', '니세코의 자연 경관을 달리며 즐기는 그래블 자전거 라이딩 이벤트');
+
+-- ==================== 도야코 (sa_no = 28) ====================
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 2, 28, 'NULL', '도야호 롱런 불꽃놀이 (洞爺湖ロングラン花火大会)', '도야호 온천 호반 일대', '매년 4월 말~10월 말', '행사 기간 동안 매일 밤 도야호 호수 위에서 약 20분간 불꽃놀이를 진행하는 장기 이벤트');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 2, 28, 'NULL', '도야코 온천 일루미네이션 터널 (洞爺湖温泉イルミネーショントンネル)', '도야코 온천 성황 광장', '매년 11월~다음 해 4월경', '온천 마을 광장에 수많은 조명을 설치해 겨울밤을 밝히는 일루미네이션 이벤트');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 2, 28, 'NULL', 'TOYAKO 만화·애니메이션 페스타 (TOYAKOマンガ・アニメフェスタ)', '도야코 온천 마을 일대', '매년 6월경', '온천 마을 전체를 무대로 코스프레와 만화·애니메이션 관련 공연 및 교류 행사를 진행하는 축제');
+
+
+-- ==================== 아오모리 ====================
+-- ==================== 히로사키 (sa_no = 61) ====================
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 3, 61, 'NULL', '히로사키 벚꽃 축제 (弘前さくらまつり)', '히로사키 공원 및 히로사키성 주변', '매년 4월 중순~5월 초', '일본을 대표하는 벚꽃 축제 중 하나로 약 2,600그루의 벚꽃과 히로사키성을 배경으로 야간 조명과 다양한 행사를 즐길 수 있는 봄 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 3, 61, 'NULL', '히로사키 네푸타 축제 (弘前ねぷたまつり)', '히로사키 시내 중심부 및 도테마치 일대', '매년 8월 1~7일', '대형 부채 모양의 등불 수레와 무사 그림을 그린 네푸타가 거리를 행진하는 히로사키의 대표 여름 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 3, 61, 'NULL', '히로사키성 설등롱 축제 (弘前城雪燈籠まつり)', '히로사키 공원 및 히로사키성 주변', '매년 2월 초~중순', '공원 곳곳에 눈으로 만든 조형물과 설등롱을 설치하고 환상적인 야간 조명과 눈놀이를 즐길 수 있는 겨울 축제');
+
+-- ==================== 하치노헤 (sa_no = 62) ====================
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 3, 62, 'NULL', '하치노헤 산샤 대제 (八戸三社大祭)', '하치노헤 시내 중심부 및 관청거리 일대', '매년 7월 31일~8월 4일', '화려하게 장식된 대형 야타이 수레와 신사 행렬이 거리를 누비는 하치노헤의 대표적인 여름 전통 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 3, 62, 'NULL', '하치노헤 엔부리 (八戸えんぶり)', '하치노헤 시내 중심부 및 하치노헤 시청 앞 광장', '매년 2월 17~20일', '풍년과 한 해의 풍작을 기원하며 독특한 모자를 쓴 춤꾼들이 전통 농경무용을 선보이는 겨울 민속 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 3, 62, 'NULL', '하치노헤 불꽃놀이 축제 (八戸花火大会)', '다테하나 어항 주변', '매년 8월 하순경', '하치노헤항의 여름밤을 배경으로 대규모 불꽃을 쏘아 올리는 항구 도시 대표 여름 이벤트');
+
+-- ==================== 도와다 (sa_no = 63) ====================
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 3, 63, 'NULL', '도와다시 봄 축제 (十和田市春まつり)', '고마카이도 관청거리 및 주오 공원', '매년 4월 중순~5월 초', '벚꽃 명소인 관청거리와 공원을 중심으로 벚꽃 감상과 지역 공연, 다양한 시민 참여 행사를 즐길 수 있는 봄 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 3, 63, 'NULL', '도와다 호수 호수 축제 (十和田湖湖水まつり)', '도와다호 야스미야 호반 일대', '매년 6월 중순경', '도와다호의 아름다운 호수 풍경을 배경으로 불꽃놀이와 야간 행사를 즐길 수 있는 여름 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 3, 63, 'NULL', '도와다 가을 축제 (十和田市秋まつり)', '도와다 시내 중심부 및 관청거리 일대', '매년 9월 초순', '화려하게 장식된 축제 수레와 북 공연, 전통 춤 행렬 등이 펼쳐지는 도와다 지역의 대표적인 가을 축제');
+
+-- ==================== 무쓰 (sa_no = 64) ====================
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 3, 64, 'NULL', '오소레잔 대제 (恐山大祭)', '오소레잔 보리사 일대', '매년 7월 20~24일', '일본의 대표적인 영지인 오소레잔에서 개최되는 전통 불교 행사로 참배와 기도, 이타코의 영혼 공양 의식 등을 진행하는 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 3, 64, 'NULL', '다나부 축제 (田名部まつり)', '무쓰시 다나부 지구 및 다나부 신사 주변', '매년 8월 18~20일', '다나부 신사의 예대제로 화려하게 장식된 축제 수레와 전통 음악, 행렬이 시내를 누비는 지역 대표 여름 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 3, 64, 'NULL', '오소레잔 가을 대제 (恐山秋詣り)', '오소레잔 보리사 일대', '매년 10월 초순', '오소레잔의 가을 참배 기간에 열리는 전통 행사로 단풍이 물든 산중 사찰에서 참배와 추모 의식을 진행하는 행사');
+
+-- ==================== 고쇼가와라 (sa_no = 65) ====================
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 3, 65, 'NULL', '고쇼가와라 다치네푸타 축제 (五所川原立佞武多)', '고쇼가와라 시내 중심부 및 다치네푸타 거리', '매년 8월 4~8일', '높이가 20미터를 넘는 거대한 입체 등불 수레가 거리를 행진하는 고쇼가와라의 대표 여름 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 3, 65, 'NULL', '가나기 벚꽃 축제 (金木桜まつり)', '아시노 공원 일대', '매년 4월 하순~5월 초', '약 2,200그루의 벚꽃이 공원을 물들이며 봄철 벚꽃 감상과 지역 공연, 노점 등을 즐길 수 있는 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 3, 65, 'NULL', '북한의 매화 축제 (北限の梅まつり)', '쓰가루 플라워 센터 일대', '매년 4월 하순~5월 초', '일본 북쪽 지역에서 볼 수 있는 매화 명소를 중심으로 매화꽃 감상과 봄철 자연 경관을 즐기는 계절 행사');
+
+-- ==================== 구로이시 (sa_no = 66) ====================
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 3, 66, 'NULL', '구로이시 요사레 축제 (黒石よされ)', '구로이시 시내 중심 상점가 및 구로이시역 앞 광장', '매년 8월 14~18일경', '일본 3대 유행춤 축제 중 하나로 꼽히며 수많은 참가자가 전통 음악에 맞춰 춤을 추며 거리를 행진하는 여름 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 3, 66, 'NULL', '구로이시 눈 축제 (黒石冬まつり)', '구로이시 시내 행사장 및 주변 관광시설', '매년 2월경', '눈이 많은 쓰가루 지역의 겨울 풍경을 배경으로 눈 조형물과 겨울 체험, 지역 먹거리 등을 즐기는 겨울 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 3, 66, 'NULL', '구로이시 단풍 축제 (中野もみじ山紅葉まつり)', '나카노 모미지야마 일대', '매년 10월 중순~11월 초', '단풍 명소인 나카노 모미지야마에서 붉게 물든 단풍과 계곡 풍경, 야간 조명 등을 감상할 수 있는 가을 행사');
+
+-- 아지가사와 (sa_no = 67)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 3, 67, 'NULL', '시라하치만구 대제 (白八幡宮大祭)', '아지가사와정 시라하치만구', '8월 중순 (4년 주기)', '지역의 전통 신사 축제로 신여 행렬과 화려한 수레 행렬, 바다 위 신여 행렬이 펼쳐지는 아지가사와의 대표적인 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 3, 67, 'NULL', '아지가사와 미식 이벤트', '아지가사와정 시내', '연중 (행사별 상이)', '지역 음식점과 특산물을 소개하고 방문객들이 아지가사와의 향토 음식과 다양한 먹거리를 즐길 수 있는 지역 미식 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 3, 67, 'NULL', '아지가사와 여름 해변 이벤트', '아지가사와 우미노에키 및 해변 지역', '7~8월', '여름철 해변을 중심으로 진행되는 관광 행사로 해수욕과 바다 레저, 여름철 지역 관광을 함께 즐길 수 있는 이벤트');
+
+-- 시모키타 (sa_no = 68)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 3, 68, 'NULL', '다나부 축제 (田名部まつり)', '무쓰시 다나부 신사 및 시내 중심가', '매년 8월 18~20일', '시모키타 반도를 대표하는 전통 축제로 화려하게 장식된 다섯 대의 수레가 거리를 행진하며 전통 음악과 지역 고유의 축제 분위기를 선보이는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 3, 68, 'NULL', '오소레잔 대제 (恐山大祭)', '무쓰시 오소레잔 보리사', '매년 7월 20~24일', '일본의 대표적인 영산인 오소레잔에서 개최되는 종교 행사로 참배객들이 방문하며 이타코의 영혼 공양 의식과 전통 참배 문화를 경험할 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 3, 68, 'NULL', '오소레잔 가을 참배 (恐山秋詣り)', '무쓰시 오소레잔 보리사', '매년 10월', '가을철 오소레잔에서 진행되는 참배 행사로 독특한 화산 지형과 사찰의 신비로운 분위기 속에서 조상과 영혼을 기리는 전통 종교 행사');
+
+-- 오이라세 (sa_no = 69)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 3, 69, 'NULL', '오이라세 모리노 감사제 (おいらせ森の感謝祭)', '오이라세정 지역 행사장', '여름철 (행사별 상이)', '숲과 자연의 소중함을 알리기 위해 개최되는 지역 행사로 자연 체험과 다양한 프로그램을 통해 오이라세의 자연환경을 즐길 수 있는 이벤트');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 3, 69, 'NULL', '오이라세 전국 장기 축제 (おいらせ全国将棋祭り)', '오이라세정 지역 행사장', '8월 (행사별 상이)', '전국의 장기 애호가들이 모여 대국과 관련 프로그램을 진행하는 행사로 일본 전통 보드게임인 장기의 매력을 경험할 수 있는 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 3, 69, 'NULL', '오이라세 모모이시 축제 (おいらせ百石まつり)', '오이라세정 모모이시 지역', '매년 9월', '지역의 전통을 계승하는 축제로 신여 행렬과 호랑이춤, 화려한 수레 행렬 등이 펼쳐지며 지역 주민과 방문객이 함께 즐기는 행사');
+
+-- 아오모리 (sa_no = 70)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 3, 70, 'NULL', '아오모리 네부타 축제 (青森ねぶた祭)', '아오모리시 중심 시가지', '매년 8월 2~7일', '일본을 대표하는 여름 축제 중 하나로 거대한 네부타 등불 수레가 거리를 행진하며 하네토 춤과 전통 음악이 어우러지는 아오모리의 대표 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 3, 70, 'NULL', '아사무시 온천 불꽃축제 (浅虫温泉花火大会)', '아오모리시 아사무시 온천 해변', '여름철 (개최일 별도 공지)', '아사무시 온천 지역에서 개최되는 여름 불꽃놀이 행사로 바다와 온천 마을의 야경을 배경으로 화려한 불꽃을 감상할 수 있는 이벤트');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 3, 70, 'NULL', '아오모리 겨울 축제 (あおもり冬まつり)', '아오모리시 아오이우미 공원 일대', '매년 2월경', '겨울철 눈과 얼음을 활용한 조형물과 다양한 겨울 놀이를 즐길 수 있는 행사로 가족 단위 방문객에게도 인기가 있는 지역 축제');
+
+
+-- ==================== 이와테 ====================
+-- ==================== 히라이즈미 (sa_no = 71) ====================
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 71, 'NULL', '후지와라 축제 (春の藤原まつり)', '주손지 및 모쓰지, 히라이즈미역 주변', '매년 5월 1~5일', '오슈 후지와라 가문의 역사를 기념하는 봄 축제로 시대 의상을 입은 행렬과 미나모토노 요시쓰네 관련 역사 재현 행사가 열리는 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 71, 'NULL', '히라이즈미 국화 축제 (平泉菊まつり)', '모쓰지 일대', '매년 10월~11월경', '가을철 국화꽃을 중심으로 다양한 꽃 장식과 정원 전시를 감상할 수 있는 계절 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 71, 'NULL', '가을 후지와라 축제 (秋の藤原まつり)', '주손지 및 모쓰지 일대', '매년 11월 1~3일', '오슈 후지와라 문화와 히라이즈미의 역사적 유산을 기념하며 전통 의식과 공연, 참배 행사가 열리는 가을 축제');
+
+-- ==================== 하나마키 (sa_no = 72) ====================
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 72, 'NULL', '하나마키 축제 (花巻まつり)', '하나마키 시내 중심부 및 축제 광장', '매년 9월 둘째 토요일을 포함한 금~일요일', '400년 이상의 역사를 지닌 하나마키의 대표 축제로 화려한 신코 행렬과 전통 수레, 가마 행렬, 가구라 공연 등이 펼쳐지는 가을 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 72, 'NULL', '하야치네 신사 소민제 (早池峰神社蘇民祭)', '하야치네 신사 일대', '매년 3월경', '하야치네 신사와 지역 신앙을 바탕으로 전승되는 전통 행사로 무병장수와 풍작을 기원하는 의식과 지역 문화 행사가 진행되는 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 72, 'NULL', '하야치네 가구라 (早池峰神楽)', '하야치네 신사 및 하나마키시 오쓰구나이 지역', '매년 여름 및 지정일', '유네스코 무형문화유산으로도 알려진 전통 가구라 공연으로 가면과 의상을 착용한 무용수들이 신화와 전설을 바탕으로 한 춤과 음악을 선보이는 행사');
+
+-- ==================== 모리오카 (sa_no = 73) ====================
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 73, 'NULL', '모리오카 산사 춤 축제 (盛岡さんさ踊り)', '모리오카 시내 주오도리 및 중심 시가지', '매년 8월 1~4일', '수천 명의 참가자가 북과 피리 소리에 맞춰 산사 춤을 추며 행진하는 이와테현을 대표하는 여름 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 73, 'NULL', '차구차구 우맛코 (チャグチャグ馬コ)', '모리오카 하치만구 및 모리오카 시내 행렬 코스', '매년 6월 둘째 토요일', '화려한 방울과 장식으로 꾸민 말들이 주인과 함께 행진하는 전통 행사로 농경마에 대한 감사와 풍요를 기원하는 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 73, 'NULL', '모리오카 가을 축제 (盛岡秋まつり)', '모리오카 하치만구 및 모리오카 시내 중심부', '매년 9월 14~16일경', '모리오카 하치만구의 예대제를 중심으로 화려한 야타이 수레와 전통 음악, 행렬이 시내를 누비는 가을 축제');
+
+-- ==================== 도노 (sa_no = 74) ====================
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 74, 'NULL', '일본의 고향 도노 축제 (日本のふるさと遠野まつり)', '도노역 주변 및 도노고 하치만구 일대', '매년 9월 중순~하순', '도노 지역에 전승되는 사슴춤과 신악, 전통 민속예능을 한자리에서 감상할 수 있는 축제로 지역의 역사와 민속문화를 소개하는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 74, 'NULL', '도노 도베코 축제 (遠野どべっこ祭り)', '도노 고향 마을 및 지역 민속 행사장', '매년 11월~다음 해 3월경', '도노의 전통 민속주인 도베코와 향토 음식을 즐기며 민속 공연과 전통 이야기를 감상하는 겨울철 지역 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 74, 'NULL', '도노 봄 축제 (遠野春まつり)', '도노 시내 중심부 및 도노 고향 마을 일대', '매년 4~5월경', '도노의 봄철 자연과 민속문화를 주제로 지역 공연과 전통 체험, 관광 행사가 진행되는 계절 축제');
+
+-- ==================== 미야코 (sa_no = 75) ====================
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 75, 'NULL', '미야코 여름 축제 (宮古夏まつり)', '미야코 시내 중심부 및 항구 주변', '매년 7월 마지막 주말경', '산리쿠 해안의 항구 도시 미야코를 대표하는 여름 축제로 시민 퍼레이드와 지역 공연, 불꽃놀이 등을 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 75, 'NULL', '미야코 가을 축제 (みやこ秋まつり)', '미야코역 주변 및 시내 중심 상점가', '매년 9월 중순~하순', '지역 신사의 예대제를 중심으로 화려한 수레와 가마 행렬, 전통 공연 등이 열리는 미야코의 대표 가을 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 75, 'NULL', '미야코 연어 축제 (宮古鮭まつり)', '미야코 어시장 및 항구 주변 행사장', '매년 12월경', '산리쿠 해안의 겨울철 대표 수산물인 연어를 주제로 지역 해산물 판매와 먹거리, 수산업 체험 등을 즐길 수 있는 행사');
+
+-- ==================== 구지 (sa_no = 76) ====================
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 76, 'NULL', '구지 가을 축제 (久慈秋まつり)', '구지 시내 중심부 및 아라마치 일대', '매년 9월 중순~하순', '구지 지역의 대표적인 가을 축제로 화려하게 장식된 대형 수레와 전통 음악, 시민 행렬이 시내를 누비는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 76, 'NULL', '히라니와 고원 철쭉 축제 (平庭高原つつじまつり)', '히라니와 고원 일대', '매년 6월 초순', '넓은 고원에 피어나는 철쭉꽃을 감상할 수 있는 봄철 꽃 축제로 자연 산책과 지역 특산물, 야외 행사를 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 76, 'NULL', '구지 해녀 축제 (久慈海女まつり)', '구지시 고소데 해안 및 해녀 관광 시설 주변', '매년 여름경', '구지 지역의 전통 해녀 문화를 소개하는 행사로 해녀들의 잠수 시연과 해산물 관련 체험, 지역 관광 프로그램 등을 즐길 수 있는 축제');
+
+-- 이치노세키 (sa_no = 77)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 77, 'NULL', '이치노세키 여름 축제 (一関夏まつり)', '이치노세키시 중심 시가지', '매년 8월 초', '이치노세키를 대표하는 여름 축제로 칠석 장식과 전통 공연, 거리 퍼레이드 등 다채로운 행사가 펼쳐지는 지역 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 77, 'NULL', '이와이가와 강 개천 불꽃축제 (磐井川川開き花火大会)', '이치노세키시 이와이가와 강변', '매년 8월 초', '이와이가와 강변에서 개최되는 여름 불꽃놀이 행사로 강변의 야경과 함께 다양한 불꽃을 감상할 수 있는 지역 대표 여름 이벤트');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 77, 'NULL', '다이토 오하라 미즈카케 축제 (大東大原水かけ祭り)', '이치노세키시 다이토초 오하라 시가지', '매년 2월 11일', '새해의 무병장수와 재난 방지를 기원하며 참가자들에게 찬물을 뿌리는 전통 행사로 일본의 대표적인 겨울 축제 중 하나');
+
+-- 오슈 (sa_no = 78)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 78, 'NULL', '에사시 진쿠 축제 (江刺甚句まつり)', '오슈시 에사시 중심 시가지', '매년 5월 초', '오슈 지역의 전통 춤과 음악을 계승하는 축제로 사슴춤과 대규모 퍼레이드, 지역 주민들의 전통 공연이 펼쳐지는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 78, 'NULL', '마에자와 소 축제 (前沢牛まつり)', '오슈시 마에자와 지역 행사장', '매년 6월 초', '일본의 유명한 브랜드 소고기인 마에자와 소고기를 중심으로 개최되는 먹거리 축제로 현장에서 다양한 소고기 요리를 맛보고 공연과 이벤트를 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 78, 'NULL', '오슈 남부철기 축제 (奥州市南部鉄器まつり)', '오슈시 미즈사와 지역', '매년 가을 (10월경)', '이와테현의 대표적인 전통 공예품인 남부철기를 소개하는 행사로 다양한 철기 제품의 전시와 판매, 공예 체험 등을 즐길 수 있는 축제');
+
+-- 하치만타이 (sa_no = 79)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 79, 'NULL', '하치만타이 드래곤 아이 (八幡平ドラゴンアイ)', '하치만타이시 하치만타이 산 카가미누마 연못', '매년 5월 중순~6월 초', '겨울 동안 쌓인 눈이 녹으면서 연못 중앙의 얼음이 원형으로 드러나 용의 눈처럼 보이는 자연 현상으로 매년 많은 관광객이 방문하는 봄철 대표 관광 이벤트');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 79, 'NULL', '하치만타이 산악 관광 시즌 개장 행사', '하치만타이시 하치만타이 산악 관광도로 일대', '매년 4월 중순', '겨울철 통제되었던 하치만타이 산악 관광도로의 개통을 기념하는 봄철 행사로 눈벽이 만들어진 도로와 산악 풍경을 감상할 수 있는 관광 이벤트');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 79, 'NULL', '하치만타이 산잔 축제 (八幡平山賊まつり)', '하치만타이시 지역 행사장', '가을철 (행사별 상이)', '지역 특산품과 향토 음식을 소개하고 다양한 무대 공연과 체험 프로그램을 진행하는 하치만타이 지역의 가을 행사');
+
+-- 가마이시 (sa_no = 80)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 80, 'NULL', '가마이시 축제 (釜石まつり)', '가마이시시 중심 시가지 및 하치만 신사 일대', '매년 10월 중순', '가마이시의 전통과 문화를 계승하는 대표 축제로 신여 행렬과 전통 공연, 바다 위 신여 행렬 등이 펼쳐지는 지역 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 80, 'NULL', '가마이시 만푸쿠 페스티벌 (釜石まんぷくフェス)', '가마이시시 지역 행사장', '가을철 (행사별 상이)', '가마이시와 산리쿠 지역의 다양한 먹거리와 특산품을 소개하는 미식 이벤트로 지역 음식과 향토 요리를 맛볼 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 80, 'NULL', '가마이시 봄 축제', '가마이시시 중심 시가지', '봄철 (행사별 상이)', '봄을 맞아 지역 상점과 주민들이 참여하는 행사로 지역 먹거리와 다양한 체험 프로그램, 무대 공연 등을 즐길 수 있는 지역 이벤트');
+
+
+-- ==========================================
+-- 미야기현 (ba_no = 5)
+-- ==========================================
+-- ==========================================
+-- 마쓰시마 (sa_no = 81)
+-- ==========================================
+
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 5, 81, 'NULL', '마쓰시마 굴 축제 (松島かき祭り)', '마쓰시마 해안 그린 광장', '매년 2월 첫째 주 일요일', '마쓰시마의 겨울철 대표 먹거리 축제로 신선한 굴과 굴 요리를 맛볼 수 있으며 굴 판매와 시식, 다양한 지역 먹거리 행사가 함께 진행되는 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 5, 81, 'NULL', '마쓰시마 단풍 라이트업 (松島紅葉ライトアップ)', '마쓰시마 엔쓰인 및 주변 사찰 일대', '매년 10월 하순~11월 하순', '가을 단풍으로 물든 엔쓰인 정원과 주변 사찰을 조명으로 아름답게 연출하는 행사로 밤에 비치는 단풍과 일본식 정원의 환상적인 풍경을 감상할 수 있는 이벤트');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 5, 81, 'NULL', '마쓰시마 초일출 크루즈 (松島初日の出クルーズ)', '마쓰시마만 관광선 선착장', '매년 1월 1일', '새해 첫날 마쓰시마만에서 해가 떠오르는 모습을 유람선을 타고 감상하는 신년 특별 이벤트로 아름다운 섬들과 바다 위에서 새해를 맞이할 수 있는 행사');
+
+-- ==========================================
+-- 시오가마 (sa_no = 82)
+-- ==========================================
+
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 5, 82, 'NULL', '시오가마 신사 호테마쓰리 (鹽竈神社帆手祭)', '시오가마시 시오가마 신사 및 시내 중심가', '매년 3월 10일', '에도 시대부터 이어져 온 화재 예방 기원의 전통 축제로 무거운 신여를 짊어진 행렬이 시내를 순행하며 지역의 평안과 안전을 기원하는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 5, 82, 'NULL', '시오가마 신사 하나마쓰리 (鹽竈神社花まつり)', '시오가마시 시오가마 신사 및 시내', '매년 4월 넷째 주 일요일', '벚꽃이 피는 봄철에 개최되는 전통 신사 축제로 신여가 시내를 순행하며 봄의 도래와 지역의 평안을 기원하는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 5, 82, 'NULL', '시오가마 미나토 축제 (塩竈みなと祭)', '시오가마항 및 마쓰시마만 일대', '매년 7월 셋째 주 월요일 및 전날', '일본 3대 선상 축제 중 하나로 시오가마 신사의 신여를 화려하게 장식한 배에 싣고 약 100척의 동행 선박과 함께 마쓰시마만을 순항하는 행사로 전날에는 불꽃놀이도 개최되는 대표 여름 축제');
+
+-- ==========================================
+-- 이시노마키 (sa_no = 83)
+-- ==========================================
+
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 5, 83, 'NULL', '이시노마키 가와비라키 축제 (石巻川開き祭り)', '이시노마키시 기타카미강 및 시내 중심가', '매년 7월 31일~8월 1일경', '기타카미강을 정비하고 이시노마키항을 개항한 가와무라 손베에를 기리는 전통 축제로 등불 띄우기와 선박 경주, 대규모 퍼레이드, 대형 불꽃놀이 등이 펼쳐지는 이시노마키의 대표 여름 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 5, 83, 'NULL', '산 후안 축제 (サン・ファン祭り)', '이시노마키시 산 후안 바우티스타 파크 일대', '매년 5~6월경', '일본과 스페인의 교류 역사 및 다테 마사무네 시대의 외교 활동을 기념하는 지역 행사로 산 후안 바우티스타호와 관련된 전시, 공연 및 다양한 체험 프로그램을 즐길 수 있는 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 5, 83, 'NULL', '이시노마키 대어 축제 (いしのまき大漁まつり)', '이시노마키시 수산종합진흥센터 일대', '매년 11월경', '일본에서도 손꼽히는 수산도시 이시노마키의 신선한 해산물을 소개하는 먹거리 축제로 수산물과 가공품 판매, 생선 경매 체험, 참치 해체 쇼 등 다양한 해양 먹거리 행사가 진행되는 이벤트');
+
+-- ==========================================
+-- 게센누마 (sa_no = 84)
+-- ==========================================
+
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 5, 84, 'NULL', '게센누마 미나토 축제 (気仙沼みなとまつり)', '게센누마항 및 우치완 광장 일대', '매년 8월 초', '게센누마를 대표하는 여름 축제로 하마라인야 춤과 전통 북 공연, 선박 행사, 퍼레이드 및 불꽃놀이 등이 펼쳐지며 항구 도시 특유의 활기찬 분위기를 느낄 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 5, 84, 'NULL', '게센누마 해노이치 산마 축제 (気仙沼「海の市」サンマまつり)', '게센누마 우미노이치 특설 행사장', '매년 10월경', '게센누마의 가을 대표 수산물인 꽁치를 주제로 개최되는 먹거리 축제로 숯불에 구운 꽁치 시식과 꽁치 잡기 체험, 수산물 판매 등 다양한 프로그램을 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 5, 84, 'NULL', '게센누마 이와이자키 아라이소 축제 (けせんぬま岩井崎荒磯まつり)', '게센누마시 하지노카미세무카이 JF 미야기 와카메 유통센터 인근 특설 행사장', '매년 11월 23일', '게센누마의 풍부한 해산물과 지역 특산품을 소개하는 가을 축제로 신선한 수산물 판매와 구운 굴 시식, 참치 해체 쇼, 떡 뿌리기 및 지역 전통 공연 등을 즐길 수 있는 행사');
+
+-- ==========================================
+-- 시로이시 (sa_no = 85)
+-- ==========================================
+
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 5, 85, 'NULL', '시로이시성 벚꽃 축제 (白石城桜まつり)', '시로이시시 마스오카 공원 및 시로이시성', '매년 4월 초~하순', '시로이시성을 배경으로 약 200그루 이상의 벚꽃이 만개하는 봄철 축제로 밤에는 조명으로 밝혀진 벚꽃과 성의 아름다운 야경을 감상할 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 5, 85, 'NULL', '오니코주로 축제 (鬼小十郎まつり)', '시로이시시 시로이시성', '매년 10월', '다테 마사무네의 가신인 가타쿠라 고주로 시게나가와 사나다 유키무라의 전투를 재현하는 역사 축제로 갑옷을 입은 무사들의 전투 재현과 화승총 시연 등 일본 전국시대의 분위기를 경험할 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 5, 85, 'NULL', '시로이시 시민 봄 축제 (白石市民春まつり)', '시로이시시 중심 시가지', '매년 5월 3일', '약 300년의 역사를 지닌 전통 축제로 신사의 신여 행렬과 각 지역에서 전승되어 온 북 수레, 갑옷 행렬 및 전통 공연이 펼쳐지는 시로이시의 대표 봄 행사');
+
+-- ==========================================
+-- 자오 (sa_no = 86)
+-- ==========================================
+
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 5, 86, 'NULL', '도갓타 온천 고케시 축제 (蔵王町遠刈田こけしまつり)', '자오마치 미야기 자오 고케시관', '매년 9~10월경', '미야기현의 대표 전통 공예품인 도갓타 계열 고케시 인형을 소개하는 행사로 장인들의 제작 시연과 전시 및 판매, 체험 프로그램 등을 통해 일본 전통 목각 인형 문화를 경험할 수 있는 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 5, 86, 'NULL', '미야기 자오 배 축제 (みやぎ蔵王梨まつり)', '자오마치 고향문화회관 고자인 홀', '매년 8월 하순~9월경', '미야기현의 대표적인 배 산지인 자오마치에서 개최되는 지역 특산물 축제로 신선하고 달콤한 자오산 배의 판매와 시식, 지역 농산물 홍보 및 다양한 먹거리 행사를 즐길 수 있는 이벤트');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 5, 86, 'NULL', '자오 고원 무 수확 및 치즈 페어 (蔵王高原大根狩り＆チーズフェア)', '자오마치 자오 낙농센터 일대', '매년 11월 초', '자오 고원의 농산물과 유제품을 소개하는 가을 행사로 지역에서 재배한 무 수확 체험과 자오 치즈를 비롯한 다양한 유제품을 맛보고 구매할 수 있는 지역 특산물 축제');
+
+-- ==========================================
+-- 아키우 (sa_no = 87)
+-- ==========================================
+
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 5, 87, 'NULL', '아키우 신사 예대제 (秋保神社例大祭)', '센다이시 아키우초 아키우 신사', '매년 9월 15일 및 직전 주말', '아키우 지역의 평안과 풍년을 기원하는 전통 신사 축제로 신악 봉납과 전통 의식, 유다테 신사 등의 행사가 진행되는 지역 대표 가을 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 5, 87, 'NULL', '아키우 온천 여름 축제 (秋保温泉夏まつり)', '센다이시 아키우 온천 아키우 사토 센터 일대', '매년 8월', '아키우 온천 지역에서 개최되는 여름 축제로 지역 먹거리와 다양한 체험 행사, 공연 등을 즐길 수 있으며 온천 마을의 여름 분위기를 경험할 수 있는 지역 이벤트');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 5, 87, 'NULL', '아키우 신사 돈토 축제 (秋保神社どんと祭)', '센다이시 아키우초 아키우 신사', '매년 1월 14일', '새해에 사용한 장식물과 부적 등을 태우며 한 해의 무병장수와 액막이를 기원하는 전통 행사로 불길을 통해 묵은해의 액운을 보내고 새해의 복을 기원하는 일본의 신년 의식');
+
+-- ==========================================
+-- 나루코 온천 (sa_no = 88)
+-- ==========================================
+
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 5, 88, 'NULL', '전국 고케시 축제 (全国こけし祭り)', '오사키시 나루코 온천 종합지소 및 나루코 온천 거리', '매년 9월 첫째 주 주말', '전국 각지의 전통 고케시 장인들이 모이는 나루코 온천의 대표 축제로 고케시 제작 시연과 전시 및 판매, 고케시 봉납식과 봉제 퍼레이드 등 다양한 전통문화 행사가 진행되는 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 5, 88, 'NULL', '나루코 온천 신사 제례 (鳴子温泉神社祭典)', '오사키시 나루코 온천 온천 신사 및 온천 거리', '매년 9월경', '나루코 온천의 번영과 온천의 은혜에 감사하는 전통 신사 행사로 온천수를 신사에 봉납하는 헌탕식과 봉납 스모, 신사 의식 등이 진행되는 지역 전통 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 5, 88, 'NULL', '아라오강 신사 예대제 (荒雄川神社例大祭)', '오사키시 나루코 온천 오니코베 아라오강 신사', '매년 9월 9일경', '오니코베 지역의 전통 신사 축제로 산차 행렬과 전통 음악, 가구라와 교겐 공연, 신여 행렬 등이 진행되며 지역 전통 예능과 문화를 경험할 수 있는 행사');
+
+-- ==========================================
+-- 오나가와 (sa_no = 89)
+-- ==========================================
+
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 5, 89, 'NULL', '오나가와 미나토 축제 (おながわみなと祭り)', '오나가와항 및 오나가와 해안 광장 일대', '매년 7월 하순', '오나가와항을 중심으로 개최되는 여름 대표 축제로 지역 주민과 방문객이 함께 즐기는 무대 공연과 다양한 먹거리 부스, 해양 관련 행사 및 불꽃놀이 등이 펼쳐지는 지역 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 5, 89, 'NULL', '오나가와 가을 수확 축제 (おながわ秋の収獲祭)', '오나가와마치 해안 광장', '매년 10월 중순~하순', '오나가와의 가을 수산물을 즐길 수 있는 먹거리 축제로 숯불에 구운 꽁치와 꽁치 어묵국, 지역 수산물 판매 및 다양한 무대 공연이 진행되는 대표적인 가을 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 5, 89, 'NULL', '오나가와 겨울 축제 (おながわ冬のまつり)', '오나가와역 앞 광장 및 오나가와 렌가미치 일대', '매년 12월~다음 해 1월', '오나가와역에서 해안 광장까지 이어지는 거리를 수만 개의 조명으로 장식하는 겨울 이벤트로 화려한 일루미네이션과 점등식, 공연 및 지역 상점의 다양한 행사를 즐길 수 있는 축제');
+
+-- ==========================================
+-- 리후 (sa_no = 90)
+-- ==========================================
+
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 5, 90, 'NULL', '리후 배 축제 (利府梨まつり)', '리후마치 이온몰 신리후 남관 특설 행사장', '매년 10월 초', '일본에서도 유명한 리후산 배를 소개하는 가을 특산물 축제로 신선한 배 판매와 시식, 배 껍질 벗기기 대회, 씨앗 멀리 뱉기 대회 및 다양한 무대 행사가 진행되는 지역 이벤트');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 5, 90, 'NULL', '하마스카 여름 축제 및 체험 페어 (ハマスカ夏祭り＆体験フェア)', '리후마치 하마스카 지역', '매년 8월 중순', '마쓰시마만 주변의 자연과 해양 자원을 활용한 여름 체험 행사로 스탠드업 패들보드와 바다낚시, 해조류 체험, 지역 먹거리와 미니 라이브 등을 즐길 수 있는 가족형 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 5, 90, 'NULL', '하마스카 캔들 나이트 (ハマスカキャンドルナイト)', '리후마치 하마스카 지역', '매년 11월 하순', '마쓰시마만에 접한 하마스카 지역을 수많은 촛불과 조명으로 아름답게 장식하는 겨울철 이벤트로 지역 먹거리 마르셰와 아티스트들의 미니 라이브가 함께 진행되는 행사');
+
+
+-- ==========================================
+-- 아키타 (ba_no = 6)
+-- ==========================================
+
+-- 1. 가쿠노다테 (sa_no = 91)
+
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 91, 'NULL', '가쿠노다테 벚꽃 축제 (角館の桜まつり)', '아키타현 센보쿠시 가쿠노다테 무가 저택 거리 및 히노키나이강 제방', '매년 4월 중순 ~ 5월 초', '벚꽃 명소로 유명한 가쿠노다테에서 열리는 봄 축제로, 무가 저택 거리의 수양벚꽃과 히노키나이강을 따라 펼쳐지는 벚꽃 터널을 감상할 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 91, 'NULL', '가쿠노다테 히부리 가마쿠라 (角館火振りかまくら)', '아키타현 센보쿠시 가쿠노다테 시내 각 행사장', '매년 2월 14일 전후', '새해의 무병장수와 풍작을 기원하며 참가자들이 불을 붙인 볏짚 다발을 몸 주위로 돌리는 전통 겨울 행사로, 눈 덮인 마을에서 환상적인 불빛을 감상할 수 있는 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 91, 'NULL', '가쿠노다테 축제 야마 행사 (角館祭りのやま行事)', '아키타현 센보쿠시 가쿠노다테 시내 및 신메이샤 신사 주변', '매년 9월 7일 ~ 9일', '무사와 가부키 인형으로 장식한 대형 수레를 마을 곳곳에서 끌고 다니며 전통 음악과 춤을 선보이는 축제로, 유네스코 무형문화유산에 등재된 아키타의 대표적인 전통 행사');
+
+-- 2. 뉴토 온천 (sa_no = 92)
+
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 92, 'NULL', '뉴토 온천향 눈 축제 (乳頭温泉郷 雪まつり)', '아키타현 센보쿠시 뉴토 온천향 일대', '매년 2월경', '눈으로 뒤덮인 뉴토 온천향에서 개최되는 겨울 행사로, 눈으로 만든 조형물과 설경을 감상하고 온천 마을 특유의 고즈넉한 겨울 분위기를 즐길 수 있는 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 92, 'NULL', '아키타 고마가타케 산 개산 행사 (秋田駒ヶ岳 山開き)', '아키타현 센보쿠시 뉴토 온천 및 고마가타케 등산로 일대', '매년 6월 1일경', '아키타 고마가타케의 등산 시즌 시작을 알리는 행사로, 산의 안전과 등산객들의 무사고를 기원하며 고산 식물과 아름다운 산악 경관을 즐길 수 있는 계절 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 92, 'NULL', '다자와코 고원 눈 축제 (田沢湖高原雪まつり)', '아키타현 센보쿠시 다자와코 고원 일대', '매년 2월 중순 ~ 하순', '다자와코 고원에서 개최되는 겨울 축제로, 눈 조각과 설상 이벤트, 지역 먹거리 등을 즐길 수 있으며 뉴토 온천을 비롯한 주변 온천 관광과 함께 겨울 여행을 즐기기 좋은 행사');
+
+-- 3. 요코테 (sa_no = 93)
+
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 93, 'NULL', '요코테 가마쿠라 축제 (横手のかまくら)', '아키타현 요코테시 요코테 공원 및 시내 각 행사장', '매년 2월 15일 ~ 16일 전후', '약 450년의 역사를 지닌 전통 겨울 축제로, 눈으로 만든 작은 집인 가마쿠라 안에서 아이들이 방문객에게 아마자케와 떡을 대접하며 풍요와 무병장수를 기원하는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 93, 'NULL', '요코테 본덴 축제 (横手のぼんでん)', '아키타현 요코테시 아사히오카야마 신사 일대', '매년 2월 16일 ~ 17일', '화려하게 장식한 대형 본덴을 젊은이들이 어깨에 메고 신사로 운반하며 풍작과 무병장수를 기원하는 전통 행사로, 참가자들의 열정적인 행렬을 감상할 수 있는 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 93, 'NULL', '이모노코 축제 (いものこまつり in 鶴ヶ池)', '아키타현 요코테시 야마우치 쓰루가이케 공원', '매년 9월경', '아키타의 특산물인 토란을 주제로 개최되는 지역 축제로, 명물 이모노코 국물 요리를 비롯한 향토 음식을 맛볼 수 있으며 무대 공연과 다양한 체험 행사, 호수 위 불꽃놀이를 즐길 수 있는 이벤트');
+
+-- 4. 오가 (sa_no = 94)
+
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 94, 'NULL', '나마하게 세도 축제 (なまはげ柴灯まつり)', '아키타현 오가시 신잔 신사', '매년 2월 둘째 주 금요일 ~ 일요일', '신사에서 열리는 전통 시토 축제와 오가 지방의 나마하게 민속 행사를 결합한 겨울 축제로, 횃불을 든 나마하게가 산에서 내려오는 장면과 나마하게 춤, 북 공연 등을 감상할 수 있는 대표 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 94, 'NULL', '오가 일본해 불꽃놀이 (男鹿日本海花火)', '아키타현 오가시 오가역 주변 및 일본해 연안 행사장', '매년 8월 14일', '일본해를 배경으로 개최되는 여름 불꽃놀이 행사로, 음악과 어우러지는 화려한 불꽃이 밤하늘과 바다를 수놓으며 여름밤의 낭만을 즐길 수 있는 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 94, 'NULL', '오가의 나마하게 행사 (男鹿のナマハゲ)', '아키타현 오가시 각 마을 및 지역 가정', '매년 12월 31일', '새해를 앞둔 섣달그믐 밤에 나마하게로 분장한 청년들이 마을의 집집마다 방문하는 전통 민속 행사로, 게으름을 경계하고 가족의 무병장수와 풍년, 풍어를 기원하는 유네스코 무형문화유산');
+
+-- 5. 유자와 (sa_no = 95)
+
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 95, 'NULL', '이눗코 축제 (犬っこまつり)', '아키타현 유자와시 유자와시 종합체육관 주변 및 시내 중심가', '매년 2월 둘째 주 토요일 ~ 일요일', '약 400년의 역사를 지닌 전통 겨울 축제로, 눈으로 만든 개와 신사 조형물을 설치하고 가정의 안전과 도난 방지를 기원하며 겨울 불꽃놀이와 다양한 시민 참여 행사를 즐길 수 있는 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 95, 'NULL', '칠석 그림 등롱 축제 (七夕絵どうろうまつり)', '아키타현 유자와시 야나기마치 및 오마치 상점가', '매년 8월 5일 ~ 7일', '에도 시대부터 이어져 온 전통 칠석 축제로, 일본 전통 미인화와 풍경화가 그려진 화려한 등롱을 상점가 곳곳에 설치하여 밤거리를 아름답게 밝히는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 95, 'NULL', '고마치 축제 (小町まつり)', '아키타현 유자와시 오가치 지역 및 고마치도 주변', '매년 6월 중순경', '일본의 대표적인 여성 시인 오노노 고마치의 고향으로 알려진 유자와에서 개최되는 전통문화 행사로, 고마치 의상을 입은 여성들의 행렬과 전통 공연 등을 통해 지역의 역사와 문화를 소개하는 축제');
+
+-- 6. 다자와코 (sa_no = 96)
+
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 96, 'NULL', '다자와코 류진 축제 (たざわ湖・龍神まつり)', '아키타현 센보쿠시 다자와코 호수 주변 행사장', '매년 7월 말경', '다자와코에 전해지는 다쓰코와 하치로타로 용 전설을 주제로 개최되는 여름 축제로, 용 모양의 장식과 전통 공연, 등불 띄우기 및 호수 위 불꽃놀이 등을 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 96, 'NULL', '다자와코 마라톤 대회 (田沢湖マラソン)', '아키타현 센보쿠시 다자와코 호수 주변 마라톤 코스', '매년 9월 셋째 주 일요일경', '일본에서 가장 깊은 호수인 다자와코를 무대로 개최되는 마라톤 대회로, 아름다운 호수와 주변 산악 경관을 감상하며 달릴 수 있으며 다양한 거리의 종목에 참가할 수 있는 스포츠 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 96, 'NULL', '다자와코 고원 눈 축제 (田沢湖高原雪まつり)', '아키타현 센보쿠시 다자와코 고원 행사장', '매년 2월 중순 ~ 하순', '다자와코 고원의 설경을 배경으로 개최되는 겨울 축제로, 눈 조형물과 다양한 겨울 체험 프로그램, 지역 특산물과 향토 음식을 즐길 수 있는 행사');
+
+-- 7. 노시로 (sa_no = 97)
+
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 97, 'NULL', '노시로 칠석 천공의 불야성 (能代七夕 天空の不夜城)', '아키타현 노시로시 시내 중심가 및 국도 101호선 일대', '매년 8월 2일 ~ 3일', '높이가 수십 미터에 달하는 거대한 등롱 수레를 끌고 시내를 행진하는 전통 칠석 축제로, 화려한 조명과 전통 음악이 어우러져 밤거리를 환하게 밝히는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 97, 'NULL', '노시로 야쿠 칠석 축제 (能代役七夕)', '아키타현 노시로시 시내 중심가 및 요네시로강 주변', '매년 8월 6일 ~ 7일', '노시로 지역에 전해지는 전통 칠석 행사로, 화려한 등롱 수레를 끌고 마을을 행진하며 마지막에는 강가에서 등롱을 태우는 의식을 통해 여름의 끝과 지역의 평안을 기원하는 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 97, 'NULL', '노시로 항구 축제 (能代港まつり)', '아키타현 노시로시 노시로항 및 주변 행사장', '매년 여름철', '노시로항 주변에서 개최되는 지역 여름 행사로, 항구 도시의 특색을 살린 다양한 공연과 지역 주민 참여 행사 등을 통해 지역의 활기를 느낄 수 있는 축제');
+
+-- 8. 오다테 (sa_no = 98)
+
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 98, 'NULL', '오다테 아메코 이치 (大館アメッコ市)', '아키타현 오다테시 오마치 하치코 거리', '매년 2월 둘째 주 토요일 ~ 일요일', '약 400년의 역사를 지닌 전통 사탕 시장으로, 이 시기에 사탕을 먹으면 한 해 동안 감기에 걸리지 않는다는 풍습이 전해지며 다양한 수제 사탕과 지역 특산물을 만날 수 있는 겨울 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 98, 'NULL', '오다테 신메이샤 축제 (大館神明社祭)', '아키타현 오다테시 신메이샤 신사 및 오마치 하치코 거리', '매년 9월 10일 ~ 11일', '지역의 평안과 풍요를 기원하기 위해 개최되는 전통 신사 축제로, 화려하게 장식된 수레와 전통 음악, 행렬이 오다테 시내를 가득 채우는 지역 대표 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 98, 'NULL', '오다테 기리탄포 축제 (大館きりたんぽまつり)', '아키타현 오다테시 니프로 하치코 돔', '매년 10월경', '아키타현의 대표 향토 음식인 기리탄포를 주제로 개최되는 음식 축제로, 다양한 기리탄포 요리와 지역 특산물을 맛볼 수 있으며 향토 음식 경연과 무대 공연 등을 즐길 수 있는 행사');
+
+-- 9. 유리혼조 (sa_no = 99)
+
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 99, 'NULL', '혼조 강 축제 불꽃놀이 (本荘川まつり花火大会)', '아키타현 유리혼조시 고요시강 주변', '매년 7월 말 ~ 8월 초', '고요시강을 무대로 개최되는 여름 불꽃놀이 행사로, 강물 위로 반사되는 화려한 불꽃과 음악을 감상하며 지역 주민들과 함께 여름밤을 즐길 수 있는 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 99, 'NULL', '혼조 하치만 신사 축제 및 다이묘 행렬 (本荘八幡神社祭典・本荘大名行列)', '아키타현 유리혼조시 혼조 하치만 신사 및 시내 중심가', '매년 9월 중순경', '약 350년의 역사를 지닌 전통 신사 축제로, 에도 시대의 다이묘 행렬을 재현하고 전통 의상을 입은 참가자들이 시내를 행진하며 풍년과 지역의 평안을 기원하는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 99, 'NULL', '혼조 벚꽃 축제 (本荘さくらまつり)', '아키타현 유리혼조시 혼조 공원', '매년 4월 중순 ~ 5월 초', '혼조 공원에 피어나는 약 1,000그루의 왕벚나무를 감상할 수 있는 봄 축제로, 벚꽃 개화 시기에 맞춰 다양한 행사와 야간 벚꽃 관람을 즐길 수 있는 지역 봄 행사');
+
+-- 10. 아키타 (sa_no = 100)
+
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 100, 'NULL', '아키타 간토 축제 (秋田竿燈まつり)', '아키타현 아키타시 간토 오도리 및 시내 중심가', '매년 8월 3일 ~ 6일', '풍년과 오곡의 풍작을 기원하는 아키타의 대표 여름 축제로, 수십 개의 등불을 매단 긴 대나무 장대를 손바닥과 이마, 어깨 등에 올려 균형을 잡는 전통 기술을 선보이는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 100, 'NULL', '쓰치자키항 히키야마 축제 (土崎港曳山まつり)', '아키타현 아키타시 쓰치자키 지역 및 쓰치자키 신메이샤 신사 주변', '매년 7월 20일 ~ 21일', '지역의 평안과 풍요를 기원하며 화려하게 장식된 대형 수레를 끌고 거리를 행진하는 전통 축제로, 전통 음악과 지역 주민들의 열정적인 참여를 볼 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 100, 'NULL', '센슈 공원 벚꽃 축제 (千秋公園桜まつり)', '아키타현 아키타시 센슈 공원', '매년 4월 중순 ~ 하순', '아키타 시내의 대표 벚꽃 명소인 센슈 공원에서 개최되는 봄 축제로, 공원 곳곳에 피어난 벚꽃과 야간 조명을 감상할 수 있으며 봄철 지역 주민과 관광객들이 함께 즐기는 행사');
+
+
+-- ==========================================
+-- 야마가타 (ba_no = 7)
+-- ==========================================
+-- 1. 긴잔온천 (sa_no = 101)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 101, 'NULL', '긴잔온천 수박 축제 (銀山温泉スイカまつり)', '야마가타현 오바나자와시 긴잔온천 거리', '매년 8월 첫째 주 토요일', '오바나자와의 특산물인 수박을 주제로 개최되는 여름 행사로, 긴잔온천 거리에서 꽃笠춤 공연과 수박 시식, 경품 추첨 등을 즐길 수 있는 지역 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 101, 'NULL', '긴잔온천 버섯 축제 (銀山温泉きのこまつり)', '야마가타현 오바나자와시 긴잔온천 거리', '매년 10월 첫째 주 토요일', '가을철 제철 버섯을 주제로 열리는 행사로, 긴잔온천 거리에서 버섯국 나눔 행사와 꽃笠춤 공연, 지역 특산품 경품 추첨 등을 즐길 수 있는 가을 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 101, 'NULL', '긴잔온천 겨울 설경 이벤트 (銀山温泉 冬のイベント)', '야마가타현 오바나자와시 긴잔온천 거리 및 긴잔강 주변', '매년 12월 ~ 2월', '눈으로 뒤덮인 다이쇼 시대풍 온천 거리를 배경으로 겨울철 조명과 설경을 감상할 수 있는 계절 행사로, 가스등이 밝혀진 온천 거리와 눈 덮인 목조 료칸의 아름다운 풍경을 즐길 수 있는 이벤트');
+
+-- 2. 자오온천 (sa_no = 102)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 102, 'NULL', '자오 수빙 축제 (蔵王樹氷まつり)', '야마가타현 야마가타시 자오온천 스키장', '매년 12월 하순 ~ 2월 하순', '자오산의 겨울철 대표 절경인 수빙을 주제로 개최되는 축제로, 눈과 얼음으로 뒤덮인 스노 몬스터의 야간 조명과 횃불 활강, 겨울 불꽃놀이 등 다양한 겨울 이벤트를 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 102, 'NULL', '자오온천 횃불 활강 행사 (蔵王松明滑走)', '야마가타현 야마가타시 자오온천 스키장', '매년 1월 ~ 2월경', '자오 수빙 축제 기간에 진행되는 겨울 행사로, 참가자들이 횃불이나 조명 장비를 들고 스키 슬로프를 활강하며 눈 덮인 산을 환상적으로 밝히는 이벤트');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 102, 'NULL', '자오 겨울 불꽃놀이 (蔵王冬のHANABI)', '야마가타현 야마가타시 자오온천 스키장', '매년 1월 ~ 2월경', '자오 수빙 축제 기간에 개최되는 겨울 불꽃놀이 행사로, 설산과 수빙을 배경으로 밤하늘을 수놓는 불꽃을 감상하며 자오온천 특유의 겨울 풍경을 즐길 수 있는 이벤트');
+
+-- 3. 쓰루오카 (sa_no = 103)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 103, 'NULL', '쓰루오카 덴진 축제 (鶴岡天神祭)', '야마가타현 쓰루오카시 쓰루오카텐만구 신사 및 쓰루오카 공원 주변', '매년 5월 25일', '학문의 신 스가와라노 미치자네를 기리는 전통 축제로, 화려한 의상을 입은 참가자들이 얼굴을 가리고 춤과 행렬을 선보이며 지역의 평안과 풍요를 기원하는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 103, 'NULL', '아카가와 불꽃놀이 대회 (赤川花火大会)', '야마가타현 쓰루오카시 아카가와 강변', '매년 8월 중순경', '아카가와 강변에서 개최되는 대규모 여름 불꽃놀이 행사로, 음악과 조화를 이루는 화려한 스타마인과 대형 불꽃을 감상할 수 있으며 일본을 대표하는 불꽃놀이 대회 중 하나');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 103, 'NULL', '하구로산 가을 축제 (羽黒山秋の峰)', '야마가타현 쓰루오카시 하구로산 하구로산 신사 주변', '매년 8월 말 ~ 9월 초', '데와산잔 신앙과 슈겐도 전통을 체험할 수 있는 종교 행사로, 산악 수행과 전통 의식 등을 통해 하구로산의 역사와 신앙문화를 접할 수 있는 행사');
+
+-- 4. 사카타 (sa_no = 104)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 104, 'NULL', '사카타 히요리야마 벚꽃 축제 (酒田日和山桜まつり)', '야마가타현 사카타시 히요리야마 공원', '매년 4월 중순 ~ 하순', '약 400그루의 벚나무가 만개하는 히요리야마 공원에서 개최되는 봄 축제로, 공원 내 등불 점등과 센고쿠선 조명, 노점 및 지역 공연을 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 104, 'NULL', '사카타 축제 (酒田まつり)', '야마가타현 사카타시 시내 중심가 및 우에시타 히에 신사 주변', '매년 5월 19일 ~ 21일', '1609년부터 이어져 온 전통 신사 축제로, 거대한 사카타 사자와 화려한 수레 행렬, 다양한 노점이 시내를 가득 채우며 지역의 역사와 문화를 느낄 수 있는 대표 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 104, 'NULL', '사카타 일본해 불꽃놀이 (酒田の花火)', '야마가타현 사카타시 모가미강 하천 부지 특별 행사장', '매년 9월경', '모가미강을 무대로 개최되는 대규모 불꽃놀이 행사로, 일본해 연안의 아름다운 풍경과 함께 음악에 맞춘 대형 불꽃과 스타마인을 감상할 수 있는 여름 및 가을철 대표 이벤트');
+
+-- 5. 요네자와 (sa_no = 105)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 105, 'NULL', '요네자와 우에스기 축제 (米沢上杉まつり)', '야마가타현 요네자와시 우에스기 신사 및 마쓰가사키 공원 주변', '매년 4월 29일 ~ 5월 3일', '전국시대 무장 우에스기 겐신과 우에스기 가문을 기념하는 역사 축제로, 전통 무사 행렬과 가와나카지마 전투 재현 행사, 다양한 전통 공연을 즐길 수 있는 요네자와의 대표 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 105, 'NULL', '우에스기 눈 등롱 축제 (上杉雪灯篭まつり)', '야마가타현 요네자와시 우에스기 신사 및 마쓰가사키 공원', '매년 2월 둘째 주 토요일 ~ 일요일경', '눈으로 만든 수백 개의 등롱과 설상 조형물에 촛불을 밝혀 겨울밤을 아름답게 장식하는 축제로, 전쟁 희생자를 추모하고 평화를 기원하는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 105, 'NULL', '오노가와 온천 가마쿠라 마을 (小野川温泉かまくら村)', '야마가타현 요네자와시 오노가와 온천 거리', '매년 1월 ~ 3월경', '눈으로 만든 가마쿠라가 온천 마을 곳곳에 설치되는 겨울 행사로, 눈집 안에서 지역 특산 음식을 즐기고 설경과 온천을 함께 체험할 수 있는 겨울 관광 이벤트');
+
+-- 6. 덴도 (sa_no = 106)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 106, 'NULL', '덴도 벚꽃 축제 인간 장기 (天童桜まつり 人間将棋)', '야마가타현 덴도시 마이즈루산 정상 광장', '매년 4월 셋째 주 토요일 ~ 일요일경', '장기 말의 생산지로 유명한 덴도에서 개최되는 봄 축제로, 참가자들이 실제 장기 말 역할을 맡아 거대한 장기판 위에서 대국을 펼치는 인간 장기 행사가 가장 큰 볼거리인 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 106, 'NULL', '덴도 여름 축제 (天童夏まつり)', '야마가타현 덴도시 시내 중심가', '매년 8월 초 ~ 중순경', '덴도 시내에서 개최되는 여름 축제로, 지역 주민들의 춤과 전통 공연, 다양한 퍼레이드와 노점 등을 즐길 수 있는 지역 대표 여름 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 106, 'NULL', '덴도 온천 겨울 축제 (天童温泉 冬のイベント)', '야마가타현 덴도시 덴도온천 거리 및 주변 관광시설', '매년 겨울철', '겨울철 덴도온천을 중심으로 개최되는 계절 행사로, 온천과 지역 먹거리, 겨울철 관광 프로그램 등을 함께 즐길 수 있는 지역 겨울 이벤트');
+
+-- 7. 가미노야마 (sa_no = 107)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 107, 'NULL', '가세도리 축제 (かせ鳥)', '야마가타현 가미노야마시 가미노야마 온천 및 시내 중심가', '매년 2월 11일', '짚으로 만든 독특한 의상을 입은 참가자들이 마을을 돌며 풍년과 화재 예방, 가정의 평안을 기원하는 전통 겨울 축제로, 주민과 관광객들이 물을 뿌리며 함께 참여하는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 107, 'NULL', '가미노야마 온천 전국 허수아비 축제 (かみのやま温泉全国かかし祭)', '야마가타현 가미노야마시 가미노야마성 주변 및 월드스퀘어 일대', '매년 9월경', '전국 각지에서 제작한 개성 넘치는 허수아비 작품을 전시하는 가을 축제로, 지역 주민과 관광객들이 다양한 테마의 허수아비를 감상하고 지역 먹거리와 공연을 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 107, 'NULL', '가미노야마성 벚꽃 축제 (上山城桜まつり)', '야마가타현 가미노야마시 가미노야마성 및 성곽 주변', '매년 4월 중순 ~ 하순', '가미노야마성 주변에 피어나는 벚꽃을 감상할 수 있는 봄 행사로, 역사적인 성곽과 벚꽃이 어우러진 풍경을 즐기며 지역의 봄철 관광을 체험할 수 있는 축제');
+
+-- 8. 신조 (sa_no = 108)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 108, 'NULL', '신조 축제 (新庄まつり)', '야마가타현 신조시 신조역 앞 및 시내 중심가', '매년 8월 24일 ~ 26일', '260년 이상의 역사를 지닌 전통 축제로, 역사와 신화 속 장면을 정교하게 재현한 화려한 야마 수레가 시내를 행진하며 전통 음악과 춤을 선보이는 행사로 유네스코 무형문화유산에도 등재된 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 108, 'NULL', '신조 눈 축제 (新庄雪まつり)', '야마가타현 신조시 신조시 종합체육관 주변 및 시내 행사장', '매년 2월경', '눈이 많이 내리는 신조 지역의 겨울을 즐기기 위해 개최되는 축제로, 눈 조각과 눈썰매, 다양한 겨울 체험 프로그램 및 지역 먹거리를 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 108, 'NULL', '신조 가을 수확 축제 (新庄味覚まつり)', '야마가타현 신조시 신조역 앞 아비에스 광장', '매년 10월경', '신조 지역의 가을 농산물과 향토 음식을 소개하는 음식 축제로, 지역 특산물과 제철 식재료를 활용한 먹거리를 맛보고 다양한 지역 공연과 판매 행사를 즐길 수 있는 이벤트');
+
+-- 9. 모가미 (sa_no = 109)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 109, 'NULL', '모가미 축제 (最上まつり)', '야마가타현 모가미군 모가미정 무카이마치 일대', '매년 9월 초', '아타고 신사와 구마노 신사의 제례를 중심으로 개최되는 지역 축제로, 신여와 수레 행렬, 무대 공연과 춤이 펼쳐지며 첫날 밤에는 대규모 불꽃놀이를 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 109, 'NULL', '아카쿠라 온천 눈 축제 (赤倉温泉 冬のイベント)', '야마가타현 모가미군 모가미정 아카쿠라 온천 일대', '매년 겨울철', '눈으로 뒤덮인 아카쿠라 온천 지역에서 겨울철 관광과 온천 체험을 즐길 수 있는 계절 행사로, 설경과 온천 마을의 고즈넉한 분위기를 만끽할 수 있는 겨울 이벤트');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 109, 'NULL', '모가미정 가을 수확 행사 (最上町 秋の収穫イベント)', '야마가타현 모가미군 모가미정 지역 농산물 행사장', '매년 가을철', '모가미정의 농산물과 지역 특산품을 소개하는 가을철 지역 행사로, 수확한 농산물과 향토 먹거리를 판매하고 지역 주민들이 참여하는 다양한 교류 프로그램을 즐길 수 있는 이벤트');
+
+-- 10. 야마가타 (sa_no = 110)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 110, 'NULL', '야마가타 하나가사 축제 (山形花笠まつり)', '야마가타현 야마가타시 도카마치, 혼마치, 나노카마치 및 분쇼칸 앞 거리', '매년 8월 5일 ~ 7일', '야마가타를 대표하는 여름 축제로, 꽃 장식이 달린 하나가사 모자를 든 수많은 무용수들이 하나가사 온도에 맞춰 시내 중심가를 행진하며 전통 춤과 북 공연을 선보이는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 110, 'NULL', '일본 제일의 이모니 축제 (日本一の芋煮会フェスティバル)', '야마가타현 야마가타시 마미가사키강 하천 부지 소게쓰 다리 주변', '매년 9월 중순 ~ 하순', '야마가타의 향토 음식인 이모니를 주제로 개최되는 대규모 음식 축제로, 거대한 냄비에서 대량으로 조리한 이모니를 나누어 먹으며 지역 먹거리와 다양한 무대 행사를 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 4, 110, 'NULL', '가조 공원 벚꽃 축제 (霞城観桜会)', '야마가타현 야마가타시 가조 공원', '매년 4월 초 ~ 중순', '야마가타성 터에 조성된 가조 공원에서 개최되는 봄 벚꽃 축제로, 공원 내 벚꽃과 성곽 유적을 감상하고 야간 조명과 봄철 다양한 행사들을 즐길 수 있는 이벤트');
+
+
+-- ==========================================
+-- 후쿠시마 (ba_no = 8)
+-- ==========================================
+
+-- 111. 아이즈와카마쓰 (Aizuwakamatsu)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 8, 111, 'NULL', '아이즈 그림초 축제 (会津絵ろうそくまつり)', '쓰루가성 및 오야쿠엔 정원', '매년 2월 둘째 주 금요일과 토요일', '아이즈의 전통 공예품인 그림초를 활용한 겨울 축제로, 성과 정원 곳곳에 촛불과 등불을 밝혀 환상적인 야경을 연출하는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 8, 111, 'NULL', '아이즈 축제 (会津まつり)', '쓰루가성 및 아이즈와카마쓰 시내', '매년 9월 하순', '아이즈 지역의 역사와 전통을 기념하는 대표 축제로, 사무라이와 다이묘 복장을 한 약 500명의 참가자가 시내를 행진하는 역사적인 퍼레이드가 펼쳐지는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 8, 111, 'NULL', '히가시야마 온천 본오도리 축제 (東山温泉盆踊り)', '히가시야마 온천 거리', '매년 8월 중순', '전통적인 일본의 여름 풍습인 본오도리를 즐길 수 있는 행사로, 온천 거리를 중심으로 주민과 관광객들이 함께 춤을 추며 여름밤의 정취를 즐기는 축제');
+
+-- 112. 오우치주쿠 (Ouchijuku)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 8, 112, 'NULL', '오우치주쿠 눈 축제 (大内宿雪まつり)', '시모고정 오우치주쿠 전통 거리', '매년 2월 둘째 주 주말', '에도 시대의 전통 가옥이 늘어선 오우치주쿠에서 열리는 겨울 축제로, 눈으로 만든 등불과 전통 의상 행렬, 북 공연 및 불꽃놀이 등을 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 8, 112, 'NULL', '오우치주쿠 한게 축제 (大内宿半夏祭り)', '다카쿠라 신사 및 오우치주쿠 마을 일대', '매년 7월 2일', '마을의 평안과 풍년을 기원하는 전통 축제로, 검은 에보시 모자를 쓴 주민들이 신여를 들고 마을을 행진하며 전통적인 의식을 진행하는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 8, 112, 'NULL', '오우치주쿠 방재 훈련 행사 (大内宿防災訓練)', '시모고정 오우치주쿠 전통 거리', '매년 9월 1일', '전통 초가지붕 가옥이 밀집한 오우치주쿠에서 화재 예방을 위해 진행하는 방재 행사로, 마을 곳곳에서 일제히 물을 뿌리는 독특한 방수 훈련을 볼 수 있는 행사');
+
+-- 113. 이나와시로 (Inawashiro)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 8, 113, 'NULL', '간논지강 벚꽃 축제 (観音寺川桜まつり)', '간논지강 벚꽃길 및 오야마즈미 신사 주변', '매년 4월 중순~하순', '간논지강 양쪽으로 약 200그루의 벚꽃이 만개하는 봄 축제로, 약 1km에 걸쳐 이어지는 벚꽃 터널과 야간 조명으로 아름다운 봄 풍경을 감상할 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 8, 113, 'NULL', '이나와시로 신소바 축제 (猪苗代新そば祭り)', '이나와시로정 내 행사장', '매년 11월경', '가을에 수확한 신선한 메밀로 만든 소바를 맛볼 수 있는 지역 음식 축제로, 이나와시로 지역의 메밀 음식과 특산물을 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 8, 113, 'NULL', '반다이산 축제 (磐梯山関連地域イベント)', '반다이산 및 이나와시로 지역', '매년 봄~가을', '반다이산의 자연과 지역 문화를 알리기 위해 진행되는 관광 행사로, 산악 경관 감상과 자연 체험 및 지역 관광 프로그램 등을 즐길 수 있는 행사');
+
+-- 114. 기타카타 (Kitakata)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 8, 114, 'NULL', '기타카타 벚꽃 축제 (喜多方さくらまつり)', '기타카타시 니치추선 기념 자전거 보행자 도로 일대', '매년 4월 중순~하순', '폐선된 니치추선을 따라 약 1,000그루의 수양벚꽃이 만개하는 봄 축제로, 벚꽃 터널을 산책하며 지역의 봄 풍경을 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 8, 114, 'NULL', '야마토 신소바 축제 (山都新そばまつり)', '기타카타시 야마토 지역', '매년 11월경', '메밀 산지로 유명한 야마토 지역에서 열리는 음식 축제로, 갓 수확한 메밀을 사용한 향긋한 신소바와 지역 특산 음식을 맛볼 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 8, 114, 'NULL', '기타카타 창고 마을 축제 (喜多方蔵のまちイベント)', '기타카타시 중심 상점가 및 창고 거리', '매년 봄~가을', '전통적인 흙벽 창고 건축물이 남아 있는 기타카타 시내에서 지역 문화와 상점가를 소개하는 행사로, 향토 음식과 지역 특산품 및 전통적인 거리 풍경을 즐길 수 있는 행사');
+
+-- 115. 이와키 (Iwaki)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 8, 115, 'NULL', '이와키 불꽃놀이 축제 (いわき花火大会)', '오나하마항 아쿠아마린 파크', '매년 8월 초', '이와키의 여름을 대표하는 불꽃놀이 축제로, 오나하마항의 바다를 배경으로 음악과 함께 약 1만 발 이상의 화려한 불꽃이 밤하늘을 수놓는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 8, 115, 'NULL', '이와키 오도리 축제 (いわきおどり)', '이와키역 앞 및 시내 중심 거리', '매년 8월 초', '이와키 시민들이 전통적인 춤과 음악에 맞춰 시내 거리를 행진하는 여름 축제로, 다양한 단체가 참가해 활기찬 춤의 퍼레이드를 펼치는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 8, 115, 'NULL', '이와키 쓰루시비나 축제 (いわき吊るし雛祭り)', '이와키시 나카노사쿠 지역', '매년 2월~3월경', '일본의 전통 장식 인형인 쓰루시비나를 활용한 봄맞이 행사로, 다양한 모양의 매달린 인형 장식을 전시하고 지역의 전통 공예와 문화를 소개하는 축제');
+
+-- 116. 고리야마 (Koriyama)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 8, 116, 'NULL', '고리야마 우네메 축제 (郡山うねめまつり)', '고리야마역 서쪽 출구 광장 및 에키마에도리', '매년 8월 초', '고리야마 지역의 우네메 전설을 바탕으로 개최되는 대표적인 여름 축제로, 전통 의상을 입은 참가자들이 거리에서 춤을 추며 화려한 퍼레이드를 펼치는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 8, 116, 'NULL', '아사카노 여름 축제 불꽃놀이 (あさか野夏まつり花火大会)', '고리야마 문화공원 주변', '매년 8월 14일', '고리야마의 여름을 장식하는 대규모 불꽃놀이 행사로, 약 7,000발의 불꽃이 밤하늘을 수놓으며 여름 축제의 분위기를 더하는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 8, 116, 'NULL', '고리야마 시민 축제 (郡山市民まつり)', '고리야마시 중심 시가지', '매년 여름~가을경', '고리야마 시민들이 함께 참여하는 지역 문화 행사로, 다양한 공연과 지역 특산품 판매 및 시민 참여 프로그램 등을 통해 지역의 활기를 느낄 수 있는 행사');
+
+-- 117. 시라카와 (Shirakawa)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 8, 117, 'NULL', '시라카와 다루마 시장 (白河だるま市)', '시라카와역 앞 중심 상점가', '매년 2월 11일', '시라카와의 전통 인형인 다루마를 판매하는 대규모 시장 축제로, 약 1.5km에 걸쳐 다양한 다루마와 지역 특산품을 판매하는 노점이 늘어서는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 8, 117, 'NULL', '시라카와 등불 축제 (白河提灯まつり)', '시라카와시 가시마 신사 및 시내 중심 거리', '격년 9월경', '시라카와의 전통과 역사를 계승하는 대표적인 가을 축제로, 수많은 등불과 북 수레가 시내를 행진하며 밤거리를 화려하게 밝히는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 8, 117, 'NULL', '고미네성 벚꽃 축제 (小峰城桜まつり)', '고미네성 및 시로야마 공원', '매년 4월경', '고미네성을 배경으로 벚꽃이 만개하는 봄 축제로, 성 주변의 벚꽃을 감상하며 지역의 역사와 자연을 함께 즐길 수 있는 행사');
+
+-- 118. 미하루 (Miharu)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 8, 118, 'NULL', '미하루 다키자쿠라 축제 (三春滝桜まつり)', '미하루 다키자쿠라 주변', '매년 4월 초~중순', '수령 1,000년 이상으로 알려진 일본의 대표적인 수양벚나무 다키자쿠라의 개화를 기념하는 축제로, 폭포처럼 늘어진 벚꽃과 야간 조명을 감상할 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 8, 118, 'NULL', '미하루 다루마 시장 (三春だるま市)', '미하루정 중심 시가지', '매년 1월경', '미하루 지역의 전통 인형과 공예품을 판매하는 새해 시장 행사로, 다양한 다루마와 지역 특산품을 구경하고 새해의 소원과 행운을 기원할 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 8, 118, 'NULL', '미하루 가을 축제 (三春秋祭り)', '미하루정 중심 시가지', '매년 가을경', '미하루 지역의 전통문화와 지역 특산물을 소개하는 가을 행사로, 주민과 관광객이 함께 지역 먹거리와 공연 및 문화 체험을 즐길 수 있는 행사');
+
+-- 119. 다다미 (Tadami)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 8, 119, 'NULL', '다다미 후루사토 눈 축제 (只見ふるさとの雪まつり)', 'JR 다다미역 앞 광장', '매년 2월 중순', '폭설 지역인 다다미에서 개최되는 대표적인 겨울 축제로, 거대한 눈 조각과 조명, 지역 음식 판매 및 전통 공연과 불꽃놀이를 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 8, 119, 'NULL', '다다미 너도밤나무 숲 축제 (只見ブナと自然のイベント)', '다다미정 너도밤나무 숲 및 자연 체험 지역', '매년 봄~여름경', '세계적으로도 가치 있는 너도밤나무 원시림과 풍부한 자연환경을 알리기 위해 진행되는 자연 체험 행사로, 숲길 탐방과 생태 체험 등을 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 8, 119, 'NULL', '다다미 고향 여름 축제 (只見ふるさと夏まつり)', '다다미정 중심 시가지', '매년 여름경', '다다미 지역 주민들이 함께하는 여름 행사로, 지역 공연과 먹거리 판매 및 다양한 주민 참여 프로그램을 통해 지역의 전통과 문화를 즐길 수 있는 축제');
+
+-- 120. 후쿠시마 (Fukushima)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 8, 120, 'NULL', '후쿠시마 와라지 축제 (福島わらじまつり)', '후쿠시마시 시노부도리 및 역 앞 거리', '매년 8월 초', '일본 최대 규모의 짚신을 봉납하는 전통 행사에서 유래한 후쿠시마 대표 여름 축제로, 거대한 짚신 퍼레이드와 북 공연 및 시민들의 춤 행렬이 펼쳐지는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 8, 120, 'NULL', '이이자카 온천 겐카 축제 (飯坂けんか祭り)', '이이자카 온천 하치만 신사 및 주변 거리', '매년 10월 첫째 주 금요일~일요일', '약 300년의 역사를 지닌 전통 추수 감사 축제로, 화려하게 장식된 수레들이 거리를 행진하고 밤에는 수레끼리 충돌하는 박력 있는 장면을 볼 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 8, 120, 'NULL', '우소카에 축제 (うそかえ祭り)', '후쿠시마시 시노부산 하구로 신사', '매년 1월경', '나쁜 일을 좋은 일로 바꾸고 한 해의 행운을 기원하는 전통 행사로, 우소라는 새 모양의 목각 장식을 교환하며 액운을 물리치고 복을 기원하는 축제');
+
+
+-- ==========================================
+-- 이바라키 (ba_no = 9)
+-- ==========================================
+
+-- 121. 히타치나카 (Hitachinaka)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 9, 121, 'NULL', '히타치나카 축제 (ひたちなか祭り)', '히타치나카시 가쓰타역 주변 및 시내 중심 거리', '매년 8월 하순', '히타치나카시를 대표하는 여름 축제로, 시민들의 춤 퍼레이드와 다양한 무대 공연 및 지역 먹거리 행사가 펼쳐지는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 9, 121, 'NULL', '히타치 해변공원 네모필라 축제 (国営ひたち海浜公園ネモフィラ)', '국영 히타치 해변공원 미하라시 언덕', '매년 4월 중순~5월 초', '약 530만 송이의 네모필라가 언덕을 파랗게 물들이는 봄철 대표 꽃 행사로, 푸른 꽃밭과 바다 및 하늘이 어우러진 아름다운 풍경을 감상할 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 9, 121, 'NULL', '히타치나카 불꽃놀이 축제 (ひたちなか祭り花火大会)', '히타치나카시 시내 행사장', '매년 8월 하순', '히타치나카 축제 기간에 개최되는 여름 불꽃놀이 행사로, 음악과 함께 다양한 형태의 불꽃이 밤하늘을 수놓으며 여름 축제의 분위기를 더하는 행사');
+
+-- 122. 오아라이 (Oarai)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 9, 122, 'NULL', '오아라이 해상 불꽃놀이 축제 (大洗海上花火大会)', '오아라이 선비치 해변', '매년 9월~10월경', '오아라이 해변을 무대로 펼쳐지는 대규모 불꽃놀이 행사로, 음악과 어우러진 화려한 불꽃을 바다를 배경으로 감상할 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 9, 122, 'NULL', '오아라이 안코 축제 (大洗あんこう祭)', '오아라이 마린타워 주변 및 오아라이 마을 일대', '매년 11월 중순', '오아라이의 겨울철 특산물인 아귀를 주제로 개최되는 음식 축제로, 아귀 해체 쇼와 아귀 전골 시식 및 지역 특산품 판매 등을 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 9, 122, 'NULL', '오아라이 이소사키 신사 예대제 (大洗磯前神社例大祭)', '오아라이 이소사키 신사', '매년 8월경', '오아라이 지역의 전통 신사 행사로, 지역의 평안과 풍요를 기원하는 제례와 전통 의식이 진행되며 해안 마을의 역사와 문화를 경험할 수 있는 행사');
+
+-- 123. 쓰쿠바 (Tsukuba)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 9, 123, 'NULL', '마쓰리 쓰쿠바 (まつりつくば)', '쓰쿠바역 주변 중앙공원 및 쓰쿠바센터 광장', '매년 8월 하순', '쓰쿠바시를 대표하는 대규모 시민 축제로, 일본 전통 축제 수레와 아와오도리 퍼레이드 및 다양한 지역 공연이 펼쳐지는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 9, 123, 'NULL', '쓰쿠바산 매화 축제 (筑波山梅まつり)', '쓰쿠바산 매화림', '매년 2월 중순~3월 중순', '쓰쿠바산 중턱에 조성된 매화림에서 약 1,000그루의 매화나무가 꽃을 피우는 봄맞이 축제로, 매화꽃과 산악 경관을 함께 감상할 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 9, 123, 'NULL', '쓰쿠바 페스티벌 (つくばフェスティバル)', '쓰쿠바센터 광장 및 중앙공원 주변', '매년 봄경', '쓰쿠바의 다양한 문화와 국제적인 도시 분위기를 소개하는 지역 축제로, 세계 각국의 음식과 문화 체험 및 무대 공연을 즐길 수 있는 행사');
+
+-- 124. 가사마 (Kasama)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 9, 124, 'NULL', '가사마 히마쓰리 (笠間の陶炎祭)', '가사마 예술의 숲 공원 이벤트 광장', '매년 4월 29일~5월 5일', '가사마 지역의 대표적인 도자기 축제로, 수백 명의 도예 작가가 참여해 다양한 도자기 작품을 전시하고 판매하며 도예 체험과 지역 먹거리를 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 9, 124, 'NULL', '가사마 국화 축제 (笠間の菊まつり)', '가사마 이나리 신사 및 주변 시가지', '매년 10월 하순~11월 하순', '일본에서 오랜 역사를 자랑하는 국화 축제 중 하나로, 신사와 주변 거리를 아름다운 국화 장식으로 꾸미고 다양한 국화 작품을 전시하는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 9, 124, 'NULL', '가사마 이나리 신사 춘계 예대제 (笠間稲荷神社春季例大祭)', '가사마 이나리 신사', '매년 봄경', '가사마 지역의 대표 신사인 이나리 신사에서 개최되는 전통 제례 행사로, 풍요와 지역의 평안을 기원하는 의식과 다양한 전통 행사를 경험할 수 있는 행사');
+
+-- 125. 이시오카 (Ishioka)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 9, 125, 'NULL', '이시오카 축제 (石岡のおまつり)', '이시오카시 중심 시가지 및 히타치노쿠니 소샤 신사 주변', '매년 9월 셋째 주 토요일~월요일', '이시오카시를 대표하는 전통 가을 축제로, 화려하게 장식된 다시와 신여가 거리를 행진하고 전통 음악과 춤이 어우러지는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 9, 125, 'NULL', '이시오카 히나 인형 축제 (いしおか雛巡り)', '이시오카시 중심 상점가', '매년 2월~3월경', '일본의 전통 인형인 히나 인형을 지역 상점과 시설에 전시하는 봄맞이 행사로, 오래된 인형부터 현대적인 장식 인형까지 다양한 작품을 감상할 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 9, 125, 'NULL', '이시오카 국부 축제 (常陸国府祭)', '히타치노쿠니 소샤 신사 및 이시오카시 중심부', '매년 가을경', '히타치노쿠니의 역사와 신앙을 계승하는 전통 행사로, 신사 제례와 지역의 역사적인 문화를 소개하는 의식이 진행되는 행사');
+
+-- 126. 가시마 (Kashima)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 9, 126, 'NULL', '가시마 신궁 사이토사이 (鹿島神宮祭頭祭)', '가시마 신궁 및 가시마시 중심 시가지', '매년 3월 9일', '가시마 신궁에서 개최되는 오랜 역사의 전통 제례 행사로, 화려한 전통 의상을 입은 참가자들이 북과 피리 소리에 맞춰 거리를 행진하며 풍년과 지역의 평안을 기원하는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 9, 126, 'NULL', '가시마 신궁 신코사이 (鹿島神宮神幸祭)', '가시마 신궁 및 가시마시 중심 시가지', '매년 9월경', '가시마 신궁의 전통 제례 행사로, 신여 행렬과 전통 의식이 진행되며 지역의 역사와 신앙을 체험할 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 9, 126, 'NULL', '가시마 신궁 등불 축제 (鹿島神宮提灯まち)', '가시마 신궁 주변 및 가시마시 중심 거리', '매년 9월경', '가시마 신궁의 가을 제례와 관련된 전통 행사로, 화려한 등불과 전통적인 행렬이 펼쳐지며 지역의 오랜 신앙문화를 느낄 수 있는 행사');
+
+-- 127. 다이고 (Daigo)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 9, 127, 'NULL', '다이고 후쿠로다 폭포 단풍 축제 (袋田の滝紅葉まつり)', '후쿠로다 폭포 및 주변 관광 지역', '매년 11월경', '일본 3대 폭포 중 하나로 꼽히는 후쿠로다 폭포 주변에서 개최되는 가을 행사로, 폭포와 주변 산림의 단풍이 어우러진 아름다운 자연경관을 감상할 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 9, 127, 'NULL', '다이고 후루사토 축제 (大子町ふるさと祭り)', '다이고정 중심 행사장', '매년 가을경', '다이고 지역의 농산물과 특산품 및 향토문화를 소개하는 지역 축제로, 주민들의 공연과 지역 먹거리 판매 및 다양한 체험 프로그램이 진행되는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 9, 127, 'NULL', '후쿠로다 폭포 겨울 빙폭 행사 (袋田の滝氷瀑)', '후쿠로다 폭포', '매년 1월~2월경', '한겨울 기온이 크게 떨어지면 폭포의 물줄기가 얼어붙어 거대한 얼음 장관을 만들어내는 겨울철 자연 행사로, 겨울철 다이고 지역의 대표적인 관광 볼거리를 감상할 수 있는 행사');
+
+-- 128. 호코타 (Hokota)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 9, 128, 'NULL', '호코타 멜론 축제 (鉾田メロンフェス)', '호코타시 지역 행사장', '매년 5월~6월경', '멜론 생산지로 유명한 호코타에서 개최되는 지역 특산물 행사로, 신선한 멜론 시식과 판매 및 지역 농산물 체험을 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 9, 128, 'NULL', '호코타 여름 축제 (鉾田夏祭り)', '호코타시 중심 시가지', '매년 8월경', '지역 주민들이 함께 참여하는 여름 전통 축제로, 신여와 수레 행렬 및 전통 공연을 통해 호코타 지역의 문화를 소개하는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 9, 128, 'NULL', '호코타 농업 축제 (鉾田市農業祭)', '호코타시 지역 농업 행사장', '매년 가을경', '일본에서도 손꼽히는 농업 지역인 호코타의 농산물을 소개하는 행사로, 신선한 채소와 과일 판매 및 농업 체험과 지역 먹거리를 즐길 수 있는 행사');
+
+-- 129. 기타이바라키 (Kitaibaraki)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 9, 129, 'NULL', '오쓰항 아귀 축제 (大津港あんこう祭り)', '기타이바라키시 오쓰항 주변', '매년 겨울경', '기타이바라키의 겨울철 대표 수산물인 아귀를 주제로 개최되는 지역 음식 행사로, 아귀 전골과 신선한 해산물 및 지역 특산품을 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 9, 129, 'NULL', '이즈라 해안 예술 문화 행사 (五浦芸術文化イベント)', '이즈라 해안 및 이즈라 미술관 주변', '매년 봄~가을경', '오카쿠라 덴신과 근대 일본 미술의 역사로 유명한 이즈라 지역에서 개최되는 문화 행사로, 예술 전시와 지역의 역사 및 해안 경관을 함께 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 9, 129, 'NULL', '기타이바라키 등불 축제 (北茨城市民まつり)', '기타이바라키시 중심 행사장', '매년 가을경', '기타이바라키 시민들이 함께 참여하는 지역 문화 행사로, 무대 공연과 지역 특산품 판매 및 주민 참여 프로그램을 통해 지역의 활기를 느낄 수 있는 행사');
+
+-- 130. 미토 (Mito)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 9, 130, 'NULL', '미토 매화 축제 (水戸の梅まつり)', '가이라쿠엔 및 고도칸', '매년 2월 중순~3월 하순', '일본 3대 정원 중 하나인 가이라쿠엔에서 개최되는 대표적인 봄 축제로, 약 100종의 매화나무와 다양한 매화꽃을 감상할 수 있으며 전통 공연과 지역 행사도 함께 진행되는 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 9, 130, 'NULL', '미토 고몬 축제 (水戸黄門まつり)', '미토역 주변 및 국도 50호선 일대', '매년 8월 초', '미토의 역사적 인물인 도쿠가와 미쓰쿠니를 기념하는 대표적인 여름 축제로, 시민 퍼레이드와 전통 춤 공연 및 화려한 불꽃놀이가 펼쳐지는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 9, 130, 'NULL', '미토 히나 인형 축제 (水戸のひな祭り)', '미토시 중심 상점가 및 역사 문화 시설', '매년 2월~3월경', '일본의 전통적인 히나 인형을 전시하고 봄의 시작을 기념하는 문화 행사로, 다양한 시대의 인형 전시와 지역 상점가의 특별 프로그램을 즐길 수 있는 행사');
+
+
+-- ==========================================
+-- 도치기 (ba_no = 10)
+-- ==========================================
+
+-- 닛코 (sa_no = 131)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 10, 131, 'NULL', '닛코 야요이 축제 (日光弥生祭)', '닛코시 후타라산 신사', '매년 4월 13일~17일', '닛코의 봄을 알리는 전통 축제로 화려하게 장식된 하나야타이 수레가 거리를 행진하며 지역의 풍요와 평안을 기원하는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 10, 131, 'NULL', '닛코 도쇼구 춘계 대제 (日光東照宮春季例大祭)', '닛코시 닛코 도쇼구', '매년 5월 17일~18일', '도쿠가와 이에야스를 기리는 전통 행사로 신사 의식과 함께 약 1,000명의 참가자가 전통 의상을 입고 행렬을 펼치는 센닌무샤 행렬이 유명한 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 10, 131, 'NULL', '유니시가와 온천 가마쿠라 축제 (湯西川温泉かまくら祭)', '닛코시 유니시가와 온천 일대', '매년 1월 말~3월 초', '눈으로 만든 작은 집인 가마쿠라와 수많은 촛불 조명이 어우러지는 겨울 축제로 눈 덮인 강변과 전통 온천 마을의 아름다운 풍경을 즐길 수 있는 행사');
+
+-- 나스 (sa_no = 132)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 10, 132, 'NULL', '나스 큐비 축제 (那須九尾まつり)', '나스초 문화센터 주변', '매년 9월 하순', '나스 지역에 전해지는 구미호 전설을 주제로 개최되는 지역 축제로 여우를 테마로 한 공연과 먹거리, 다양한 체험 프로그램을 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 10, 132, 'NULL', '나스 온천 신사 가을 대제 (那須温泉神社秋季例大祭)', '나스초 유모토 온천 신사', '매년 가을', '나스 온천 지역의 역사와 전통을 간직한 신사에서 열리는 제례 행사로 지역의 평안과 온천의 번영을 기원하는 전통 의식');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 10, 132, 'NULL', '나스 고원 단풍 축제 (那須高原紅葉まつり)', '나스초 나스 고원 일대', '매년 10월~11월', '나스 고원의 아름다운 가을 단풍을 즐길 수 있는 계절 행사로 산책과 자연 체험을 비롯해 지역 관광 명소를 둘러보며 가을 풍경을 만끽할 수 있는 행사');
+
+-- 기누가와 온천 (sa_no = 133)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 10, 133, 'NULL', '기누가와 온천 류오 축제 (鬼怒川温泉龍王祭)', '닛코시 기누가와 온천 거리', '매년 7월 하순', '기누가와 온천을 대표하는 여름 축제로 용을 형상화한 미코시와 전통 공연, 활기찬 거리 행렬이 펼쳐지는 지역 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 10, 133, 'NULL', '기누가와 온천 벚꽃 축제 (鬼怒川温泉さくらまつり)', '닛코시 기누가와 온천 일대', '매년 4월 상순~중순', '기누가와 온천 주변에 피어나는 벚꽃을 감상할 수 있는 봄맞이 행사로 아름다운 벚꽃길과 온천 관광을 함께 즐길 수 있는 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 10, 133, 'NULL', '기누가와·가와지 온천 축제 (鬼怒川・川治温泉まつり)', '닛코시 기누가와·가와지 온천 일대', '매년 8월 상순', '기누가와와 가와지 온천 지역에서 개최되는 여름 행사로 전통 공연과 지역 주민들의 참여 프로그램을 통해 온천 마을의 여름 분위기를 즐길 수 있는 축제');
+
+-- 아시카가 (sa_no = 134)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 10, 134, 'NULL', '아시카가 대등나무 축제 (あしかがフラワーパーク大藤まつり)', '아시카가시 아시카가 플라워파크', '매년 4월 중순~5월 중순', '수령이 오래된 거대한 등나무와 다양한 색상의 등나무 꽃이 만개하는 봄 축제로 아름다운 꽃 터널과 환상적인 정원 풍경을 감상할 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 10, 134, 'NULL', '아시카가 불꽃놀이 축제 (足利花火大会)', '아시카가시 와타라세 강변 다나카 다리 하류', '매년 8월 초순', '오랜 역사를 자랑하는 여름 불꽃놀이 축제로 와타라세 강변을 배경으로 약 2만 발의 불꽃이 밤하늘을 수놓는 대규모 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 10, 134, 'NULL', '아시카가 플라워파크 빛의 꽃 정원 (光の花の庭)', '아시카가시 아시카가 플라워파크', '매년 10월 중순~다음 해 2월 중순', '정원 전체를 화려한 조명으로 꾸미는 겨울 일루미네이션 행사로 꽃과 빛을 결합한 다양한 조형물과 환상적인 야간 경관을 감상할 수 있는 축제');
+
+-- 도치기 (sa_no = 135)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 10, 135, 'NULL', '도치기 가을 축제 (とちぎ秋まつり)', '도치기시 구라노마치 오도리 일대', '매년 11월 중순경 (격년 중심 개최)', '에도 시대의 전통을 계승하는 축제로 화려하게 장식된 수레가 옛 거리 곳곳을 행진하며 전통 음악과 지역 문화를 선보이는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 10, 135, 'NULL', '구라노마치 서머 페스타 (蔵の街サマーフェスタ)', '도치기시 구라노마치 오도리 일대', '매년 8월 상순', '역사적인 창고 건물과 옛 거리 풍경을 배경으로 개최되는 여름 행사로 지역 공연과 다양한 먹거리, 거리 이벤트를 즐길 수 있는 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 10, 135, 'NULL', '우타마로 축제 (歌麿まつり)', '도치기시 구라노마치 오도리 및 주변 거리', '매년 10월~11월경', '에도 시대의 우키요에 화가 기타가와 우타마로와 관련된 지역 문화를 알리는 행사로 전시와 문화 체험, 거리 프로그램 등을 통해 역사적 매력을 소개하는 축제');
+
+-- 마시코 (sa_no = 136)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 10, 136, 'NULL', '마시코 봄 도자기 시장 (益子春の陶器市)', '마시코마치 조나이자카 및 사야도 일대', '매년 4월 말~5월 초', '일본을 대표하는 도자기 산지 마시코에서 개최되는 봄 도자기 장터로 전국의 도예가와 공방이 참여해 다양한 도자기 작품을 판매하고 전시하는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 10, 136, 'NULL', '마시코 도자기 불 축제 (益子陶器市・陶器まつり)', '마시코마치 조나이자카 일대', '매년 5월 초순', '마시코의 전통 도자기 문화를 체험할 수 있는 행사로 도예가들의 작품 전시와 판매, 도자기 제작 체험 등을 통해 지역 공예의 매력을 알리는 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 10, 136, 'NULL', '마시코 가을 도자기 시장 (益子秋の陶器市)', '마시코마치 조나이자카 및 사야도 일대', '매년 11월 초순', '가을 단풍 시즌에 맞춰 개최되는 대규모 도자기 장터로 마시코 도자기를 비롯한 다양한 생활 공예품을 만나고 현지 음식과 함께 지역 문화를 즐길 수 있는 행사');
+
+-- 우쓰노미야 (sa_no = 137)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 10, 137, 'NULL', '미야 축제 (ふるさと宮まつり)', '우쓰노미야시 오도리 및 중심 시가지', '매년 8월 첫째 주 토요일~일요일경', '우쓰노미야를 대표하는 여름 축제로 화려한 미코시 행렬과 북 공연, 전통 춤 등 다양한 거리 공연이 펼쳐지는 대규모 지역 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 10, 137, 'NULL', '우쓰노미야 불꽃놀이 축제 (うつのみや花火大会)', '우쓰노미야시 도조주쿠 녹지 기누가와 강변', '매년 8월경', '기누가와 강변에서 개최되는 대규모 여름 불꽃놀이 행사로 다양한 테마의 불꽃이 밤하늘을 장식하며 지역 주민과 관광객이 함께 즐기는 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 10, 137, 'NULL', '우쓰노미야 교자 축제 (宇都宮餃子祭り)', '우쓰노미야시 우쓰노미야 성터 공원', '매년 11월 초순', '일본에서 교자로 유명한 우쓰노미야를 대표하는 먹거리 축제로 여러 교자 전문점이 참여해 다양한 종류의 교자를 저렴하게 맛볼 수 있는 행사');
+
+-- 시오바라 온천 (sa_no = 138)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 10, 138, 'NULL', '시오바라 온천 전통 온천 축제 (塩原温泉古式湯まつり)', '나스시오바라시 시오바라 온천 유포노사토 및 주변 온천 거리', '매년 9월 하순', '시오바라 온천의 역사와 전통을 기념하는 행사로 온천의 은혜에 감사하는 제례와 전통 의식, 지역 문화 체험을 즐길 수 있는 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 10, 138, 'NULL', '시오바라 온천 단풍 축제 (塩原温泉紅葉まつり)', '나스시오바라시 시오바라 온천 계곡 일대', '매년 10월~11월', '시오바라 계곡의 아름다운 단풍을 감상할 수 있는 가을 계절 행사로 단풍 명소를 따라 산책하며 온천과 자연 경관을 함께 즐길 수 있는 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 10, 138, 'NULL', '시오바라 온천 여름 축제 (塩原温泉夏祭り)', '나스시오바라시 시오바라 온천 거리', '매년 8월경', '여름 휴가철 온천 마을에서 개최되는 지역 행사로 전통 춤과 주민 참여 프로그램 등을 통해 시오바라 온천의 여름 분위기를 즐길 수 있는 축제');
+
+-- 가누마 (sa_no = 139)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 10, 139, 'NULL', '가누마 가을 축제 (鹿沼秋まつり)', '가누마시 이마미야 신사 및 중심 시가지', '매년 10월 둘째 주 토요일~일요일경', '유네스코 무형문화유산과 관련된 전통 축제로 정교하게 장식된 수레와 화려한 조각 장식, 전통 음악이 어우러지는 가누마의 대표적인 가을 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 10, 139, 'NULL', '이키코 신사 울보 아기 스모 (生子神社の泣き相撲)', '가누마시 이키코 신사', '매년 9월 하순', '아기들의 건강한 성장과 무병장수를 기원하는 전통 행사로 아기들이 스모판에서 울음을 터뜨리는 모습을 통해 건강과 복을 기원하는 독특한 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 10, 139, 'NULL', '가누마 이마미야 신사 제례 (今宮神社例大祭)', '가누마시 이마미야 신사', '매년 10월경', '가누마 지역의 수호신을 기리는 전통 제례 행사로 신사 의식과 전통 수레 행렬, 지역 주민들의 참여를 통해 오랜 지역 문화를 계승하는 축제');
+
+-- 모오카 (sa_no = 140)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 10, 140, 'NULL', '모오카 여름 축제 대불꽃놀이 (真岡市夏祭大花火大会)', '모오카시 고교 강변 모오카 시청 동쪽 일대', '매년 7월 하순', '모오카를 대표하는 여름 축제로 고교 강변에서 약 1만 5천 발의 불꽃이 발사되며 음악과 함께 화려한 야간 경관을 연출하는 대규모 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 10, 140, 'NULL', '모오카 여름 축제 (真岡の夏祭り)', '모오카시 중심 시가지 및 고교 강변', '매년 7월 하순', '지역 주민들이 참여하는 전통 여름 축제로 미코시 행렬과 거리 행사, 다양한 공연이 펼쳐지며 모오카의 활기찬 여름 분위기를 느낄 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 10, 140, 'NULL', '모오카 이치고 축제 (真岡いちごまつり)', '모오카시 중심 시가지 및 지역 행사장', '매년 겨울~봄철', '딸기 생산지로 유명한 모오카의 특산물인 도치오토메 등 다양한 딸기를 소개하는 행사로 딸기 판매와 시식, 지역 농산물 홍보 프로그램 등을 즐길 수 있는 축제');
+
+
+-- ==========================================
+-- 군마 (ba_no = 11)
+-- ==========================================
+
+-- 구사쓰온천 (sa_no = 141)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 11, 141, 'NULL', '구사쓰 온천 유카케 축제 (草津温泉湯畑湯かけ祭り)', '구사쓰마치 유바타케 일대', '매년 1월 20일', '구사쓰 온천의 온천수를 기념하는 전통 축제로 참가자들이 온천수를 서로 뿌리며 온천의 번영과 무병장수를 기원하는 겨울 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 11, 141, 'NULL', '시라네 신사 축제 (白根神社祭)', '구사쓰마치 시라네 신사 및 온천 마을 일대', '매년 7월 상순', '구사쓰 온천의 수호신을 기리는 전통 축제로 미코시 행렬과 지역 주민들의 행진이 펼쳐지며 온천 마을 전체가 활기를 띠는 여름 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 11, 141, 'NULL', '구사쓰 온천 감사제 (草津温泉感謝祭)', '구사쓰마치 유바타케 및 유로 광장', '매년 8월 1일~2일', '온천의 은혜에 감사하고 온천의 번영을 기원하는 구사쓰의 대표적인 여름 축제로 전통 의식과 온천 여신 행렬, 봉납 공연 등이 펼쳐지는 행사');
+
+-- 이카호온천 (sa_no = 142)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 11, 142, 'NULL', '이카호 온천 축제 (伊香保まつり)', '시부카와시 이카호 온천 이시단 거리 및 이카호 신사', '매년 9월 18일~20일경', '이카호 온천의 역사와 전통을 기념하는 축제로 전통 미코시 행렬과 주민들의 참여 행사가 이시단 거리를 중심으로 펼쳐지는 가을 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 11, 142, 'NULL', '이카호 돌계단 히나마쓰리 (石段ひなまつり)', '시부카와시 이카호 온천 이시단 거리', '매년 3월 초순', '이카호 온천의 상징인 돌계단을 무대로 어린이들이 화려한 히나 인형 의상을 입고 계단에 앉아 전통 히나마쓰리 분위기를 연출하는 봄맞이 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 11, 142, 'NULL', '이카호 온천 단풍 축제 (伊香保温泉紅葉イベント)', '시부카와시 이카호 온천 및 가미쓰모리 공원 일대', '매년 10월~11월', '이카호 온천 주변의 단풍이 절정을 이루는 가을철 계절 행사로 붉게 물든 산과 온천 마을의 풍경을 감상하고 지역 관광을 즐길 수 있는 행사');
+
+-- 미나카미 (sa_no = 143)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 11, 143, 'NULL', '미나카미 야사 축제 (みなかみヤッサ祭り)', '미나카미마치 쓰키요노 지역', '매년 9월 29일경', '지역의 전통을 계승하는 가을 축제로 젊은이들이 전통 의상을 입고 힘차게 춤추며 지역의 풍년과 무병장수를 기원하는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 11, 143, 'NULL', '아카야 호반 불꽃놀이 축제 (赤谷湖畔花火大会)', '미나카미마치 사루가쿄 온천 아카야 호반', '매년 8월 중순~하순', '아카야 호수 주변에서 개최되는 여름 불꽃놀이 행사로 호수 위에 펼쳐지는 화려한 불꽃과 산으로 둘러싸인 자연경관을 함께 감상할 수 있는 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 11, 143, 'NULL', '미나카미 반딧불 축제 (みなかみホタル祭り)', '미나카미마치 쓰키요노 반딧불 관찰 지역', '매년 7월 중순경', '여름밤 청정 자연 속에서 반딧불의 아름다운 빛을 감상하는 계절 행사로 지역의 자연환경을 체험하고 여름철 미나카미의 생태적 매력을 느낄 수 있는 축제');
+
+-- 시마온천 (sa_no = 144)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 11, 144, 'NULL', '나카노조 비엔날레 (中之条ビエンナーレ)', '나카노조마치 시마 온천 및 나카노조마치 각 전시 지역', '격년 9월~10월경', '지역의 폐교와 전통 건축물, 자연 공간 등을 활용하는 국제 현대미술 축제로 시마 온천 주변에서도 예술 작품과 설치미술을 감상할 수 있는 문화 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 11, 144, 'NULL', '시마 온천 단풍 축제 (四万温泉紅葉イベント)', '나카노조마치 시마 온천 및 오쿠시마 호수 일대', '매년 10월~11월', '시마 온천 주변 산림과 오쿠시마 호수가 가을 단풍으로 물드는 시기에 자연경관을 감상하는 계절 행사로 온천과 단풍 관광을 함께 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 11, 144, 'NULL', '시마 온천 겨울 설경 행사 (四万温泉冬のイベント)', '나카노조마치 시마 온천 거리 및 오쿠시마 호수 일대', '매년 12월~2월', '눈으로 뒤덮인 전통 온천 마을의 겨울 풍경을 즐기는 계절 행사로 설경 감상과 노천온천 체험을 통해 시마 온천 특유의 조용하고 낭만적인 겨울 분위기를 만끽할 수 있는 행사');
+
+-- 다카사키 (sa_no = 145)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 11, 145, 'NULL', '다카사키 축제 (高崎まつり)', '다카사키시 다카사키역 서쪽 출구 및 모테나시 광장 일대', '매년 8월 하순', '다카사키를 대표하는 대규모 여름 축제로 미코시 행렬과 전통 공연, 다양한 거리 행사가 펼쳐지며 약 1만 5천 발 규모의 불꽃놀이도 함께 개최되는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 11, 145, 'NULL', '소린잔 칠초 대제 다루마 시장 (少林山七草大祭だるま市)', '다카사키시 소린잔 다루마지', '매년 1월 6일~7일', '일본의 대표적인 다루마 생산지인 다카사키에서 개최되는 전통 시장으로 새해의 소원과 행운을 기원하는 다루마를 구입하려는 방문객들로 붐비는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 11, 145, 'NULL', '미사토 시바자쿠라 축제 (みさと芝桜まつり)', '다카사키시 미사토 시바자쿠라 공원', '매년 4월 상순~5월 중순', '언덕을 따라 분홍색과 흰색, 보라색 꽃잔디가 넓게 펼쳐지는 봄 축제로 꽃으로 장식된 아름다운 풍경과 산책로를 즐길 수 있는 계절 행사');
+
+-- 기류 (sa_no = 146)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 11, 146, 'NULL', '기류 야기부시 축제 (桐生八木節まつり)', '기류시 혼초 거리 및 스에히로 거리, 니시키초 거리', '매년 8월 첫째 주 금요일~일요일', '기류를 대표하는 여름 축제로 전통 민요 야기부시에 맞춰 수많은 사람들이 거리에서 춤을 추며 미코시 행렬과 다양한 공연이 펼쳐지는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 11, 146, 'NULL', '기류 기온 축제 (桐生祇園祭)', '기류시 기류텐만구 및 혼초 거리 일대', '매년 7월 하순', '지역의 수호신을 기리는 전통 제례로 화려하게 장식된 수레와 미코시 행렬, 전통 음악 공연 등이 펼쳐지는 기류의 역사적인 여름 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 11, 146, 'NULL', '호토쿠지 단풍 축제 (宝徳寺紅葉まつり)', '기류시 호토쿠지', '매년 10월 하순~11월 하순', '아름다운 단풍과 사찰 정원을 감상할 수 있는 가을 행사로 특히 바닥에 비치는 단풍 반영과 화려한 단풍 풍경이 유명해 많은 관광객이 방문하는 행사');
+
+-- 누마타 (sa_no = 147)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 11, 147, 'NULL', '누마타 축제 (沼田まつり)', '누마타시 중심 시가지', '매년 8월 3일~5일', '누마타를 대표하는 여름 전통 축제로 거대한 여성 미코시와 화려한 수레 행렬, 지역 주민들의 전통 공연이 펼쳐지는 활기찬 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 11, 147, 'NULL', '누마타 불꽃놀이 축제 (沼田花火大会)', '누마타시 누마타시 운동공원', '매년 9월 상순경', '누마타의 가을밤을 수놓는 대규모 불꽃놀이 행사로 음악과 어우러진 다양한 불꽃 연출을 감상할 수 있으며 지역 주민과 관광객이 함께 즐기는 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 11, 147, 'NULL', '오이가미 온천 대뱀 축제 (老神温泉大蛇まつり)', '누마타시 오이가미 온천 거리 및 아카기 신사', '매년 5월 상순', '뱀의 전설과 지역 신앙을 바탕으로 개최되는 전통 축제로 거대한 뱀 모양의 미코시를 운반하며 온천 마을의 번영과 무병장수를 기원하는 행사');
+
+-- 도미오카 (sa_no = 148)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 11, 148, 'NULL', '도미오카 돈토 축제 (富岡どんとまつり)', '도미오카시 중심 시가지 및 도미오카 제사장 주변', '격년 10월경', '도미오카 지역의 전통과 문화를 계승하는 대규모 가을 축제로 지역 주민들의 미코시 행렬과 전통 공연, 다양한 거리 행사가 펼쳐지는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 11, 148, 'NULL', '도미오카 제사장 벚꽃 행사 (富岡製糸場観桜会)', '도미오카시 도미오카 제사장', '매년 4월 상순~중순', '세계문화유산으로 지정된 도미오카 제사장 주변의 벚꽃을 감상하는 봄 행사로 역사적인 근대 산업 유산과 벚꽃이 어우러진 특별한 경관을 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 11, 148, 'NULL', '사쿠라야마 벚꽃 축제 (妙義山周辺桜イベント)', '도미오카시 묘기산 및 사쿠라노사토 일대', '매년 4월 상순~5월 상순', '묘기산 기슭의 사쿠라노사토에서 다양한 종류의 벚꽃이 차례로 피어나는 봄철 행사로 약 5천 그루의 벚꽃과 웅장한 산악 경관을 감상할 수 있는 행사');
+
+-- 가와바 (sa_no = 149)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 11, 149, 'NULL', '가와바 마을 축제 (川場村ふるさと祭り)', '가와바무라 마을 중심 행사장', '매년 8월경', '가와바 마을 주민들이 함께하는 여름 지역 축제로 전통 공연과 먹거리 장터, 주민 참여 프로그램 등을 통해 지역의 문화와 특산물을 소개하는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 11, 149, 'NULL', '깃쇼지 수국 축제 (吉祥寺あじさい祭り)', '가와바무라 세이류잔 깃쇼지', '매년 6월~7월경', '깃쇼지 사찰 경내에 피어나는 다양한 수국을 감상하는 여름 행사로 아름다운 정원과 사찰 건축물이 어우러진 풍경을 즐길 수 있는 계절 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 11, 149, 'NULL', '가와바 가을 수확 축제 (川場村収穫祭)', '가와바무라 가와바 덴엔 플라자 및 주변 지역', '매년 가을 10월~11월경', '풍부한 농산물로 유명한 가와바 마을의 가을 수확을 기념하는 행사로 신선한 농산물과 지역 특산품 판매, 먹거리 체험 등을 즐길 수 있는 축제');
+
+-- 마에바시 (sa_no = 150)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 11, 150, 'NULL', '마에바시 첫 시장 축제 (前橋初市まつり)', '마에바시시 혼마치 및 중심 시가지', '매년 1월 9일', '새해의 시작을 알리는 전통 시장 축제로 다루마와 길운을 상징하는 다양한 장식품을 판매하며 한 해의 건강과 사업 번창을 기원하는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 11, 150, 'NULL', '아카기 남면 천본벚꽃 축제 (赤城南面千本桜まつり)', '마에바시시 아카기 남면 천본벚꽃 및 미야기 천본벚꽃 숲 공원', '매년 4월 상순~중순', '약 1,000그루 이상의 벚꽃이 이어지는 벚꽃 명소에서 개최되는 봄 축제로 벚꽃 터널과 유채꽃이 어우러진 아름다운 풍경을 감상할 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 11, 150, 'NULL', '마에바시 축제 (前橋まつり)', '마에바시시 중심 상점가 및 다치카와초 거리', '매년 10월 둘째 주 토요일~일요일', '마에바시를 대표하는 가을 축제로 전통 민속춤인 단베에 춤과 미코시 행렬, 어린이 퍼레이드 등 다양한 시민 참여 행사가 펼쳐지는 축제');
+
+
+-- ==========================================
+-- 사이타마 (ba_no = 12)
+-- ==========================================
+
+-- 1. 가와고에 (sa_no = 151)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 12, 151, 'NULL', '고에도 가와고에 봄 축제 (小江戸川越春まつり)', '가와고에시 중심 시가지 및 신사·사찰 일대', '매년 3월 하순 ~ 5월 상순', '에도 시대의 정취가 남아 있는 가와고에에서 벚꽃과 전통문화를 즐길 수 있는 봄 축제로 거리 공연과 다양한 문화 행사가 펼쳐진다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 12, 151, 'NULL', '가와고에 햐쿠만토 여름 축제 (川越百万灯夏まつり)', '가와고에시 중심 시가지', '매년 7월 하순', '거리 곳곳에 수많은 등불을 장식하고 전통 춤과 퍼레이드, 노점 등을 진행하는 여름 축제로 가와고에의 역사적인 거리 풍경과 지역 문화를 즐길 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 12, 151, 'NULL', '가와고에 축제 (川越まつり)', '가와고에시 중심 시가지 및 구라즈쿠리 거리', '매년 10월 셋째 주 토요일과 일요일', '화려하게 장식된 전통 수레들이 거리를 행진하며 각 지역의 수레가 마주쳐 음악을 겨루는 히카와세가 펼쳐지는 가와고에의 대표적인 전통 축제이다.');
+
+-- 2. 치치부 (sa_no = 152)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 12, 152, 'NULL', '치치부 가와세 축제 (秩父川瀬祭)', '치치부시 치치부 신사 및 시가지 일대', '매년 7월 19일 ~ 20일', '여름철 치치부의 대표적인 전통 축제로 화려한 수레와 신여가 시가지를 행진하며 강에서 신여를 씻는 의식 등을 통해 지역의 무병장수와 풍년을 기원한다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 12, 152, 'NULL', '치치부 밤 축제 (秩父夜祭)', '치치부시 치치부 신사 및 시가지 일대', '매년 12월 2일 ~ 3일', '일본을 대표하는 겨울 축제 중 하나로 화려하게 장식된 수레와 가사보코가 거리를 행진하며 전통 음악과 불꽃놀이가 어우러지는 웅장한 축제이다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 12, 152, 'NULL', '치치부 봄 축제 (秩父の春祭り)', '치치부시 시내 신사 및 전통 행사장 일대', '매년 4월 ~ 5월', '치치부 지역의 봄을 맞아 전통 신사 행사와 지역 문화 공연 등이 진행되며 봄철 자연경관과 함께 지역의 전통문화를 체험할 수 있는 행사이다.');
+
+-- 3. 나가토로 (sa_no = 153)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 12, 153, 'NULL', '나가토로 불 축제 (長瀞火祭り)', '나가토로정 호도산 및 호도산 신사 일대', '매년 3월 첫째 주 일요일경', '수행자들이 불을 이용한 전통 의식을 진행하며 호마 기도와 불의식을 통해 재난 방지와 무병장수를 기원하는 나가토로의 대표적인 전통 행사이다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 12, 153, 'NULL', '나가토로 후나다마 축제 (長瀞船玉まつり)', '나가토로정 아라카와강 및 이와다타미 주변', '매년 8월 15일', '강을 오가는 배의 안전을 기원하는 전통에서 시작된 여름 축제로 강 위에 등불을 띄우고 야간에는 불꽃놀이를 진행하여 아름다운 강변 풍경을 연출한다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 12, 153, 'NULL', '나가토로 단풍 축제 (長瀞紅葉まつり)', '나가토로정 쓰키노이시 모미지 공원 및 호도산 일대', '매년 11월 1일 ~ 30일', '나가토로의 대표적인 단풍 명소에서 붉고 노랗게 물든 단풍을 감상하는 가을 축제로 주요 명소의 야간 조명 행사도 함께 진행된다.');
+
+-- 4. 도코로자와 (sa_no = 154)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 12, 154, 'NULL', '도코로자와 축제 (ところざわまつり)', '도코로자와시 도코로자와역 서쪽 출구 및 중심 시가지', '매년 10월 둘째 주 일요일경', '지역 전통 수레와 축제 음악, 다양한 거리 공연 및 노점이 펼쳐지는 도코로자와의 대표적인 가을 축제로 지역 주민과 관광객이 함께 즐기는 행사이다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 12, 154, 'NULL', '도코로자와 시민 페스티벌 (所沢市民フェスティバル)', '도코로자와시 항공기념공원', '매년 10월 하순', '지역 주민과 단체가 참여하는 대규모 시민 축제로 무대 공연과 지역 특산품 판매, 먹거리 부스 및 다양한 체험 프로그램을 즐길 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 12, 154, 'NULL', '도코로자와 사쿠라타운 겨울 일루미네이션 (ところざわサクラタウン イルミネーション)', '도코로자와시 도코로자와 사쿠라타운', '매년 11월 ~ 12월경', '도코로자와 사쿠라타운의 건축물과 광장을 화려한 조명으로 장식하는 겨울 행사로 야간 산책과 함께 다양한 문화 공간을 즐길 수 있다.');
+
+-- 5. 한노 (sa_no = 155)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 12, 155, 'NULL', '한노 벚꽃 축제 (飯能さくらまつり)', '한노시 덴란산 및 주변 벚꽃 명소', '매년 3월 하순 ~ 4월 상순', '봄철 벚꽃 개화 시기에 맞춰 열리는 지역 행사로 벚꽃 감상과 함께 다양한 공연 및 지역 먹거리를 즐길 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 12, 155, 'NULL', '한노 신록 투데이 마치 (飯能新緑ツーデーマーチ)', '한노시 시가지 및 주변 자연 산책 코스', '매년 5월 중순', '한노의 풍부한 자연과 신록을 만끽하며 걷는 시민 참여형 걷기 행사로 다양한 거리의 코스를 선택하여 지역의 자연경관을 체험할 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 12, 155, 'NULL', '한노 축제 (飯能まつり)', '한노시 한노역 북쪽 출구 및 중심 시가지', '매년 11월 첫째 주 토요일과 일요일', '전통 수레와 지역 신여의 행진, 한노 오도리 등의 공연이 펼쳐지는 가을 축제로 지역의 전통 음악과 춤을 즐길 수 있다.');
+
+-- 6. 구마가야 (sa_no = 156)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 12, 156, 'NULL', '구마가야 벚꽃 축제 (熊谷さくら祭)', '구마가야시 아라카와 공원', '매년 3월 하순 ~ 4월 상순', '아라카와 강변을 따라 피어나는 벚꽃을 감상할 수 있는 봄 축제로 벚꽃길을 따라 산책하며 봄의 정취를 즐길 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 12, 156, 'NULL', '구마가야 우치와 축제 (熊谷うちわ祭)', '구마가야시 구마가야역 주변 및 국도 17호선 일대', '매년 7월 20일 ~ 22일', '간토 지역을 대표하는 기온 축제 중 하나로 화려한 12대의 수레와 전통 음악이 시가지를 가득 채우며 수레들이 마주쳐 음악을 겨루는 장면이 유명하다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 12, 156, 'NULL', '구마가야 불꽃놀이 대회 (熊谷花火大会)', '구마가야시 아라카와 강변', '매년 8월경', '아라카와 강변의 밤하늘을 수놓는 대규모 불꽃놀이 행사로 다양한 형태의 불꽃과 음악이 어우러져 여름밤의 낭만을 즐길 수 있다.');
+
+-- 7. 교다 (sa_no = 157)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 12, 157, 'NULL', '사키타마 불 축제 (さきたま火祭り)', '교다시 사키타마 고분공원', '매년 5월 4일', '일본 신화 속 건국 이야기를 불을 이용한 의식과 퍼레이드로 재현하는 전통 행사로 횃불과 불꽃이 어우러진 장관을 감상할 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 12, 157, 'NULL', '교다 우키시로 축제 (行田浮き城まつり)', '교다시 오시성 및 중심 시가지', '매년 7월 하순', '오시성의 역사와 지역 문화를 기념하는 여름 축제로 전통 수레와 음악 공연, 퍼레이드 및 다양한 노점 행사가 펼쳐진다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 12, 157, 'NULL', '교다 논 아트 (田んぼアート in 行田)', '교다시 고대 연꽃 공원 및 논 아트 전망대', '매년 6월 ~ 10월경', '논에 다양한 색상의 벼를 심어 거대한 그림을 만드는 행사로 매년 새로운 주제의 작품을 선보이며 전망대에서 독특한 논 아트를 감상할 수 있다.');
+
+-- 8. 오미야 (sa_no = 158)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 12, 158, 'NULL', '오미야 대분재 축제 (大盆栽まつり)', '사이타마시 오미야 분재촌', '매년 5월 3일 ~ 5일', '일본 분재 문화의 중심지인 오미야 분재촌에서 개최되는 행사로 다양한 분재 작품 전시와 판매, 분재 관련 체험을 통해 일본 전통 원예문화를 즐길 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 12, 158, 'NULL', '오미야 여름 축제 (大宮夏まつり)', '사이타마시 오미야역 주변 및 중심 시가지', '매년 7월 ~ 8월', '오미야 지역의 여러 거리에서 여름철에 걸쳐 개최되는 축제로 전통 춤과 퍼레이드, 음악 공연 및 불꽃놀이 등 다양한 행사가 진행된다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 12, 158, 'NULL', '오미야 도카이치 시장 (十日市)', '사이타마시 무사시이치노미야 히카와 신사', '매년 12월 10일', '히카와 신사의 대제 기간에 열리는 전통 시장으로 행운을 가져다준다고 여겨지는 구마데와 다양한 장식품, 먹거리 등을 판매하는 연말 행사이다.');
+
+-- 9. 가스카베 (sa_no = 159)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 12, 159, 'NULL', '가스카베 등나무 축제 (春日部藤まつり)', '가스카베시 가스카베역 서쪽 출구 후지 거리', '매년 4월 하순', '가스카베의 상징인 등나무 꽃이 만개하는 시기에 열리는 봄 축제로 거리 퍼레이드와 공연, 지역 주민들의 다양한 문화 행사를 즐길 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 12, 159, 'NULL', '가스카베 대연 축제 (春日部大凧あげ祭り)', '가스카베시 에도가와 강변 다카라주카바시 하류', '매년 5월 3일과 5일', '지역 전통 대형 연을 하늘 높이 날리는 행사로 여러 사람이 힘을 합쳐 거대한 연을 띄우며 풍년과 가족의 건강을 기원하는 축제이다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 12, 159, 'NULL', '가스카베 여름 축제 (春日部夏まつり)', '가스카베시 가스카베역 주변 및 중심 시가지', '매년 7월 중순', '전통 신여를 어깨에 메고 시가지를 행진하는 여름 축제로 지역 주민들이 함께 참여하며 활기찬 거리 공연과 다양한 노점 행사가 펼쳐진다.');
+
+-- 10. 사야마 (sa_no = 160)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 12, 160, 'NULL', '사야마 벚꽃 축제 (狭山桜まつり)', '사야마시 이나리야마 공원', '매년 4월 첫째 주 토요일과 일요일경', '봄철 벚꽃 개화 시기에 맞춰 열리는 지역 축제로 무대 공연과 전통 음악, 먹거리 부스 등이 마련되어 벚꽃과 함께 봄의 분위기를 즐길 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 12, 160, 'NULL', '사야마 이루마가와 칠석 축제 (狭山市入間川七夕まつり)', '사야마시 이루마가와 칠석 거리 주변', '매년 8월 첫째 주 토요일과 일요일', '거리 전체를 화려한 칠석 장식으로 꾸미는 사야마의 대표적인 여름 축제로 퍼레이드와 다양한 공연, 야간 불꽃놀이가 함께 진행된다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 12, 160, 'NULL', '우메노미야 신사 아마자케 축제 (梅宮神社の甘酒祭り)', '사야마시 우메노미야 신사', '매년 2월 10일 ~ 11일', '약 1,200년의 역사를 지닌 전통 행사로 감주를 나누어 마시며 풍년과 무병장수를 기원한다. 11일에는 봉납 신악과 지역 전통 음악 공연, 달마 시장 등이 열린다.');
+
+
+-- ==========================================
+-- 치바 (ba_no = 13)
+-- ==========================================
+
+-- 1. 나리타 (Narita)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 13, 161, 'NULL', '나리타산 매화 축제 (成田の梅まつり)', '나리타시 나리타산 공원', '매년 2월 중순 ~ 3월 초순', '나리타산 공원에 약 500그루의 매화나무가 꽃을 피우는 봄맞이 축제로 전통 음악 공연과 다도 체험 등 다양한 행사가 함께 진행된다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 13, 161, 'NULL', '나리타 북 축제 (成田太鼓祭)', '나리타시 나리타산 신쇼지 및 오모테산도 거리', '매년 4월 중순', '일본 전국의 북 연주자들이 모여 전통 북 공연을 선보이는 대규모 축제로 오모테산도 거리와 나리타산 경내에서 웅장한 북 연주를 감상할 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 13, 161, 'NULL', '나리타 기온 축제 (成田祇園祭)', '나리타시 나리타산 신쇼지 및 오모테산도 거리', '매년 7월 초순', '300년 이상의 역사를 지닌 나리타의 대표적인 여름 축제로 화려하게 장식된 전통 수레와 신여가 거리를 행진하며 전통 음악과 춤 공연이 펼쳐진다.');
+
+-- 2. 사와라 (Sawara)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 13, 162, 'NULL', '스이고 사와라 붓꽃 축제 (水郷佐原あやめ祭り)', '가토리시 스이고 사와라 수생식물원', '매년 5월 하순 ~ 6월 하순', '수생식물원에 약 400종의 붓꽃이 피어나는 봄철 대표 행사로 전통 의상을 입은 사람들이 작은 배를 타고 수로를 이동하는 사파선 체험도 즐길 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 13, 162, 'NULL', '사와라 여름 대제 (佐原の大祭 夏祭り)', '가토리시 사와라 혼주쿠 지구 및 야사카 신사 주변', '매년 7월 중순', '에도 시대부터 이어져 온 전통 축제로 정교한 조각과 거대한 인형으로 장식된 수레들이 사와라의 옛 거리 곳곳을 행진하며 사와라바야시 전통 음악이 울려 퍼진다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 13, 162, 'NULL', '사와라 가을 대제 (佐原の大祭 秋祭り)', '가토리시 사와라 신주쿠 지구 및 중심 시가지', '매년 10월 중순', '사와라의 대표적인 가을 전통 축제로 화려한 수레 행렬과 전통 음악 공연이 펼쳐지며 에도 시대의 모습을 간직한 옛 거리에서 지역의 역사와 문화를 경험할 수 있다.');
+
+-- 3. 조시 (Choshi)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 13, 163, 'NULL', '조시 금눈돔 축제 (きんめだいまつり)', '조시시 조시 어항 및 주변 행사장', '매년 7월경', '조시 앞바다에서 잡히는 신선한 금눈돔을 주제로 열리는 수산물 축제로 금눈돔을 활용한 다양한 요리와 지역 해산물을 맛볼 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 13, 163, 'NULL', '조시 미나토 축제 (銚子みなとまつり)', '조시시 도네강 강변 및 조시 시가지', '매년 8월 초순', '조시의 항구 문화를 기념하는 여름 축제로 지역 주민들이 참여하는 전통 행사와 퍼레이드, 불꽃놀이가 진행되어 활기찬 여름 분위기를 즐길 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 13, 163, 'NULL', '조시 하네다이코 축제 (銚子はね太鼓)', '조시시 조시역 및 시내 행사장 일대', '매년 1월 1일', '일본에서 가장 빠른 새해 첫 일출을 맞이하는 조시에서 전통 하네다이코 공연을 선보이는 행사로 새해의 시작을 축하하며 힘찬 북소리로 한 해의 평안과 발전을 기원한다.');
+
+-- 4. 가쓰우라 (Katsuura)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 13, 164, 'NULL', '가쓰우라 빅 히나마쓰리 (かつうらビッグひな祭り)', '가쓰우라시 도미사키 신사 및 시내 중심가', '매년 2월 하순 ~ 3월 3일', '일본의 전통 인형 축제인 히나마쓰리를 기념하는 행사로 도미사키 신사의 계단에 약 1,800개의 히나 인형을 전시하며 시내 곳곳에서도 다양한 인형 장식을 감상할 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 13, 164, 'NULL', '가쓰우라항 가다랑어 축제 (勝浦港カツオまつり)', '가쓰우라시 가쓰우라 어시장 및 항구 주변', '매년 6월 초순', '가쓰우라 앞바다에서 잡히는 신선한 가다랑어를 주제로 열리는 수산물 축제로 가다랑어 해체 시연과 신선한 해산물 판매, 지역 특산품을 즐길 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 13, 164, 'NULL', '가쓰우라 여름 축제 (勝浦市夏祭り)', '가쓰우라시 중심 시가지 및 가쓰우라항 주변', '매년 7월 ~ 8월경', '지역 주민들이 참여하는 여름철 전통 행사로 신여 행렬과 지역 공연, 다양한 먹거리 부스 등이 마련되어 가쓰우라의 활기찬 항구 문화를 경험할 수 있다.');
+
+-- 5. 다테야마 (Tateyama)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 13, 165, 'NULL', '다테야마만 불꽃놀이 대회 (館山湾花火大会)', '다테야마시 다테야마만 및 시오이리강 하구 주변', '매년 8월 초순', '다테야마만의 밤하늘을 수놓는 대표적인 여름 불꽃놀이 행사로 바다 위에서 펼쳐지는 수중 불꽃과 대규모 불꽃 연출이 특징이다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 13, 165, 'NULL', '아와 야와탄마치 축제 (安房やわたんまち)', '다테야마시 야와타 신사 및 중심 시가지', '매년 9월 중순', '약 1,000년의 역사를 지닌 전통 신사 축제로 여러 지역의 신여와 수레가 야와타 신사에 모이며 웅장한 행렬과 전통 의식을 선보인다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 13, 165, 'NULL', '난소 사토미 축제 (南総里見まつり)', '다테야마시 시로야마 공원 및 시내 중심가', '매년 10월 중순 ~ 하순', '다테야마 지역의 역사적 인물인 사토미 씨족을 주제로 열리는 역사 축제로 무사 행렬과 갑옷 퍼레이드, 전통 공연 등이 펼쳐지며 지역의 역사와 문화를 체험할 수 있다.');
+
+-- 6. 가모가와 (Kamogawa)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 13, 166, 'NULL', '가모가와 다나다 밤 축제 (鴨川棚田の夜祭り)', '가모가와시 오야마 센마이다 계단식 논', '매년 10월 하순 ~ 11월경', '계단식 논을 수천 개의 촛불과 조명으로 장식하는 가을 야간 행사로 아름다운 논의 풍경과 함께 지역 공연 및 다양한 문화 프로그램을 즐길 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 13, 166, 'NULL', '나나바타케 로드 유채꽃 축제 (菜な畑ロード)', '가모가와시 가모가와시민회관 주변 유채꽃밭', '매년 1월 중순 ~ 3월 중순', '겨울부터 봄까지 넓은 들판을 노란 유채꽃으로 물들이는 계절 행사로 꽃밭 산책과 사진 촬영을 즐길 수 있으며 지역 특산품과 관련 체험 행사도 마련된다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 13, 166, 'NULL', '가모가와 시민 불꽃놀이 대회 (鴨川市民花火大会)', '가모가와시 마에바라 해안 일대', '매년 여름철', '가모가와의 해변을 배경으로 개최되는 여름 불꽃놀이 행사로 밤하늘과 바다를 수놓는 다양한 불꽃을 감상하며 지역의 여름 축제 분위기를 즐길 수 있다.');
+
+-- 7. 노코기리산 (Nokogiriyama)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 13, 167, 'NULL', '요리토모 사쿠라다케 등롱 축제 (頼朝桜竹灯篭まつり)', '교난정 호타 지역 및 사쿠라다케 벚꽃 명소', '매년 2월 ~ 3월경', '봄을 알리는 벚꽃 개화 시기에 맞춰 대나무 등롱으로 주변을 장식하는 행사로 은은한 조명과 벚꽃이 어우러진 아름다운 야간 풍경을 감상할 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 13, 167, 'NULL', '교난 수선화 축제 (水仙まつり)', '교난정 노코기리산 주변 및 에치고자카 수선화 군락지', '매년 12월 ~ 2월', '교난 지역의 겨울을 대표하는 꽃 축제로 노코기리산 주변 산비탈과 들판에 피어나는 수선화를 감상할 수 있으며 산책과 사진 촬영을 즐기기 좋은 행사이다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 13, 167, 'NULL', '호타 해안 봄맞이 행사 (保田海岸春のイベント)', '교난정 호타 해안 및 노코기리산 주변', '매년 봄철', '봄철 관광 시즌을 맞아 해안과 산악 관광지를 중심으로 지역 관광 및 자연 체험 프로그램이 진행되며 노코기리산 등산과 주변 관광을 함께 즐길 수 있다.');
+
+-- 8. 온주쿠 (Onjuku)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 13, 168, 'NULL', '온주쿠 이세에비 축제 (おんじゅく伊勢えび祭り)', '온주쿠정 온주쿠 해안 및 시내 음식점 일대', '매년 9월 ~ 10월', '온주쿠 앞바다에서 잡히는 신선한 이세에비를 주제로 개최되는 가을 미식 행사로 지역 음식점에서 다양한 새우 요리를 맛볼 수 있으며 해산물 관련 이벤트도 진행된다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 13, 168, 'NULL', '비치발리볼 문컵 인 온주쿠 (ビーチバレームーンカップ in 御宿)', '온주쿠정 온주쿠 중앙 해수욕장', '매년 8월경', '온주쿠의 아름다운 해변에서 개최되는 비치발리볼 대회로 다양한 참가자들이 모여 해변 스포츠 경기를 펼치며 여름철 해양 스포츠 문화를 즐길 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 13, 168, 'NULL', '온주쿠 해변 불꽃놀이 대회 (御宿町花火大会)', '온주쿠정 온주쿠 해수욕장', '매년 8월경', '온주쿠 해변의 여름밤을 장식하는 불꽃놀이 행사로 바다를 배경으로 펼쳐지는 화려한 불꽃과 함께 해변 특유의 여름 축제 분위기를 즐길 수 있다.');
+
+-- 9. 구주쿠리 (Kujukuri)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 13, 169, 'NULL', '구주쿠리 하마 대어 정어리 축제 (九十九里浜大漁イワシまつり)', '구주쿠리정 구주쿠리 해안 및 주변 행사장', '매년 3월경', '구주쿠리 앞바다의 대표적인 수산물인 정어리를 주제로 열리는 지역 행사로 신선한 정어리 요리와 수산물 판매, 지역 특산품을 즐길 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 13, 169, 'NULL', '구주쿠리 해변 여름 축제 (九十九里町ふるさとまつり)', '구주쿠리정 구주쿠리 해안 및 중심 시가지', '매년 여름철', '지역 주민과 관광객이 함께 참여하는 여름철 지역 행사로 다양한 공연과 먹거리 부스, 지역 문화 프로그램 등을 통해 구주쿠리의 해변 문화를 즐길 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 13, 169, 'NULL', '구주쿠리 해변 첫 일출 행사 (九十九里浜初日の出)', '구주쿠리정 구주쿠리 해안', '매년 1월 1일', '새해 첫날 태평양 수평선 위로 떠오르는 첫 일출을 감상하는 행사로 넓게 펼쳐진 구주쿠리 해변에서 새해의 건강과 행복을 기원하며 새해를 맞이한다.');
+
+-- 10. 기사라즈 (Kisarazu)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 13, 170, 'NULL', '기사라즈 항구 축제 (木更津港まつり)', '기사라즈시 기사라즈항 및 나카노시마 공원 주변', '매년 8월 14일 ~ 15일', '기사라즈를 대표하는 여름 축제로 첫날에는 지역 전통 춤과 행사가 열리고 둘째 날에는 도쿄만을 배경으로 대규모 불꽃놀이가 펼쳐진다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 13, 170, 'NULL', '야사이모사이 축제 (やっさいもっさい)', '기사라즈시 기사라즈역 서쪽 출구 및 중심 시가지', '매년 8월 14일', '기사라즈 항구 축제 기간에 열리는 대표적인 전통 춤 행사로 참가자들이 거리에서 하나의 대열을 이루어 지역 전통 음악에 맞춰 춤을 추며 지역의 단결과 화합을 기념한다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 13, 170, 'NULL', '야쓰루기하치만 신사 예대제 (八剱八幡神社例大祭)', '기사라즈시 야쓰루기하치만 신사 및 주변 시가지', '매년 7월 중순경', '기사라즈의 수호 신사인 야쓰루기하치만 신사에서 개최되는 전통 축제로 신여 행렬과 지역 전통 음악 공연이 펼쳐지며 주민들이 함께 참여하여 지역의 번영과 무병장수를 기원한다.');
+
+
+-- ==========================================
+-- 도쿄 (ba_no = 14)
+-- ==========================================
+
+-- 기치조지 (sa_no = 29)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 14, 29, 'NULL', '기치조지 음악제 (吉祥寺音楽祭)', '도쿄도 무사시노시 기치조지 일대', '매년 4월 하순~5월 초순', '골든위크 기간에 열리는 지역 음악 축제로 거리 공연과 라이브 음악, 다양한 문화 행사를 통해 기치조지의 활기찬 분위기를 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 14, 29, 'NULL', '기치조지 가을 축제 (吉祥寺秋まつり)', '도쿄도 무사시노시 기치조지 일대 및 무사시노 하치만구', '매년 9월 둘째 주 토요일과 일요일', '무사시노 하치만구의 신여와 지역 상점가의 미코시가 거리를 행진하는 전통 축제로 지역 주민들이 함께 참여하며 기치조지 특유의 활기찬 가을 분위기를 만들어 내는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 14, 29, 'NULL', '기치조지 다키기노 (吉祥寺薪能)', '도쿄도 무사시노시 기치조지 일대', '매년 10월 초순', '야외에서 장작불을 밝히고 일본 전통 가면극인 노와 교겐을 공연하는 문화 행사로 전통 예술의 아름다움과 환상적인 야간 분위기를 함께 즐길 수 있는 행사');
+
+-- 오메 (sa_no = 30)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 14, 30, 'NULL', '오메 다루마 시장 (青梅だるま市)', '도쿄도 오메시 구 오메 가이도 및 오메역 주변', '매년 1월 12일', '약 400~500년의 역사를 지닌 전통 시장으로 새해의 복과 번영을 기원하는 다루마 인형과 다양한 노점이 거리를 가득 채우는 오메의 대표적인 겨울 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 14, 30, 'NULL', '오메 대축제 (青梅大祭)', '도쿄도 오메시 오메역 주변 및 구 오메 가이도', '매년 5월 2일~3일', '화려하게 장식된 수레와 전통 음악인 오하야시가 거리를 행진하는 축제로 지역 주민들이 참여하는 전통 공연과 다양한 노점을 즐길 수 있는 오메의 대표적인 봄 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 14, 30, 'NULL', '요시노 바이고 매화 축제 (吉野梅郷梅まつり)', '도쿄도 오메시 요시노 바이고 매화공원 일대', '매년 2월~3월', '매화가 만개하는 봄철에 개최되는 계절 축제로 넓은 매화 정원에서 다양한 품종의 매화를 감상하고 지역 특산품과 봄철 먹거리를 즐길 수 있는 행사');
+
+-- 다카오산 (sa_no = 31)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 14, 31, 'NULL', '다카오산 불 건너기 축제 (高尾山火渡り祭)', '도쿄도 하치오지시 다카오산 야마로쿠 기도전', '매년 3월 둘째 주 일요일', '수행자들이 불길 위를 맨발로 걸으며 세계 평화와 무병장수, 재난 방지를 기원하는 전통 불교 행사로 일반 방문객도 의식의 일부에 참여할 수 있는 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 14, 31, 'NULL', '다카오산 봄 계절 대제 (高尾山春季大祭)', '도쿄도 하치오지시 다카오산 야쿠오인', '매년 4월 셋째 주 일요일', '야쿠오인에서 열리는 봄철 불교 행사로 화려한 의상을 입은 어린이들의 행렬과 승려들의 행진이 펼쳐지며 봄의 시작과 건강을 기원하는 전통 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 14, 31, 'NULL', '다카오산 단풍 축제 (高尾山もみじまつり)', '도쿄도 하치오지시 다카오산 및 기요타키역 주변', '매년 10월 하순~12월 초순', '단풍이 아름답게 물드는 가을철에 개최되는 축제로 산기슭과 산중에서 일본 전통 북 공연과 다양한 무대 행사를 즐기며 다카오산의 가을 풍경을 감상할 수 있는 행사');
+
+-- 오쿠타마 (sa_no = 32)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 14, 32, 'NULL', '가와노 구루마 인형극 (川野車人形)', '도쿄도 니시타마군 오쿠타마정 가와노 생활관', '매년 3월 첫째 주 토요일', '에도 시대 말기에 시작된 것으로 전해지는 일본의 전통 인형극 행사로 수레 형태의 장치에 앉아 인형을 조종하며 조루리 음악에 맞춰 다양한 고전 이야기를 공연하는 전통 예능');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 14, 32, 'NULL', '오쿠타마 납량 불꽃축제 (奥多摩納涼花火大会)', '도쿄도 니시타마군 오쿠타마정 오쿠타마역 주변 및 아이카와 계곡 일대', '매년 8월 초순', '여름밤 오쿠타마의 산과 계곡을 배경으로 화려한 불꽃을 쏘아 올리는 지역 여름 축제로 자연 속에서 불꽃놀이와 지역 먹거리, 여름철 야외 분위기를 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 14, 32, 'NULL', '오쿠타마 고향 축제 (奥多摩ふれあいまつり)', '도쿄도 니시타마군 오쿠타마정 오쿠타마 종합운동공원 일대', '매년 10월 하순', '지역 주민과 방문객이 함께하는 가을 지역 축제로 지역 특산품 판매와 먹거리 장터, 무대 공연 및 다양한 체험 행사를 통해 오쿠타마의 자연과 지역 문화를 소개하는 행사');
+
+-- 하치오지 (sa_no = 33)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 14, 33, 'NULL', '하치오지 축제 (八王子まつり)', '도쿄도 하치오지시 고슈 가이도 및 니시호샤센 유로도 일대', '매년 8월 첫째 주 금요일~일요일', '화려한 조각 장식이 돋보이는 전통 수레와 미코시가 거리를 행진하는 하치오지 최대 규모의 축제로 전통 음악과 지역 공연, 다양한 노점을 즐길 수 있는 여름 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 14, 33, 'NULL', '하치오지 은행나무 축제 (八王子いちょう祭り)', '도쿄도 하치오지시 고슈 가이도 은행나무 가로수길 및 료난공원', '매년 11월 중순 주말', '황금빛으로 물든 은행나무 가로수길을 배경으로 개최되는 가을 축제로 퍼레이드와 관문 통과 행사, 지역 특산품 판매 및 다양한 시민 참여 프로그램이 진행되는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 14, 33, 'NULL', '하치오지 불꽃축제 (八王子花火大会)', '도쿄도 하치오지시 스리본드 스타디움 하치오지 주변', '매년 7월 하순', '여름밤 하치오지의 하늘을 화려하게 수놓는 불꽃축제로 다양한 형태의 불꽃이 연이어 발사되며 지역 주민과 관광객들이 함께 여름의 낭만을 즐기는 행사');
+
+-- 미타카 (sa_no = 34)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 14, 34, 'NULL', '미타카 아와오도리 (三鷹阿波おどり)', '도쿄도 미타카시 미타카역 남쪽 출구 중앙거리 및 긴자거리', '매년 8월 하순', '일본 도쿠시마현에서 유래한 전통 춤인 아와오도리를 중심으로 개최되는 여름 축제로 화려한 의상을 입은 춤꾼들이 북과 피리 장단에 맞춰 거리를 행진하며 활기찬 공연을 선보이는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 14, 34, 'NULL', '미타카 시민 축제 (三鷹市民まつり)', '도쿄도 미타카시 이노카시라 공원 및 미타카역 주변', '매년 10월~11월', '지역 주민과 단체가 함께 참여하는 시민 축제로 무대 공연과 전통 예능, 지역 특산품 판매 및 먹거리 부스 등 다양한 프로그램을 통해 미타카의 지역 문화를 소개하는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 14, 34, 'NULL', '미타카 하치만 신사 예대제 (三鷹八幡大神社例大祭)', '도쿄도 미타카시 하치만 다이진샤 신사', '매년 9월경', '지역 수호신에게 감사와 풍작을 기원하는 전통 신사 축제로 미코시 행렬과 전통 의식이 진행되며 지역 주민들이 함께 참여하는 가을 지역 행사');
+
+-- 시바마타 (sa_no = 35)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 14, 35, 'NULL', '시바마타 고신 축제 (柴又庚申)', '도쿄도 가쓰시카구 시바마타 다이샤쿠텐 및 참배길', '매년 약 60일 간격의 고신일', '질병의 치유와 장수를 기원하는 전통 신앙 행사로 다이샤쿠텐 참배객과 함께 참배길에 다양한 노점이 들어서며 일본 전통 상점가의 활기찬 분위기를 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 14, 35, 'NULL', '시바마타 신사 사자춤 (柴又八幡神社神獅子舞)', '도쿄도 가쓰시카구 시바마타 하치만 신사', '매년 10월', '시바마타 지역에 전해 내려오는 전통 사자춤 행사로 세 마리의 사자가 춤을 추며 질병과 재앙을 물리치고 마을의 평안과 주민들의 건강을 기원하는 민속 문화 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 14, 35, 'NULL', '시바마타 토라상 서밋 (寅さんサミット)', '도쿄도 가쓰시카구 시바마타 다이샤쿠텐 주변 및 시바마타 관광 지역', '매년 11월경', '영화 남자는 괴로워의 촬영지인 시바마타에서 개최되는 지역 문화 행사로 일본 각지의 영화 촬영지와 관광 지역이 참여해 특산품 판매와 전시, 영화 상영 등 다양한 프로그램을 선보이는 축제');
+
+-- 야나카 (sa_no = 36)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 14, 36, 'NULL', '야나카 축제 (谷中まつり)', '도쿄도 다이토구 야나카 하쓰네노모리 방재광장 및 주변 지역', '매년 10월', '지역 주민과 학교, 상점들이 함께 참여하는 전통 지역 축제로 악기 연주와 무대 공연, 향토 음식 판매 및 다양한 체험 행사가 진행되며 야나카 특유의 정겨운 골목 문화를 경험할 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 14, 36, 'NULL', '야나카 칠복신 순례 행사 (谷中七福神巡り)', '도쿄도 다이토구 야나카 및 주변 지역의 칠복신 사찰', '매년 1월 초순', '일본에서 오래된 칠복신 순례 코스 중 하나를 따라 일곱 신을 모신 사찰을 방문하며 새해의 행운과 건강, 재물운을 기원하는 전통 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 14, 36, 'NULL', '야나카 히얏코이 축제 (谷中ひゃっこい祭り)', '도쿄도 다이토구 야나카 긴자 상점가', '매년 8월 초순', '무더운 여름에 방문객들에게 시원한 즐거움을 제공하기 위해 개최되는 상점가 여름 행사로 계절에 맞는 다양한 이벤트와 지역 상점의 참여 프로그램을 즐길 수 있는 축제');
+
+-- 이즈오시마 (sa_no = 37)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 14, 37, 'NULL', '이즈오시마 동백 축제 (伊豆大島椿まつり)', '도쿄도 오시마정 오시마 공원 및 모토마치 지역', '매년 1월 말~3월 말', '섬을 대표하는 동백꽃이 만개하는 시기에 개최되는 대규모 봄 축제로 동백꽃 전시와 전통 에도 미코시 행렬, 지역 공연 및 특산품 판매 등 다양한 프로그램을 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 14, 37, 'NULL', '이즈오시마 여름 축제 (伊豆大島夏まつり)', '도쿄도 오시마정 모토마치항 앞 로터리 주변', '매년 8월 초순', '섬 주민과 관광객이 함께 즐기는 대표적인 여름 축제로 지역 먹거리와 노점, 다양한 무대 공연 등이 펼쳐지며 이즈오시마의 여름 분위기를 느낄 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 14, 37, 'NULL', '이즈오시마 지오파크 로게이닝 대회 (伊豆大島ジオパークロゲイニング大会)', '도쿄도 오시마정 미하라산 및 이즈오시마 전역', '매년 10월경', '참가자들이 지도와 나침반을 활용해 섬 곳곳의 지질 명소와 자연 경관을 찾아다니는 야외 스포츠 행사로 이즈오시마의 화산 지형과 독특한 자연환경을 체험할 수 있는 이벤트');
+
+-- 오가사와라 (sa_no = 38)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 14, 38, 'NULL', '오가사와라 해수욕장 개장 행사 (小笠原海開き)', '도쿄도 오가사와라촌 지치지마 및 하하지마 해변', '매년 1월 1일', '일본에서 가장 빠른 해수욕장 개장을 기념하는 행사로 해변 개장 신사 의식과 떡 나눔, 첫 수영 인증서 발급, 바다거북 방류 및 지역 전통 공연 등이 진행되는 새해 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 14, 38, 'NULL', '오가사와라 반환제 (小笠原返還祭)', '도쿄도 오가사와라촌 지치지마 및 하하지마', '매년 6월 하순', '오가사와라 제도가 일본에 반환된 역사를 기념하는 지역 축제로 주민들의 무대 공연과 지역 특산품 홍보, 야시장 등이 열리며 섬의 역사와 문화를 함께 기념하는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 14, 38, 'NULL', '오가사와라 오가미야마 신사 예대제 (小笠原大神山神社例大祭)', '도쿄도 오가사와라촌 지치지마 오가미야마 신사', '매년 11월 1일~3일', '지역 신사에서 개최되는 전통 가을 축제로 봉납 스모와 예능 공연, 미코시 행렬 등이 진행되며 오가사와라 주민들이 함께 모여 지역의 안녕과 풍요를 기원하는 행사');
+
+
+-- ==========================================
+-- 가나가와 (ba_no = 15)
+-- ==========================================
+
+-- 가마쿠라 (sa_no = 171)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 15, 171, 'NULL', '가마쿠라 축제 (鎌倉まつり)', '가나가와현 가마쿠라시 쓰루가오카 하치만구 및 와카미야오지 일대', '매년 4월 둘째 주~셋째 주', '가마쿠라의 봄을 대표하는 전통 축제로 무사 행렬과 시즈카노마이 전통 무용, 야외 다도 행사 등이 펼쳐지며 일본 고도 가마쿠라의 역사와 문화를 체험할 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 15, 171, 'NULL', '가마쿠라 불꽃축제 (鎌倉花火大会)', '가나가와현 가마쿠라시 유이가하마 해변 및 자이모쿠자 해변', '매년 7월경', '가마쿠라 해안에서 개최되는 여름 대표 불꽃축제로 바다 위 선박에서 발사되는 수중 불꽃과 화려한 스타마인 등이 해수면을 아름답게 수놓는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 15, 171, 'NULL', '쓰루가오카 하치만구 예대제 (鶴岡八幡宮例大祭)', '가나가와현 가마쿠라시 쓰루가오카 하치만구', '매년 9월 14일~16일', '가마쿠라의 대표적인 신사에서 열리는 전통 가을 축제로 신사 의식과 미코시 행렬, 전통 야부사메 활쏘기 행사가 진행되며 지역의 역사와 무사 문화를 느낄 수 있는 행사');
+
+-- 하코네 (sa_no = 172)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 15, 172, 'NULL', '하코네 다이묘 행렬 (箱根大名行列)', '가나가와현 아시가라시모군 하코네정 하코네유모토 온천 거리', '매년 11월 3일', '에도 시대 다이묘의 행렬을 재현하는 하코네의 대표적인 역사 축제로 전통 의상을 입은 참가자들이 가마와 무사 행렬을 구성해 거리를 행진하는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 15, 172, 'NULL', '아시노코 호수 축제 (芦ノ湖湖水祭)', '가나가와현 아시가라시모군 하코네정 아시노코 호수 모토하코네 일대', '매년 7월 31일', '아시노코 호수의 수호신을 기리는 전통 축제로 호수에서 제례 의식과 불꽃놀이가 진행되며 하코네의 자연경관과 여름밤의 화려한 불꽃을 함께 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 15, 172, 'NULL', '하코네 다이몬지야키 (箱根大文字焼)', '가나가와현 아시가라시모군 하코네정 고라 만조가타케 산', '매년 8월 16일', '산 정상에 커다란 한자 대자를 불로 밝히는 전통 행사로 조상의 영혼을 위로하는 의미를 지니며 야간에는 불꽃놀이도 함께 진행되는 하코네의 여름 행사');
+
+-- 에노시마 (sa_no = 173)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 15, 173, 'NULL', '에노시마 덴노 축제 (江の島天王祭)', '가나가와현 후지사와시 에노시마 야사카 신사 및 고시고에 고유 신사 일대', '매년 7월 14일 전후', '에노시마 야사카 신사의 전통 여름 축제로 미코시가 바다에 들어가는 해상 행렬이 펼쳐지며 액운을 물리치고 지역의 평안을 기원하는 독특한 해양 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 15, 173, 'NULL', '쇼난의 보석 (湘南の宝石)', '가나가와현 후지사와시 에노시마 사무엘 코킹 정원 및 에노시마 시 캔들 일대', '매년 11월~2월', '에노시마 일대를 화려한 조명으로 장식하는 겨울 일루미네이션 행사로 전망대와 정원, 섬 곳곳에서 빛의 연출을 감상할 수 있으며 일본의 대표적인 겨울 야간 관광 행사 중 하나');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 15, 173, 'NULL', '쇼난 에노시마 봄 축제 (湘南江の島春まつり)', '가나가와현 후지사와시 에노시마 및 가타세 해안 일대', '매년 3월 중순', '봄의 도래를 기념해 개최되는 지역 축제로 전통 공연과 사자춤, 거리 공연 및 다양한 체험 프로그램이 진행되며 에노시마의 봄 풍경을 즐길 수 있는 행사');
+
+-- 유가와라 (sa_no = 174)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 15, 174, 'NULL', '유가와라 매화 숲 축제 (湯河原梅林 梅の宴)', '가나가와현 아시가라시모군 유가와라정 마쿠야마 공원', '매년 2월 초순~3월 초순', '마쿠야마 산기슭의 매화나무가 만개하는 시기에 개최되는 봄 축제로 약 4천 그루의 매화가 산비탈을 물들이며 지역 특산품과 계절 먹거리를 함께 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 15, 174, 'NULL', '유가와라 유카케 축제 (湯河原温泉 湯かけまつり)', '가나가와현 아시가라시모군 유가와라정 유가와라 온천 거리', '매년 5월 넷째 주 토요일경', '온천의 축복에 감사하며 미코시 행렬을 향해 온천수를 뿌리는 독특한 전통 축제로 참가자와 관람객이 함께 온천수를 주고받으며 유가와라 온천의 문화를 체험할 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 15, 174, 'NULL', '유가와라 온천 여름 축제 (湯河原温泉納涼花火大会)', '가나가와현 아시가라시모군 유가와라정 가이간 해안 일대', '매년 8월 초순', '여름철 유가와라 해안에서 개최되는 불꽃축제로 해변과 바다를 배경으로 다양한 불꽃이 발사되며 지역 주민과 관광객이 함께 여름밤을 즐기는 행사');
+
+-- 오다와라 (sa_no = 175)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 15, 175, 'NULL', '오다와라 호조 고다이 축제 (小田原北條五代祭り)', '가나가와현 오다와라시 오다와라성 공원 및 주변 시가지', '매년 5월 3일', '전국시대 오다와라를 지배했던 호조 가문 5대의 역사를 기념하는 축제로 갑옷과 전통 의상을 입은 참가자들의 대규모 무사 행렬과 퍼레이드가 펼쳐지는 오다와라 대표 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 15, 175, 'NULL', '오다와라 매화 축제 (小田原梅まつり)', '가나가와현 오다와라시 소가 바이린 및 오다와라성 공원', '매년 2월 초순~3월 초순', '약 3만 5천 그루의 매화나무가 꽃을 피우는 봄철 축제로 매화 감상과 전통 공연, 지역 농산물 및 특산품 판매 등을 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 15, 175, 'NULL', '오다와라 사카와강 불꽃축제 (小田原酒匂川花火大会)', '가나가와현 오다와라시 사카와강 하천 부지 및 사카와강 스포츠 광장', '매년 8월 초순', '사카와강을 무대로 개최되는 대규모 여름 불꽃축제로 음악과 불꽃을 결합한 연출 및 다양한 형태의 불꽃이 펼쳐져 오다와라의 여름밤을 화려하게 장식하는 행사');
+
+-- 미우라 (sa_no = 176)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 15, 176, 'NULL', '미우라 해안 벚꽃 축제 (三浦海岸桜まつり)', '가나가와현 미우라시 미우라카이간역 및 고무쓰케 강변 일대', '매년 2월 중순~3월 초순', '미우라카이간역에서 고무쓰케 강변까지 이어지는 벚꽃길을 중심으로 개최되는 봄 축제로 분홍빛 가와즈 벚꽃과 노란 유채꽃이 어우러진 풍경을 감상할 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 15, 176, 'NULL', '차키라코 (チャッキラコ)', '가나가와현 미우라시 미사키 하이난 신사 및 주변 지역', '매년 1월 15일', '유네스코 인류무형문화유산으로 등재된 전통 민속 행사로 어린 소녀들이 화려한 의상을 입고 작은 대나무 악기를 흔들며 춤을 추어 풍어와 풍작, 마을의 평안을 기원하는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 15, 176, 'NULL', '미사키 항구 축제 (みさき港まつり)', '가나가와현 미우라시 미사키항 및 조가시마 주변', '매년 여름철', '참치와 해산물로 유명한 미사키항을 중심으로 열리는 지역 행사로 수산물과 지역 먹거리 판매, 무대 공연 및 항구 주변의 다양한 체험 프로그램을 즐길 수 있는 축제');
+
+-- 하야마 (sa_no = 177)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 15, 177, 'NULL', '모리토 신사 예대제 (森戸大明神例大祭)', '가나가와현 미우라군 하야마정 모리토 신사', '매년 9월 7일~8일경', '하야마의 대표적인 신사에서 개최되는 전통 가을 축제로 신사 제례와 미코시 행렬, 봉납 공연 등이 진행되며 지역의 안녕과 풍요를 기원하는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 15, 177, 'NULL', '하야마 해안 불꽃축제 (葉山海岸花火大会)', '가나가와현 미우라군 하야마정 모리토 해안 및 이치키 해안', '매년 7월 하순', '하야마의 아름다운 해안을 배경으로 개최되는 여름 불꽃축제로 바다 위에서 발사되는 불꽃과 해변의 야경이 어우러져 쇼난 지역의 여름 분위기를 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 15, 177, 'NULL', '하야마 아트 페스티벌 (葉山芸術祭)', '가나가와현 미우라군 하야마정 및 주변 지역', '매년 4월 하순~5월 중순', '지역 예술가와 주민들이 함께 참여하는 예술 문화 축제로 개인 갤러리와 공방, 카페 등에서 미술 전시와 음악 공연, 워크숍 및 다양한 창작 체험을 선보이는 행사');
+
+-- 지가사키 (sa_no = 178)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 15, 178, 'NULL', '하마오리 축제 (浜降祭)', '가나가와현 지가사키시 니시하마 해안', '매년 7월 셋째 주 월요일 해의 날', '쇼난 지역의 전통적인 여름 신사 축제로 여러 신사의 미코시가 새벽부터 해변에 모여 바닷물로 몸과 신여를 정화하는 의식을 진행하며 지역의 평안과 풍작을 기원하는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 15, 178, 'NULL', '서던 비치 지가사키 불꽃축제 (サザンビーチちがさき花火大会)', '가나가와현 지가사키시 서던 비치 지가사키', '매년 8월 초순', '지가사키 해변에서 개최되는 여름 불꽃축제로 바다 위에서 발사되는 불꽃과 수중 불꽃이 해안선을 아름답게 장식하며 쇼난의 여름밤을 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 15, 178, 'NULL', '오카에치젠 축제 (大岡越前祭)', '가나가와현 지가사키시 지가사키역 주변 및 주변 시가지', '매년 4월 하순', '에도 시대의 명관 오오카 다다스케를 기념하는 지역 축제로 전통 의상을 입은 인물 행렬과 시민 퍼레이드, 무대 공연 및 다양한 지역 행사가 펼쳐지는 봄 축제');
+
+-- 요코스카 (sa_no = 179)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 15, 179, 'NULL', '구리하마 페리 축제 (久里浜ペリー祭)', '가나가와현 요코스카시 구리하마 페리 공원 및 구리하마 항 주변', '매년 7월 중순', '미국 페리 제독의 일본 방문과 개항 역사를 기념하는 축제로 퍼레이드와 지역 공연, 다양한 먹거리 행사 및 해상 불꽃놀이가 진행되는 요코스카의 대표적인 여름 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 15, 179, 'NULL', '요코스카 카레 페스티벌 (よこすかカレーフェスティバル)', '가나가와현 요코스카시 미카사 공원', '매년 5월 중순', '일본 해군 카레의 발상지로 알려진 요코스카에서 개최되는 음식 축제로 일본 각지의 다양한 카레와 요코스카 해군 카레를 맛보고 지역 음식 문화를 체험할 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 15, 179, 'NULL', '요코스카 개국 불꽃축제 (よこすか開国花火大会)', '가나가와현 요코스카시 우미카제 공원 및 미카사 공원 주변 해상', '매년 10월 초순', '페리 제독의 내항과 일본 개항의 역사를 기념하는 행사로 도쿄만을 배경으로 대규모 불꽃이 발사되며 요코스카의 항구 풍경과 화려한 야간 경관을 함께 즐길 수 있는 축제');
+
+-- 아쓰기 (sa_no = 180)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 15, 180, 'NULL', '아쓰기 아유 축제 (あつぎ鮎まつり)', '가나가와현 아쓰기시 사가미강 및 나카쓰강 주변', '매년 8월 첫째 주 토요일~일요일', '사가미강의 은어를 주제로 개최되는 아쓰기의 대표적인 여름 축제로 시민 퍼레이드와 지역 공연, 먹거리 행사 및 대규모 불꽃놀이가 진행되는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 15, 180, 'NULL', '이이야마 하쿠류노마이 (飯山白龍の舞)', '가나가와현 아쓰기시 이이야마 하쿠산 신사 및 조코쿠지 주변', '매년 4월 첫째 주 일요일경', '지역의 풍년과 비를 기원하는 전통 용춤 행사로 길게 이어진 흰 용 모양의 장식을 여러 사람이 함께 움직이며 역동적인 춤을 선보이는 아쓰기의 민속 문화 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 15, 180, 'NULL', '아쓰기 납량 축제 (あつぎ鮎まつり前夜祭・夏のイベント)', '가나가와현 아쓰기시 아쓰기 중앙공원 및 혼아쓰기역 주변', '매년 8월 초순', '아유 축제 기간에 맞춰 개최되는 여름 지역 행사로 무대 공연과 지역 먹거리 판매, 시민 참여 프로그램 등이 진행되며 본격적인 불꽃축제에 앞서 여름 축제 분위기를 즐길 수 있는 행사');
+
+
+-- ===니가타===
+-- 사도섬 (sa_no = 181)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 16, 181, 'NULL', '어스 셀러브레이션 (アース・セレブレーション)', '니가타현 사도시 오기 지구', '매년 8월 중순', '세계 각국의 음악과 사도 전통 예술이 어우러지는 국제 문화 축제로 일본의 전통 타악기 공연단 고도(KODO)를 중심으로 음악 공연과 워크숍, 문화 교류 행사가 펼쳐지는 사도섬의 대표적인 여름 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 16, 181, 'NULL', '사도국 오니다이코 닷토코무 (佐渡國鬼太鼓どっとこむ)', '니가타현 사도시 사도섬 내 행사장', '매년 5월 하순', '사도섬 각 지역에 전승되는 전통 민속 예능 오니다이코를 한자리에서 감상할 수 있는 축제로 지역별 북 공연과 춤, 전통 예능이 펼쳐지며 사도의 독특한 문화유산을 경험할 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 16, 181, 'NULL', '오키항 축제 (小木港祭り)', '니가타현 사도시 오기항 주변', '매년 8월 하순', '오기항 일대에서 개최되는 지역 여름 축제로 전통 행사와 지역 주민들의 공연, 다양한 노점이 마련되며 항구 도시 사도의 활기찬 분위기를 즐길 수 있는 행사');
+
+-- 에치고유자와 (sa_no = 182)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 16, 182, 'NULL', '에치고유자와 온천 눈 축제 (越後湯沢温泉雪まつり)', '니가타현 미나미우오누마군 유자와정 유자와고원 일대', '매년 3월 초순', '눈이 풍부한 에치고유자와 지역에서 개최되는 겨울 축제로 눈을 활용한 다양한 체험과 지역 공연, 먹거리 행사 등이 마련되며 설국 특유의 겨울 풍경을 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 16, 182, 'NULL', '후지 록 페스티벌 (FUJI ROCK FESTIVAL)', '니가타현 미나미우오누마군 유자와정 나에바 스키장', '매년 7월 하순', '일본을 대표하는 대규모 야외 음악 페스티벌로 세계 각국의 유명 아티스트와 밴드가 참여하며 산과 숲으로 둘러싸인 자연 속에서 다양한 장르의 음악 공연을 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 16, 182, 'NULL', '유자와 고원 여름 이벤트 (湯沢高原サマーフェア)', '니가타현 미나미우오누마군 유자와정 유자와고원 로프웨이 및 고원 지역', '매년 7월~8월', '유자와고원의 여름 자연을 배경으로 개최되는 관광 이벤트로 고원 산책과 계절별 꽃 감상, 자연 체험 프로그램 등을 즐길 수 있으며 시원한 산악 경관을 만끽할 수 있는 행사');
+
+-- 쓰바메산조 (sa_no = 183)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 16, 183, 'NULL', '산조 축제 (三条祭り)', '니가타현 산조시 하치만구 및 산조 시가지', '매년 5월 14일~15일', '산조 지역을 대표하는 전통 축제로 하치만구의 제례와 함께 신여 행렬 및 다이묘 행렬이 펼쳐지며 지역의 역사와 전통문화를 느낄 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 16, 183, 'NULL', '쓰바메산조 공장의 축제 (燕三条 工場の祭典)', '니가타현 쓰바메시 및 산조시 일대', '매년 10월 초순', '금속 가공으로 유명한 쓰바메산조 지역의 공장과 제조 시설을 일반인에게 개방하는 산업 문화 축제로 장인들의 제조 현장을 견학하고 금속 가공 및 다양한 제조 체험을 할 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 16, 183, 'NULL', '쓰바메 벚꽃 축제 (つばめ桜まつり)', '니가타현 쓰바메시 오코즈 분수공원 및 쓰바메 시내', '매년 4월 초순~중순', '쓰바메시의 봄을 대표하는 벚꽃 축제로 벚꽃 명소를 중심으로 야간 조명과 봄철 관광 행사가 진행되며 만개한 벚꽃과 지역의 봄 풍경을 즐길 수 있는 행사');
+
+-- 무라카미 (sa_no = 184)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 16, 184, 'NULL', '무라카미 대제 (村上大祭)', '니가타현 무라카미시 니시나야 하구로 신사 및 무라카미 시가지', '매년 7월 6일~7일', '약 400년의 역사를 지닌 무라카미의 대표적인 전통 축제로 화려하게 장식된 오샤기리 수레들이 시내를 행진하며 지역의 역사와 신앙, 전통문화를 보여주는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 16, 184, 'NULL', '세나미 대제 (瀬波大祭)', '니가타현 무라카미시 세나미 지구 및 니시나야 신사', '매년 9월 3일~4일경', '세나미 지역의 니시나야 신사 제례로 신여 행렬과 다섯 대의 화려한 수레가 마을을 순회하며 용맹한 축제 노래와 함께 지역의 전통과 공동체 문화를 보여주는 가을 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 16, 184, 'NULL', '조카마치 무라카미 마치야 병풍 축제 (城下町村上 町屋の屏風まつり)', '니가타현 무라카미시 구 무라카미 상인 거리 일대', '매년 9월 15일~10월 15일', '오래된 성곽 도시 무라카미의 전통 가옥과 상점에서 대대로 전해 내려오는 병풍과 생활 민속품을 공개하는 문화 행사로 역사적인 마치야 건축물을 둘러보며 지역의 전통과 생활문화를 체험할 수 있는 축제');
+
+-- 이토이가와 (sa_no = 185)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 16, 185, 'NULL', '이토이가와 오만타 축제 (糸魚川おまんた祭り)', '니가타현 이토이가와시 중심 시가지', '매년 8월 초순', '1975년부터 이어져 온 이토이가와의 대표적인 여름 축제로 시민들이 오만타 춤을 추며 시내를 행진하고 다양한 무대 공연과 지역 먹거리 행사가 함께 진행되는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 16, 185, 'NULL', '누 신사 대제 (天津神社春大祭)', '니가타현 이토이가와시 이치노미야 아마쓰 신사', '매년 4월 10일~11일', '아마쓰 신사에서 열리는 전통 봄 제례로 지역에 전승되는 춤과 민속 예능인 보쿠시마이 등이 봉납되며 오랜 역사와 신앙을 간직한 이토이가와의 대표적인 전통 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 16, 185, 'NULL', '이토이가와 다이니치 축제 (糸魚川大日祭)', '니가타현 이토이가와시 다이니치도 및 시가지 일대', '매년 8월 중순', '지역의 전통 신앙과 여름철 문화를 기념하는 행사로 주민들이 참여하는 제례와 지역 공연 등이 진행되며 이토이가와의 전통적인 지역 공동체 문화를 경험할 수 있는 행사');
+
+-- 묘코 (sa_no = 186)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 16, 186, 'NULL', '세키야마 신사 불 축제 (関山神社火祭り)', '니가타현 묘코시 세키야마 세키야마 신사', '매년 7월 중순', '묘코산 신앙과 관련된 오랜 역사를 지닌 전통 축제로 횃불과 불을 활용한 의식, 전통 무예와 봉납 공연 등이 진행되며 지역의 신앙과 민속문화를 보여주는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 16, 186, 'NULL', '아라이 축제 (あらいまつり)', '니가타현 묘코시 아라이 중심 시가지', '매년 8월 초순', '묘코시 아라이 지역에서 개최되는 여름 시민 축제로 지역 주민들의 춤과 퍼레이드, 무대 공연 및 다양한 노점이 마련되어 지역 공동체의 활기와 여름 축제 분위기를 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 16, 186, 'NULL', '묘코 고원 그린 시즌 이벤트 (妙高高原グリーンシーズンイベント)', '니가타현 묘코시 묘코고원 일대', '매년 7월~10월', '묘코산과 고원 지대의 자연을 활용한 계절 관광 이벤트로 트레킹과 고원 산책, 자연 체험 프로그램 등이 진행되며 여름부터 가을까지 묘코의 아름다운 산악 경관을 즐길 수 있는 행사');
+
+-- 나가오카 (sa_no = 187)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 16, 187, 'NULL', '나가오카 축제 대불꽃놀이 (長岡まつり大花火大会)', '니가타현 나가오카시 시나노강 하천 부지', '매년 8월 2일~3일', '일본을 대표하는 대규모 불꽃놀이 축제로 전쟁 희생자 추모와 평화를 기원하는 의미를 담고 있으며 폭포처럼 쏟아지는 불꽃과 대형 불꽃 연출로 유명한 나가오카의 대표 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 16, 187, 'NULL', '나가오카 축제 (長岡まつり)', '니가타현 나가오카시 중심 시가지 및 오테도리 일대', '매년 8월 1일~3일', '전쟁 희생자 추모와 도시의 부흥을 기념하기 위해 개최되는 나가오카의 대표 여름 축제로 평화 기원 행사와 시민 퍼레이드, 민속 공연 및 대규모 불꽃놀이가 펼쳐지는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 16, 187, 'NULL', '에치고 야마코시 소의 뿔싸움 (越後山古志 牛の角突き)', '니가타현 나가오카시 야마코시 투우장', '매년 5월~11월경 정기 개최', '약 1,000년의 역사를 지닌 것으로 전해지는 전통 민속 행사로 야마코시 지역의 투우용 소들이 뿔을 맞대고 힘을 겨루며 소가 다치지 않도록 승부를 내지 않고 중재하는 독특한 전통을 간직한 행사');
+
+-- 도카마치 (sa_no = 188)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 16, 188, 'NULL', '도카마치 눈 축제 (十日町雪まつり)', '니가타현 도카마치시 중심 시가지 및 각 지역 행사장', '매년 2월 중순', '일본에서 오랜 역사를 지닌 대표적인 눈 축제 중 하나로 시민들이 직접 제작한 거대한 눈 조각과 눈으로 만든 무대, 겨울 먹거리와 체험 프로그램 등을 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 16, 188, 'NULL', '에치고쓰마리 대지의 예술제 (大地の芸術祭 越後妻有アートトリエンナーレ)', '니가타현 도카마치시 및 쓰난정 일대', '약 3년 주기 및 연중 프로그램 운영', '자연과 농촌 지역을 무대로 국내외 예술가들의 작품을 전시하는 국제 현대미술 축제로 폐교와 빈집, 산과 들 등 지역 공간을 활용한 예술 작품과 다양한 체험 프로그램을 통해 지역 문화와 예술을 경험할 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 16, 188, 'NULL', '도카마치 기모노 축제 (十日町きものまつり)', '니가타현 도카마치시 중심 시가지', '매년 5월 3일', '기모노 생산지로 유명한 도카마치의 전통 섬유 문화를 알리는 봄 축제로 화려한 기모노 행렬과 전통 의상 전시, 지역 상점의 특별 행사 및 다양한 시민 참여 프로그램이 진행되는 행사');
+
+-- 쓰난 (sa_no = 189)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 16, 189, 'NULL', '쓰난 눈 축제 (つなん雪まつり)', '니가타현 나카우오누마군 쓰난정 뉴 그린피아 쓰난 및 행사장 일대', '매년 3월 중순', '일본에서도 손꼽히는 폭설 지역 쓰난정에서 개최되는 겨울 축제로 스노 랜턴과 눈 체험 프로그램, 지역 먹거리 행사 등이 마련되며 밤하늘을 수놓는 스카이랜턴 이벤트로 유명한 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 16, 189, 'NULL', '쓰난 해바라기 광장 (津南ひまわり広場)', '니가타현 나카우오누마군 쓰난정 아시가사키 지역', '매년 7월 하순~8월 중순', '여름철 약 50만 송이의 해바라기가 피어나는 대규모 꽃밭을 중심으로 운영되는 계절 관광 이벤트로 드넓은 해바라기 풍경과 사진 촬영, 지역 특산물 판매 등을 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 16, 189, 'NULL', '에치고쓰마리 설화 및 겨울 예술제 (越後妻有の冬)', '니가타현 나카우오누마군 쓰난정 및 도카마치시 일대', '매년 1월~3월경', '눈으로 뒤덮인 에치고쓰마리 지역의 자연과 예술을 결합한 겨울 문화 프로그램으로 눈 속에 설치된 예술 작품과 지역 전통문화, 겨울철 체험 행사를 즐길 수 있는 계절 이벤트');
+
+-- 아가마치 (sa_no = 190)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 16, 190, 'NULL', '쓰가와 여우의 신부 행렬 (つがわ狐の嫁入り行列)', '니가타현 히가시칸바라군 아가마치 쓰가와 시가지 및 기린산 공원', '매년 6월 첫째 주 토요일', '쓰가와에 전해지는 여우불 전설을 바탕으로 에도 시대 혼례 행렬을 재현하는 아가마치의 대표적인 전통 행사로 여우 분장을 한 신부와 약 108명의 수행원이 등불을 들고 마을을 행진하는 환상적인 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 16, 190, 'NULL', '고향 가미카와 교류 축제 (ふるさと上川ふれあい祭り)', '니가타현 히가시칸바라군 아가마치 가미카와 지구', '매년 여름철', '아가마치 가미카와 지역에서 개최되는 주민 교류형 여름 축제로 지역 공연과 전통 행사, 먹거리 판매 및 다양한 시민 참여 프로그램이 마련되어 지역 공동체의 정을 나누는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 16, 190, 'NULL', '쓰가와 시장 (津川市)', '니가타현 히가시칸바라군 아가마치 쓰가와 스미요시 신사 경내', '정기 개최 및 계절별 운영', '쓰가와 스미요시 신사 경내에서 열리는 지역 장터 행사로 지역 주민과 방문객이 교류하며 특산품과 먹거리 등을 만나볼 수 있고 아가마치의 전통적인 지역 상권과 문화를 경험할 수 있는 행사');
+
+
+-- ===도야마===
+-- 다테야마 (sa_no = 191)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 17, 191, 'NULL', '다테야마 구로베 설벽 페스티벌 (立山黒部・雪の大谷フェスティバル)', '도야마현 나카니카와군 다테야마정 무로도 일대', '매년 4월 중순~6월 하순', '다테야마 구로베 알펜루트의 봄을 대표하는 행사로 겨울 동안 쌓인 눈을 깎아 만든 거대한 설벽 사이를 걸으며 높이 수십 미터에 달하는 압도적인 설경을 감상할 수 있는 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 17, 191, 'NULL', '다테야마 구로베 알펜루트 개통 이벤트 (立山黒部アルペンルート全線開通)', '도야마현 나카니카와군 다테야마정 다테야마역 및 무로도 일대', '매년 4월 중순', '겨울철 폐쇄되었던 다테야마 구로베 알펜루트가 다시 개통되는 것을 기념하는 봄철 관광 행사로 고산 지대의 설경과 눈 덮인 산악 풍경을 감상하며 다양한 관광 교통수단을 체험할 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 17, 191, 'NULL', '다테야마 산악 관광 시즌 이벤트 (立山黒部山岳観光イベント)', '도야마현 나카니카와군 다테야마정 무로도 및 다테야마 산악 지역', '매년 7월~10월', '일본 북알프스의 웅장한 자연을 배경으로 진행되는 여름 및 가을철 관광 이벤트로 고산 식물 관찰과 트레킹, 산악 경관 감상 등 다테야마의 자연환경을 체험할 수 있는 행사');
+
+-- 구로베 (sa_no = 192)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 17, 192, 'NULL', '구로베 메이수이 마라톤 (カーター記念黒部名水マラソン)', '도야마현 구로베시 구로베시 종합공원 및 시내 코스', '매년 5월 하순', '구로베의 맑은 물과 아름다운 자연을 배경으로 개최되는 대규모 마라톤 대회로 풀코스와 다양한 거리의 종목이 마련되며 참가자들에게 지역 특산 먹거리와 구로베의 자연을 알리는 스포츠 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 17, 192, 'NULL', '구로베 댐 관광 방류 시즌 (黒部ダム観光放水)', '도야마현 나카니카와군 다테야마정 구로베 댐', '매년 6월 26일~10월 15일', '일본 최대급 규모의 아치형 댐인 구로베 댐에서 진행되는 계절 관광 이벤트로 거대한 물줄기가 방류되는 장관과 주변 북알프스의 웅장한 산악 풍경을 감상할 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 17, 192, 'NULL', '구로베시 고향 축제 (くろべ市民まつり)', '도야마현 구로베시 중심 시가지 및 행사장 일대', '매년 여름철', '구로베 시민과 관광객이 함께 참여하는 지역 교류형 축제로 무대 공연과 지역 특산물 판매, 먹거리 부스 및 다양한 시민 참여 프로그램이 진행되는 행사');
+
+-- 우나즈키온천 (sa_no = 193)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 17, 193, 'NULL', '우나즈키 온천 눈의 카니발 (宇奈月温泉雪のカーニバル)', '도야마현 구로베시 우나즈키 온천 거리 및 우나즈키 온천역 주변', '매년 2월 첫째 주 토요일경', '눈으로 뒤덮인 우나즈키 온천에서 개최되는 겨울 대표 축제로 불꽃놀이와 횃불 행진 등 다양한 겨울 행사가 진행되며 설경과 온천 마을의 야경을 함께 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 17, 193, 'NULL', '우나즈키 온천 설상 불꽃놀이 (宇奈月温泉冬物語 雪上花火大会)', '도야마현 구로베시 우나즈키 온천 일대', '매년 1월~3월 매주 토요일', '눈으로 덮인 우나즈키 온천의 겨울밤을 화려하게 장식하는 불꽃놀이 행사로 하얀 설경과 온천 마을의 불빛, 밤하늘의 불꽃이 어우러지는 환상적인 겨울 풍경을 선보이는 이벤트');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 17, 193, 'NULL', '우나즈키 온천 개탕 기념 행사 (宇奈月温泉開湯記念イベント)', '도야마현 구로베시 우나즈키 온천 마을', '매년 9월~10월경', '우나즈키 온천의 개탕 역사를 기념하는 지역 행사로 온천의 역사와 문화를 소개하고 지역 주민과 관광객이 함께 즐길 수 있는 다양한 기념 프로그램과 지역 행사가 진행되는 행사');
+
+-- 고카야마 (sa_no = 194)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 17, 194, 'NULL', '고키리코 축제 (こきりこ祭り)', '도야마현 난토시 고카야마 가미나시 하쿠산 신사', '매년 9월 25일~26일', '일본에서 가장 오래된 민요 중 하나로 알려진 고키리코 민요와 전통 춤을 선보이는 축제로 사사라 악기 연주와 사자춤, 민속 공연 등이 펼쳐지며 세계문화유산 고카야마의 전통문화를 경험할 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 17, 194, 'NULL', '아이노쿠라 합장마을 라이트업 (相倉合掌造り集落ライトアップ)', '도야마현 난토시 고카야마 아이노쿠라 합장마을', '매년 5월~9월 및 겨울철 지정일', '세계문화유산으로 지정된 아이노쿠라 합장마을의 전통 초가지붕 가옥을 야간 조명으로 밝히는 행사로 산간 마을의 아름다운 풍경과 일본 전통 농촌 건축의 매력을 감상할 수 있는 이벤트');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 17, 194, 'NULL', '스가누마 합장마을 라이트업 (菅沼合掌造り集落ライトアップ)', '도야마현 난토시 고카야마 스가누마 합장마을', '매년 겨울철 및 계절별 지정일', '세계문화유산 스가누마 합장마을의 전통 가옥을 조명으로 장식하는 야간 행사로 눈 덮인 산간 마을과 합장 양식의 건축물이 만들어 내는 환상적인 겨울 풍경을 감상할 수 있는 이벤트');
+
+-- 히미 (sa_no = 195)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 17, 195, 'NULL', '히미 기원 축제 (ひみまつり)', '도야마현 히미시 히미 어항 및 시내 행사장 일대', '매년 여름철', '히미 시민과 관광객이 함께 즐기는 지역 대표 여름 축제로 지역 공연과 다양한 먹거리 행사, 시민 참여 프로그램 등이 마련되며 바다를 배경으로 한 여름 축제 분위기를 만끽할 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 17, 195, 'NULL', '히미 한파리 축제 (ひみ番屋街イベント)', '도야마현 히미시 히미반야가이 및 히미 어항 주변', '매년 계절별 개최', '히미의 신선한 해산물과 지역 특산품을 소개하는 관광 이벤트로 제철 생선 시식과 지역 먹거리 판매, 다양한 체험 프로그램 등이 진행되며 어항 도시 히미의 음식 문화를 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 17, 195, 'NULL', '히미 간부리 페어 (ひみ寒ぶりフェア)', '도야마현 히미시 시내 음식점 및 관광 시설 일대', '매년 12월~다음 해 2월', '겨울철 히미 앞바다에서 잡히는 고급 방어인 간부리를 주제로 개최되는 음식 축제로 지역 음식점에서 다양한 방어 요리를 선보이며 도야마만의 겨울 미식 문화를 경험할 수 있는 행사');
+
+-- 다카오카 (sa_no = 196)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 17, 196, 'NULL', '다카오카 미쿠루마야마 축제 (高岡御車山祭)', '도야마현 다카오카시 세키노 신사 및 다카오카 중심 시가지', '매년 5월 1일', '국가 중요무형민속문화재와 중요유형민속문화재로 지정된 전통 축제로 화려하게 장식된 일곱 대의 미쿠루마야마 수레가 시가지를 행진하며 다카오카의 금속 공예와 전통 장인 기술을 보여주는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 17, 196, 'NULL', '다카오카 칠석 축제 (高岡七夕まつり)', '도야마현 다카오카시 다카오카역 주변 및 중심 상점가', '매년 8월 초순', '다카오카 중심 상점가를 화려한 대형 칠석 장식으로 꾸미는 여름 축제로 소원을 적은 단자쿠와 다양한 전통 장식이 거리를 수놓으며 야간 조명과 지역 공연을 함께 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 17, 196, 'NULL', '후시키 히키야마 축제 (伏木曳山祭)', '도야마현 다카오카시 후시키 지역 및 후시키 신사 주변', '매년 5월 15일', '에치추 지역의 전통 수레 축제로 화려한 장식의 히키야마 수레들이 마을을 행진하며 밤에는 등불을 밝힌 수레들이 좁은 거리를 힘차게 이동하는 역동적인 모습을 볼 수 있는 행사');
+
+-- 이미즈 (sa_no = 197)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 17, 197, 'NULL', '신미나토 히키야마 축제 (新湊曳山祭)', '도야마현 이미즈시 신미나토 호쇼즈 하치만구 및 내천 주변', '매년 10월 1일', '호쇼즈 하치만구의 가을 제례로 화려하게 장식된 열세 대의 수레가 마을을 행진하며 낮에는 꽃 장식, 밤에는 수많은 등불을 밝힌 모습으로 변해 신미나토의 전통문화를 보여주는 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 17, 197, 'NULL', '에비에 히키야마 축제 (海老江曳山祭)', '도야마현 이미즈시 에비에 가모 신사 및 에비에 시가지', '매년 추분 무렵', '에비에 가모 신사의 가을 제례로 세 대의 전통 수레가 꽃 장식과 등불로 꾸며져 마을을 순회하며 정교한 가라쿠리 인형 공연과 전통 음악을 선보이는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 17, 197, 'NULL', '신미나토 불꽃놀이 대회 (富山新港花火大会)', '도야마현 이미즈시 신미나토 해왕마루 파크 주변 해상', '매년 7월~8월경', '도야마 신항을 배경으로 개최되는 여름 불꽃놀이 행사로 해상에서 발사되는 화려한 불꽃과 항구의 야경이 어우러지며 해왕마루와 신항 주변의 아름다운 경관을 즐길 수 있는 축제');
+
+-- 난토 (sa_no = 198)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 17, 198, 'NULL', '조하나 히키야마 축제 (城端曳山祭)', '도야마현 난토시 조하나 신메이구 및 조하나 중심 시가지', '매년 5월 4일~5일', '300년 이상의 역사를 지닌 전통 축제로 정교하게 제작된 여섯 대의 히키야마 수레와 화려한 장식이 마을을 행진하며 전통 음악과 인형 공연을 통해 조하나의 역사와 장인 문화를 보여주는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 17, 198, 'NULL', '조하나 무기야 축제 (城端むぎや祭)', '도야마현 난토시 조하나 중심 시가지 및 행사장 일대', '매년 9월 중순', '도야마현의 전통 민요인 무기야 춤을 주제로 개최되는 민속 축제로 지역 주민들이 전통 의상을 입고 거리와 무대에서 춤을 선보이며 민요 공연과 전통문화 체험을 즐길 수 있는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 17, 198, 'NULL', '후쿠노 요타카 축제 (福野夜高祭)', '도야마현 난토시 후쿠노 중심 시가지', '매년 5월 1일~3일', '화려한 대형 요타카 등불 수레를 제작해 밤거리를 행진하는 전통 축제로 마지막 날에는 거대한 등불 수레들이 서로 충돌하는 요타카 아라시가 펼쳐지며 역동적인 지역 민속문화를 보여주는 행사');
+
+-- 우오즈 (sa_no = 199)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 17, 199, 'NULL', '우오즈 타테몬 축제 (魚津のタテモン祭り)', '도야마현 우오즈시 스와 신사 및 우오즈 항 주변', '매년 8월 첫째 주 금요일~토요일', '300년 이상의 역사를 지닌 우오즈의 대표적인 전통 축제로 높이 약 16미터의 기둥에 수많은 등불을 매단 타테몬 수레를 사람들이 끌고 행진하며 풍어와 항해의 안전을 기원하는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 17, 199, 'NULL', '우오즈 불꽃놀이 대회 (魚津海上花火大会)', '도야마현 우오즈시 우오즈 항 및 해안 일대', '매년 8월 초순', '우오즈 항 앞바다를 무대로 개최되는 여름 불꽃놀이 행사로 바다 위에서 발사되는 불꽃이 도야마만의 밤하늘을 수놓으며 타테몬 축제와 함께 우오즈의 여름을 대표하는 행사');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 17, 199, 'NULL', '우오즈 아침시장 (魚津の朝市)', '도야마현 우오즈시 우오즈역 주변 및 지역 행사장', '매월 지정 일요일 및 계절별 개최', '우오즈의 신선한 해산물과 지역 농산물, 특산품을 판매하는 지역 장터 행사로 현지 주민과 관광객이 함께 어울리며 도야마만의 풍부한 먹거리와 지역 문화를 경험할 수 있는 행사');
+
+-- 아사히 (sa_no = 200)
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 17, 200, 'NULL', '아사히 후나가와 봄의 사중주 (あさひ舟川 春の四重奏)', '도야마현 시모니카와군 아사히정 후나가와 강변', '매년 4월 초순~중순', '잔설이 남아 있는 북알프스와 강변 벚꽃길, 튤립, 유채꽃이 한데 어우러지는 아사히정의 대표적인 봄꽃 행사로 네 가지 자연 풍경이 만들어 내는 아름다운 봄의 조화를 감상할 수 있는 이벤트');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 17, 200, 'NULL', '아사히 해안 불꽃놀이 축제 (あさひまつり花火大会)', '도야마현 시모니카와군 아사히정 아사히 해안 및 주변 행사장', '매년 8월 초순', '아사히정의 여름을 대표하는 지역 행사로 해안에서 불꽃놀이가 펼쳐지며 지역 주민들의 공연과 먹거리 행사 등이 함께 마련되어 여름밤의 바다 풍경을 즐길 수 있는 축제');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 17, 200, 'NULL', '아사히정 고향 축제 (朝日町ふるさと祭り)', '도야마현 시모니카와군 아사히정 중심 시가지 및 행사장 일대', '매년 여름~가을철', '아사히정의 지역 문화와 특산물을 알리기 위해 개최되는 주민 참여형 축제로 전통 공연과 지역 먹거리 판매, 다양한 체험 프로그램이 진행되며 지역 주민과 관광객이 함께 즐기는 행사');
+
+
+-- ===이시카와===
+-- [가나자와(金沢) | sa_no = 201]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 18, 201, 'NULL', '가나자와 햐쿠만고쿠 축제 (金沢百万石まつり)', '이시카와현 가나자와시 중심부 및 가나자와성 공원', '매년 6월 첫째 주 금요일~일요일', '가가번 초대 번주 마에다 도시이에의 가나자와 입성을 기념하는 대규모 축제입니다. 무사 행렬과 전통 공연, 북 연주 등이 펼쳐집니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 18, 201, 'NULL', '가나자와 오타비 시장 봄 축제 (近江町市場春祭り)', '이시카와현 가나자와시 오미초 시장', '매년 4월 둘째 주 목요일~셋째 주 화요일', '오미초 시장에서 열리는 봄맞이 행사로 지역 상점들의 특별 할인과 먹거리 행사, 추첨 이벤트 등을 즐길 수 있습니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 18, 201, 'NULL', '가나자와 공예 페스타 (金沢工芸フェスタ)', '이시카와현 가나자와시', '매년 가을 개최', '가나자와의 전통 공예와 현대적인 수공예 작품을 소개하는 행사입니다. 다양한 공예품을 직접 감상하고 장인의 기술과 지역 문화를 체험할 수 있습니다.');
+
+-- [와지마(輪島) | sa_no = 202]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 18, 202, 'NULL', '와지마 대제 (輪島大祭)', '이시카와현 와지마시 중심부 4개 지구', '매년 8월 22일~25일', '와지마를 대표하는 여름 축제로 화려한 옻칠 장식의 키리코 등불 가마가 거리를 행진합니다. 여러 신사의 제례가 연이어 열리며 지역 주민들의 열정적인 전통 문화를 경험할 수 있습니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 18, 202, 'NULL', '와지마 히키야마 축제 (輪島曳山祭)', '이시카와현 와지마시 가와이초 일대', '매년 4월 4일', '지역 신사의 봄 제례로 화려하게 장식된 수레가 마을을 행진하는 전통 행사입니다. 와지마 지역의 역사와 공동체 문화를 엿볼 수 있습니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 18, 202, 'NULL', '와지마 게 축제 (輪島かにまつり)', '이시카와현 와지마시', '매년 가을 개최', '노토 앞바다에서 잡은 신선한 게와 해산물을 맛볼 수 있는 지역 먹거리 축제입니다. 현지 수산물과 특산품 판매, 다양한 먹거리 행사가 진행됩니다.');
+
+-- [와쿠라 온천(和倉温泉) | sa_no = 203]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 18, 203, 'NULL', '와쿠라 온천 불꽃놀이 축제 (和倉温泉花火大会)', '이시카와현 나나오시 와쿠라 온천 해변 일대', '매년 여름 개최', '와쿠라 온천 바다를 배경으로 화려한 불꽃놀이가 펼쳐지는 여름 행사입니다. 온천 마을의 야경과 바다 위로 쏘아 올리는 불꽃을 함께 감상할 수 있습니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 18, 203, 'NULL', '노토 요사코이 축제 (能登よさこい祭り)', '이시카와현 나나오시 와쿠라 온천 거리', '매년 6월 개최', '전국 각지의 요사코이 무용팀이 모여 전통과 현대 음악을 결합한 역동적인 춤을 선보이는 축제입니다. 온천 거리 곳곳에서 공연과 먹거리 행사가 진행됩니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 18, 203, 'NULL', '와쿠라 온천 봄 불꽃놀이 (和倉温泉春花火)', '이시카와현 나나오시 와쿠라 온천 해변 일대', '매년 봄 개최', '봄철 와쿠라 온천 지역에서 열리는 불꽃놀이 행사입니다. 바다와 온천 마을을 배경으로 밤하늘을 수놓는 불꽃을 감상할 수 있습니다.');
+
+-- [야마나카 온천(山中温泉) | sa_no = 204]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 18, 204, 'NULL', '야마나카 온천 코이코이 축제 (山中温泉こいこい祭)', '이시카와현 가가시 야마나카 온천 거리 일대', '매년 9월 중순~하순', '야마나카 온천을 대표하는 가을 축제로 전통 공연과 춤, 지역 주민들의 퍼레이드, 먹거리 행사 등이 온천 거리 곳곳에서 펼쳐집니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 18, 204, 'NULL', '야마나카 온천 바쇼 축제 (山中温泉芭蕉祭)', '이시카와현 가가시 야마나카 온천 바쇼의 관 일대', '매년 9월~10월', '하이쿠 시인 마쓰오 바쇼가 방문했던 야마나카 온천의 역사와 문화를 기념하는 행사입니다. 바쇼와 관련된 문화 행사와 추모 행사가 진행됩니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 18, 204, 'NULL', '야마나카 칠기 축제 (山中漆器祭)', '이시카와현 가가시 야마나카 온천 지역', '매년 봄 개최', '야마나카 지역의 전통 산업인 야마나카 칠기를 소개하는 축제입니다. 장인들의 작품 전시와 판매, 공예 체험 등을 통해 지역의 오랜 칠기 문화를 만나볼 수 있습니다.');
+
+-- [야마시로 온천(山代温泉) | sa_no = 205]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 18, 205, 'NULL', '야마시로 온천 창포탕 축제 (山代温泉菖蒲湯まつり)', '이시카와현 가가시 야마시로 온천 거리 및 고소유 주변', '매년 6월 4일~5일', '무병장수를 기원하는 야마시로 온천의 대표적인 전통 축제입니다. 창포를 가득 채운 가마를 메고 온천 거리를 행진하며 마지막에는 창포를 공동 목욕탕에 넣는 의식이 진행됩니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 18, 205, 'NULL', '야마시로 다이덴가쿠 축제 (山代大田楽)', '이시카와현 가가시 야마시로 온천 지역', '매년 8월 개최', '일본 중세 시대에 유행했던 전통 예능인 덴가쿠를 현대적으로 재현한 축제입니다. 화려한 의상과 역동적인 춤, 북과 피리 연주, 횃불 공연 등을 감상할 수 있습니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 18, 205, 'NULL', '야마시로 하사쿠 축제 (山代温泉八朔祭)', '이시카와현 가가시 야마시로 온천 지역', '매년 가을 개최', '풍년과 마을의 평안을 기원하는 야마시로 온천의 전통 행사입니다. 지역 주민들이 참여하는 제례와 전통적인 축제 분위기를 경험할 수 있습니다.');
+
+-- [가가(加賀) | sa_no = 206]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 18, 206, 'NULL', '시바야마호 불꽃놀이 (柴山潟湖上花火大会)', '이시카와현 가가시 가타야마즈 온천 시바야마호', '매년 여름 개최', '시바야마호 수면 위로 화려한 불꽃이 쏘아 올려지는 여름 축제입니다. 호수 주변의 온천 마을과 어우러진 야경 속에서 불꽃놀이를 감상할 수 있습니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 18, 206, 'NULL', '구즈야키 축제 (ぐず焼き祭り)', '이시카와현 가가시 야마시로 온천 지역', '매년 8월 27일~29일', '커다란 용 모양의 구즈를 만들어 불태우는 독특한 전통 축제입니다. 마을의 액운을 쫓고 풍요와 평안을 기원하는 행사로 지역 주민들의 참여 속에 진행됩니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 18, 206, 'NULL', '가가 온천향 마라톤 (加賀温泉郷マラソン)', '이시카와현 가가시 가가 온천향 일대', '매년 봄 개최', '가가 온천향의 여러 온천 마을과 자연경관을 달리는 지역 대표 스포츠 행사입니다. 다양한 코스가 마련되어 있으며 지역 주민과 참가자들이 함께 즐기는 축제 분위기의 마라톤입니다.');
+
+-- [하쿠이(羽咋) | sa_no = 207]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 18, 207, 'NULL', '하쿠이 축제 (羽咋まつり)', '이시카와현 하쿠이시 하쿠이역 서쪽 일대', '매년 8월 개최', '하쿠이 지역 주민들이 함께 즐기는 여름 축제입니다. 하마구리 온도에 맞춘 거리 춤 행렬과 무대 공연, 지역 상점과 청년단이 준비한 야시장 등이 열립니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 18, 207, 'NULL', '가라토야마 신사 스모 (唐戸山神事相撲)', '이시카와현 하쿠이시 가라토야마 스모 경기장', '매년 9월 23일~25일경', '하쿠이 신사의 제신을 기리기 위해 시작된 약 2,000년 역사의 전통 스모 행사입니다. 물과 소금, 경기 중단 없이 승부를 겨루는 독특한 방식으로 진행되며 북륙 지역의 씨름꾼들이 참가합니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 18, 207, 'NULL', '기타 신사 우마쓰리 (気多大社鵜祭)', '이시카와현 하쿠이시 기타 신사', '매년 12월 16일', '기타 신사에서 열리는 전통 제례로 바다에서 잡은 가마우지를 이용해 신의 뜻을 점치는 행사입니다. 오랜 세월 이어져 온 독특한 신앙과 지역 전통을 경험할 수 있습니다.');
+
+-- [노토(能登) | sa_no = 208]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 18, 208, 'NULL', '아바레 축제 (あばれ祭)', '이시카와현 호스군 노토초 우시쓰 지구', '매년 7월 첫째 주 금요일~토요일', '노토를 대표하는 키리코 축제 중 하나로 거대한 횃불 주변에서 등불 가마와 신여가 격렬하게 움직이는 전통 행사입니다. 불꽃놀이와 북소리, 역동적인 행렬이 어우러져 웅장한 볼거리를 제공합니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 18, 208, 'NULL', '니와카 축제 (にわか祭)', '이시카와현 호스군 노토초 우카와 지구', '매년 8월 넷째 주 토요일', '높이 약 7m에 달하는 거대한 등불 가마 니와카 9기가 마을을 행진하는 전통 축제입니다. 밤늦게까지 이어지는 화려한 등불 행렬과 신사 경내에서 펼쳐지는 역동적인 춤이 특징입니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 18, 208, 'NULL', '도모하타 축제 (とも旗祭り)', '이시카와현 호스군 노토초 오기항 일대', '매년 5월 2일~3일', '풍어와 해상 안전을 기원하는 전통 해양 축제입니다. 여러 척의 배가 대형 깃발과 형형색색의 장식을 달고 항구를 행진하며 바다 위에서 웅장한 퍼레이드를 펼칩니다.');
+
+-- [고마쓰(小松) | sa_no = 209]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 18, 209, 'NULL', '고마쓰 오타비 축제 (お旅まつり)', '이시카와현 고마쓰시 중심부 및 우하시 신사 일대', '매년 5월 중순', '고마쓰를 대표하는 봄 축제로 화려하게 장식된 전통 수레가 거리를 행진합니다. 축제 기간에는 어린이 가부키 공연과 전통 예능이 펼쳐져 지역의 역사와 문화를 경험할 수 있습니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 18, 209, 'NULL', '오쇼베 축제 (おっしょべ祭り)', '이시카와현 고마쓰시 아와즈 온천', '매년 8월 하순', '아와즈 온천의 민요인 오쇼베부시에 맞춰 주민과 관광객들이 함께 춤을 추는 여름 축제입니다. 유카타를 입은 참가자들이 온천 거리를 행진하며 전통적인 춤과 지역의 흥겨운 분위기를 선보입니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 18, 209, 'NULL', '고마쓰 돈돈 축제 (小松市どんどんまつり)', '이시카와현 고마쓰시 고마쓰역 주변', '매년 10월 중순', '고마쓰의 산업과 문화 발전을 기념하는 가을 대표 행사입니다. 지역 주민들의 공연과 무대 이벤트, 먹거리 행사 및 다양한 체험 프로그램이 마련됩니다.');
+
+-- [나나오(七尾) | sa_no = 210]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 18, 210, 'NULL', '세이하쿠 축제 (青柏祭)', '이시카와현 나나오시 오토코누시 신사 및 시내 중심부', '매년 5월 3일~5일', '유네스코 무형문화유산에 등재된 나나오의 대표적인 전통 축제입니다. 데카야마라고 불리는 거대한 수레 3대가 거리를 행진하며 지역 주민들이 힘을 모아 수레를 끌고 다니는 장관을 연출합니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 18, 210, 'NULL', '나나오 기온 축제 (七尾祇園祭)', '이시카와현 나나오시 오토코누시 신사 및 시내 동부', '매년 7월 둘째 주 토요일', '질병과 재난을 막고 마을의 평안을 기원하는 여름 축제입니다. 화려한 봉등을 든 주민들이 거리를 행진하고 밤에는 횃불 주변에서 봉등을 힘차게 흔드는 장관이 펼쳐집니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 18, 210, 'NULL', '오쿠마카부토 축제 (お熊甲祭)', '이시카와현 나나오시 나카지마 지역 구마카부토 신사', '매년 9월 20일', '높이 약 20m에 달하는 거대한 붉은 깃발을 세운 행렬이 펼쳐지는 전통 제례입니다. 참가자들이 대형 깃발을 지면 가까이 기울이며 춤추는 시마다쿠즈시라는 독특한 동작이 축제의 하이라이트입니다.');
+
+
+-- ===후쿠이===
+
+-- [에이헤이지(永平寺) | sa_no = 211]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 19, 211, 'NULL', '에이헤이지 꽃 축제 (永平寺花祭り)', '후쿠이현 요시다군 에이헤이지초 에이헤이지 일대', '매년 5월 개최', '석가모니의 탄생을 기념하는 불교 행사입니다. 사찰에서 봉축 의식과 전통 행사가 진행되며 에이헤이지의 고즈넉한 사찰 문화를 경험할 수 있습니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 19, 211, 'NULL', '에이헤이지 등불 행사 (永平寺灯籠流し)', '후쿠이현 요시다군 에이헤이지초 구즈류강 하천 부지', '매년 8월 하순', '구즈류강 주변에서 고인의 명복과 가족의 평안을 기원하며 등불을 띄우는 행사입니다. 강물 위에 수많은 등불이 떠오르고 불꽃놀이가 어우러져 아름다운 여름밤을 연출합니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 19, 211, 'NULL', '에이헤이지 제야의 종 행사 (永平寺除夜の鐘)', '후쿠이현 요시다군 에이헤이지초 에이헤이지', '매년 12월 31일', '한 해의 마지막 밤에 에이헤이지에서 제야의 종을 울리는 전통 행사입니다. 방문객들은 사찰의 엄숙한 분위기 속에서 한 해를 돌아보고 새해의 평안을 기원할 수 있습니다.');
+
+-- [도진보(東尋坊) | sa_no = 212]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 19, 212, 'NULL', '미쿠니 불꽃놀이 축제 (三国花火大会)', '후쿠이현 사카이시 미쿠니초 미쿠니 해변', '매년 8월 11일', '일본해를 배경으로 펼쳐지는 후쿠이현의 대표적인 여름 불꽃놀이 행사입니다. 해상 불꽃과 수중 스타마인 등 다양한 연출이 특징이며 바다와 절벽이 어우러진 장관을 감상할 수 있습니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 19, 212, 'NULL', '오시마 축제 (雄島祭り)', '후쿠이현 사카이시 미쿠니초 오시마 및 주변 지역', '매년 4월 20일경', '도진보 인근의 오시마에서 열리는 전통 제례입니다. 지역 주민들이 신여를 메고 행진하며 바다의 안전과 풍어를 기원하는 지역 고유의 문화를 보여줍니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 19, 212, 'NULL', '도진보 관광 이벤트 (東尋坊イベント)', '후쿠이현 사카이시 미쿠니초 도진보 관광지 일대', '계절별 개최', '후쿠이현의 대표적인 절경 관광지 도진보에서 계절에 맞춰 다양한 관광 행사가 진행됩니다. 해안 경관 감상과 지역 특산품 판매, 주변 관광 프로그램 등을 함께 즐길 수 있습니다.');
+
+-- [아와라 온천(あわら温泉) | sa_no = 213]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 19, 213, 'NULL', '아와라 온천 봄 축제 (芦原温泉春まつり)', '후쿠이현 아와라시 아와라 온천 거리', '매년 4월 29일', '아와라 온천을 대표하는 봄 축제로 화려하게 장식된 인형 수레와 벚꽃 수레, 북 수레가 온천 거리를 행진합니다. 게이샤들의 전통 춤과 음악 공연도 함께 펼쳐집니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 19, 213, 'NULL', '아와라 유카케 축제 (あわら湯かけまつり)', '후쿠이현 아와라시 아와라 온천 유노마치 광장 일대', '매년 8월 8일~9일', '온천이 솟아나는 것을 기념하는 여름 축제로 참가자들이 온천수를 신여에 뿌리며 축제의 열기를 더합니다. 온천 마을 특유의 독특한 분위기와 활기찬 행렬을 즐길 수 있습니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 19, 213, 'NULL', '아와라 유케무리 영화제 (あわら湯けむり映画祭)', '후쿠이현 아와라시 아와라 온천 거리 및 가나즈 창작의 숲', '매년 10월 개최', '전국에서 출품된 독립 단편영화를 온천 마을의 여러 장소에서 상영하는 영화제입니다. 관람객이 직접 심사에 참여해 작품을 선정하며 지역 문화와 영화 예술을 함께 즐길 수 있습니다.');
+
+-- [오바마(小浜) | sa_no = 214]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 19, 214, 'NULL', '오미즈오쿠리 (お水送り)', '후쿠이현 오바마시 와카사 신사 및 와카사 지역', '매년 3월 2일', '나라 도다이지의 오미즈토리와 연결되는 유서 깊은 불교 의식입니다. 와카사 신사에서 정화 의식을 거친 물을 가마쿠라 계곡으로 옮겨 흘려보내며 국가의 평안과 풍요를 기원합니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 19, 214, 'NULL', '오바마 호조 축제 (放生祭)', '후쿠이현 오바마시 하치만 신사 및 오바마 시가지', '매년 9월 셋째 주 토요일~일요일', '오바마를 대표하는 가을 전통 축제로 약 300년 이상의 역사를 지니고 있습니다. 다이코와 신악, 사자춤 등 다양한 전통 공연과 행렬이 펼쳐지며 지역 주민들이 함께 참여합니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 19, 214, 'NULL', '와카사 오바마 사바 축제 (若狭おばま鯖まつり)', '후쿠이현 오바마시 시내 및 음식문화 관련 행사장', '매년 개최 시기 확인 필요', '고등어로 유명한 오바마의 식문화를 알리는 지역 먹거리 행사입니다. 신선한 해산물과 고등어 요리, 지역 특산품을 소개하며 와카사만의 풍부한 수산물 문화를 경험할 수 있습니다.');
+
+-- [쓰루가(敦賀) | sa_no = 215]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 19, 215, 'NULL', '가나자키구 하나카에 축제 (金崎宮花換まつり)', '후쿠이현 쓰루가시 가나자키구', '매년 3월 하순~4월 상순', '벚꽃 명소인 가나자키구에서 열리는 봄 축제입니다. 벚꽃 아래에서 나무 막대인 하나카에를 서로 교환하며 인연과 행복을 기원하는 독특한 전통 행사가 진행됩니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 19, 215, 'NULL', '쓰루가 축제 (敦賀まつり)', '후쿠이현 쓰루가시 기히 신궁 및 시내 중심부', '매년 9월 2일~5일', '기히 신궁의 예대제를 중심으로 열리는 쓰루가의 대표적인 가을 축제입니다. 화려한 다시 수레와 신여 행렬, 전통 공연 및 다양한 거리 행사가 시내 곳곳에서 펼쳐집니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 19, 215, 'NULL', '쓰루가 등불 흘려보내기 및 불꽃놀이 (とうろう流しと大花火大会)', '후쿠이현 쓰루가시 게히노마쓰바라 해변', '매년 8월 16일', '고인의 명복을 기원하며 수많은 등불을 바다에 띄우는 행사입니다. 밤에는 해변을 배경으로 대규모 불꽃놀이가 펼쳐져 여름철 쓰루가를 대표하는 장관을 연출합니다.');
+
+-- [사카이(坂井) | sa_no = 216]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 19, 216, 'NULL', '미쿠니 축제 (三国祭)', '후쿠이현 사카이시 미쿠니초 미쿠니 신사 및 시가지', '매년 5월 19일~21일', '호쿠리쿠 지역을 대표하는 전통 축제 중 하나입니다. 거대한 인형을 장식한 다시 수레가 미쿠니 시가지를 행진하며 전통 음악과 지역 주민들의 공연이 축제 분위기를 더합니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 19, 216, 'NULL', '마루오카성 벚꽃 축제 (丸岡城桜まつり)', '후쿠이현 사카이시 마루오카초 마루오카성 주변', '매년 4월 개최', '일본의 현존 천수각 중 하나인 마루오카성을 배경으로 열리는 봄 축제입니다. 성 주변의 벚꽃이 만개하면 야간 조명과 다양한 지역 행사, 먹거리 등을 즐길 수 있습니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 19, 216, 'NULL', '미쿠니 미나토 오비노마치 나가시 (三國湊帯のまち流し)', '후쿠이현 사카이시 미쿠니초 미쿠니 항구 마을', '매년 가을 개최', '옛 항구 도시 미쿠니의 정취가 남아 있는 거리를 무대로 펼쳐지는 전통 춤 행사입니다. 삼국절의 선율에 맞춰 참가자들이 유카타와 기모노를 입고 거리를 따라 춤을 추며 행진합니다.');
+
+-- [에치젠(越前) | sa_no = 217]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 19, 217, 'NULL', '아지마노 만요 축제 (あじまの万葉まつり)', '후쿠이현 에치젠시 아지마노엔 일대', '매년 5월 3일~4일', '만요슈와 관련이 깊은 아지마노 지역에서 열리는 봄 축제입니다. 고대 의상을 입은 주민들의 행렬과 만요 노래 낭송, 전통 다회, 지역 먹거리 판매 등 다양한 문화 행사가 진행됩니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 19, 217, 'NULL', '신과 종이의 축제 (神と紙のまつり)', '후쿠이현 에치젠시 오카후토 신사 및 오타키 신사 일대', '매년 5월 3일~5일', '일본 전통 종이인 에치젠 와시의 기원을 기념하는 봄 축제입니다. 종이의 신을 모시는 신사에서 제례가 열리고 와시노사토 거리에서는 전통 종이 제품 판매와 지역 문화 행사가 진행됩니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 19, 217, 'NULL', '호라이 축제 (蓬莱祀)', '후쿠이현 에치젠시 시내 및 에치젠 지역', '매년 2월 11일', '지역의 번영과 풍요를 기원하는 전통 행사입니다. 의식과 함께 전통 수레 행렬이 진행되며 지역 주민들이 오랜 세월 이어온 고유의 문화를 만나볼 수 있습니다.');
+
+-- [이케다(池田) | sa_no = 218]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 19, 218, 'NULL', '미즈우미 덴가쿠 노마이 (水海の田楽能舞)', '후쿠이현 이마다테군 이케다초 미즈우미 하쿠산 신사', '매년 2월 15일', '국가 지정 중요무형민속문화재로 지정된 전통 예능 행사입니다. 농사의 풍요와 마을의 평안을 기원하며 덴가쿠와 노가쿠가 결합된 독특한 전통 공연을 선보입니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 19, 218, 'NULL', '이케다 식문화 축제 (いけだ食の文化祭)', '후쿠이현 이마다테군 이케다초 마을 전체', '매년 11월 상순', '이케다의 농촌 음식과 지역 식문화를 소개하는 가을 행사입니다. 마을 곳곳의 음식점과 농가가 참여해 지역 농산물과 전통 요리를 선보이며 다양한 농촌 체험 프로그램도 운영합니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 19, 218, 'NULL', '노가쿠노사토 이케다 사쓰키 다키기노 (能楽の郷 池田 皐月薪能)', '후쿠이현 이마다테군 이케다초 노가쿠 관련 행사장', '매년 5월 개최', '이케다의 전통 예능 문화를 알리는 야외 노 공연 행사입니다. 저녁 무렵 장작불을 밝힌 무대에서 전통 노가쿠 공연이 펼쳐지며 일본 고전 예술의 깊이를 경험할 수 있습니다.');
+
+-- [미하마(美浜) | sa_no = 219]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 19, 219, 'NULL', '히루가 수중 줄다리기 (日向の水中綱引き)', '후쿠이현 미하마초 히루가 지구 히루가 운하', '매년 1월 셋째 주 일요일', '국가 지정 무형민속문화재인 겨울철 전통 행사입니다. 젊은이들이 한겨울의 운하에 뛰어들어 양쪽으로 나뉘어 거대한 볏짚 밧줄을 끊으며 풍어와 마을의 안녕을 기원합니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 19, 219, 'NULL', '우나세이 신사 예대제 (宇波西神社例大祭)', '후쿠이현 미하마초 우나세이 신사', '매년 4월 8일', '미하마 지역의 전통 신사 제례로 지역 주민들이 참여하는 의식과 전통 행사가 진행됩니다. 오랜 세월 이어져 온 지역 신앙과 마을 공동체의 문화를 경험할 수 있습니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 19, 219, 'NULL', '미미 신사 예대제 (彌美神社例大祭)', '후쿠이현 미하마초 미미 신사', '매년 5월 1일 및 5월 4일', '지역의 평안과 풍요를 기원하는 전통 제례입니다. 신사에서 제례 의식이 진행되며 지역 주민들이 참여하는 전통적인 봄 행사의 모습을 볼 수 있습니다.');
+
+-- [와카사(若狭) | sa_no = 220]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 19, 220, 'NULL', '미카타 축제 (みかた祭り)', '후쿠이현 미하마초 및 와카사초 미카타 지역', '매년 가을 개최', '미카타 지역의 문화와 주민 교류를 중심으로 열리는 지역 행사입니다. 지역 특산품과 먹거리, 공연 및 다양한 체험 프로그램 등을 통해 와카사 지역의 생활 문화를 소개합니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 19, 220, 'NULL', '야미미 신사 예제 (闇見神社例祭)', '후쿠이현 미카타카미나카군 와카사초 야미미 신사', '매년 4월 5일', '와카사 지역에 전해 내려오는 전통 신사 제례입니다. 마을의 평안과 풍작을 기원하는 의식이 진행되며 지역의 역사와 신앙을 엿볼 수 있습니다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 19, 220, 'NULL', '와카사 미카타 고코 마라톤 (若狭三方五湖マラソン)', '후쿠이현 미카타카미나카군 와카사초 미카타고코 주변', '매년 봄 개최 여부 확인 필요', '미카타고코의 아름다운 호수와 자연경관을 배경으로 진행되는 지역 스포츠 행사입니다. 참가자들이 호수 주변의 자연을 감상하며 달리는 행사로 지역 관광과 스포츠를 함께 즐길 수 있습니다.');
+
+
+-- ===야마나시===
+
+-- [후지카와구치코]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 20, 221, 'NULL', '후지카와구치코 벚꽃 축제 (富士・河口湖さくら祭り)', '오이케 공원 및 가와구치코 호숫가', '매년 3월 하순~4월 중순', '후지산을 배경으로 가와구치코 호숫가에 벚꽃이 만개하는 봄 축제이다. 벚꽃길 산책과 후지산의 아름다운 풍경을 함께 감상할 수 있으며 지역 특산품 판매와 다양한 관광 행사가 진행된다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 20, 221, 'NULL', '후지카와구치코 호수 축제 (河口湖湖上祭)', '가와구치코 호수 및 오이케 공원 주변', '매년 8월 5일', '야마나시현을 대표하는 여름 불꽃축제로 가와구치코 호수 위에서 화려한 불꽃놀이가 펼쳐진다. 음악과 함께 수면을 수놓는 불꽃을 감상할 수 있으며 매년 많은 관광객이 방문한다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 20, 221, 'NULL', '후지카와구치코 단풍 축제 (富士河口湖紅葉まつり)', '가와구치코 모미지 회랑', '매년 10월 하순~11월 하순', '가와구치코 주변의 단풍이 절정을 이루는 시기에 개최되는 가을 축제이다. 붉게 물든 단풍나무와 후지산을 함께 감상할 수 있으며 야간 조명과 지역 먹거리 및 특산품 판매 행사도 진행된다.');
+
+-- [야마나카코]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 20, 222, 'NULL', '야마나카코 하나노미야코 튤립 축제 (花の都公園チューリップ祭り)', '야마나카코 하나노미야코 공원', '매년 4월 하순~5월 중순', '봄을 맞아 하나노미야코 공원에 다양한 색상의 튤립이 만개하는 꽃 축제이다. 후지산을 배경으로 넓게 펼쳐진 꽃밭을 감상할 수 있으며 봄철 야마나카코를 대표하는 관광 행사이다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 20, 222, 'NULL', '야마나카코 안산 축제 (山中明神例大祭 安産祭り)', '야마나카코 스와 신사 및 주변 지역', '매년 9월 4일~6일', '지역의 수호신인 야마나카묘진에게 출산과 가정의 평안을 기원하는 전통 축제이다. 신을 모신 가마가 마을을 행진하며 지역 주민들이 함께 참여하는 역사 깊은 행사이다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 20, 222, 'NULL', '야마나카코 석양의 나기사 단풍 축제 (夕焼けの渚・紅葉まつり)', '야마나카코 아사히가오카 호반 녹지공원', '매년 10월 하순~11월 중순', '야마나카코 호숫가의 단풍을 감상할 수 있는 가을 축제이다. 붉고 노랗게 물든 나무들이 호수 주변을 아름답게 장식하며 야간에는 조명이 설치되어 환상적인 단풍 풍경을 연출한다.');
+
+-- [호쿠토]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 20, 223, 'NULL', '아케노 해바라기 축제 (北杜市明野サンフラワーフェス)', '호쿠토시 아케노초 해바라기 밭', '매년 7월 하순~8월 중순', '남알프스와 야쓰가타케 산맥을 배경으로 광활한 해바라기 밭이 펼쳐지는 여름 축제이다. 수많은 해바라기가 만개하는 장관을 감상할 수 있으며 지역 농산물과 먹거리 판매 행사도 열린다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 20, 223, 'NULL', '야쓰가타케 호스쇼 인 고부치사와 (八ヶ岳ホースショーinこぶちさわ)', '호쿠토시 고부치사와 지역', '매년 7월 하순', '말과 함께하는 다양한 공연과 승마 체험을 즐길 수 있는 지역 축제이다. 말들의 퍼레이드와 승마 관련 행사가 진행되며 저녁에는 불꽃놀이가 열려 여름밤을 화려하게 장식한다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 20, 223, 'NULL', '호쿠토 신소바 축제 (八ヶ岳新そば祭り)', '호쿠토시 야쓰가타케 및 기요사토 주변 지역', '매년 10월 하순~11월 하순', '가을에 수확한 신선한 메밀로 만든 신소바를 맛볼 수 있는 음식 축제이다. 지역 음식점과 행사장에서 각기 다른 방식으로 조리한 메밀 요리를 선보이며 야쓰가타케의 자연과 향토 음식을 함께 즐길 수 있다.');
+
+-- [고후]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 20, 224, 'NULL', '신겐코 축제 (信玄公祭り)', '고후시 중심가 및 고후역 주변', '매년 4월 초순', '다케다 신겐의 업적을 기념하는 야마나시현 최대 규모의 역사 축제이다. 전국시대 무장과 병사로 분장한 수천 명의 참가자가 고후 시내를 행진하는 갑옷 행렬과 다양한 전통 공연이 펼쳐진다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 20, 224, 'NULL', '고후 여름 축제 (甲府夏祭り)', '고후시 중심 시가지', '매년 7월~8월', '여름철 고후 시내에서 개최되는 지역 축제로 전통 공연과 음악 행사, 먹거리 판매 등이 진행된다. 지역 주민과 관광객이 함께 어울리며 일본의 여름 축제 분위기를 즐길 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 20, 224, 'NULL', '고후 다이스키 축제 (甲府大好きまつり)', '고후시 중심 시가지 및 행사장', '매년 10월 중순~하순', '고후 시민들이 지역에 대한 애정을 나누고 교류하기 위해 개최하는 가을 축제이다. 시민 퍼레이드와 무대 공연, 지역 특산품 판매 등 다양한 프로그램이 진행된다.');
+
+-- [가쓰누마]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 20, 225, 'NULL', '고슈 포도 축제 (甲州市かつぬまぶどうまつり)', '고슈시 가쓰누마 중앙공원', '매년 10월 첫째 토요일', '일본을 대표하는 포도 산지인 가쓰누마에서 개최되는 포도 수확 축제이다. 지역에서 생산된 다양한 포도와 와인을 소개하며 포도 관련 행사와 무대 공연, 지역 먹거리 판매 등이 진행된다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 20, 225, 'NULL', '가쓰누마 와인 축제 (勝沼ワインフェスタ)', '고슈시 가쓰누마 지역 와이너리 및 행사장', '매년 가을', '일본 와인 산업의 중심지인 가쓰누마에서 지역 와이너리와 와인 문화를 소개하는 행사이다. 지역 와인의 시음과 와이너리 관련 프로그램을 통해 야마나시현의 대표적인 와인 산지를 경험할 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 20, 225, 'NULL', '고슈 엔잔 복숭아꽃 축제 (甲州市えんざん桃源郷ひな飾りと桃の花まつり)', '고슈시 엔잔 지역', '매년 2월~4월 중순', '복숭아꽃이 피어나는 봄을 맞아 지역 곳곳에서 전통 히나 인형 장식과 꽃 풍경을 함께 즐기는 축제이다. 오래된 거리와 전통 가옥에 전시된 히나 인형을 감상하며 지역의 역사와 봄의 정취를 경험할 수 있다.');
+
+-- [이사와온천]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 20, 226, 'NULL', '이사와 온천 축제 (石和温泉まつり)', '후에후키시 이사와 온천 거리', '매년 8월 하순', '이사와 온천 지역에서 개최되는 여름 축제로 전통 공연과 거리 행사, 다양한 무대 프로그램이 진행된다. 온천 마을 특유의 활기찬 분위기 속에서 지역 주민과 관광객이 함께 여름 축제를 즐긴다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 20, 226, 'NULL', '후에후키 복숭아꽃 축제 (笛吹市桃源郷春まつり)', '후에후키시 이사와초 및 주변 복숭아밭', '매년 3월 하순~4월 중순', '일본 유수의 복숭아 산지인 후에후키시에서 복숭아꽃이 만개하는 시기에 개최되는 봄 축제이다. 온 마을이 분홍빛 꽃으로 물드는 풍경을 감상할 수 있으며 지역 농산물과 특산품을 소개하는 행사도 열린다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 20, 226, 'NULL', '후에후키강 불꽃 축제 (笛吹川県下納涼花火大会)', '후에후키시 후에후키강 주변', '매년 7월 하순', '후에후키강 주변에서 개최되는 여름 불꽃 축제로 밤하늘을 수놓는 다채로운 불꽃을 감상할 수 있다. 강변의 자연경관과 어우러진 불꽃놀이를 즐기기 위해 많은 관람객이 방문한다.');
+
+-- [미나미알프스]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 20, 227, 'NULL', '도카이치 축제 (十日市祭典)', '미나미알프스시 고마이 지역', '매년 2월 10일~11일', '에도시대부터 이어져 온 야마나시현의 전통 시장 축제이다. 다양한 전통 공예품과 생활용품, 지역 특산품을 판매하며 수많은 노점이 들어서 지역 주민과 관광객에게 사랑받는 행사이다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 20, 227, 'NULL', '미나미알프스 산악 페스티벌 (南アルプス山岳フェスティバル)', '미나미알프스시 아시안 지역 및 주변 산악 관광지', '매년 가을', '남알프스의 아름다운 자연과 산악 문화를 알리기 위해 개최되는 지역 행사이다. 산악 관광과 자연 체험을 비롯해 지역 특산품과 향토 음식을 소개하는 다양한 프로그램이 진행된다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 20, 227, 'NULL', '미나미알프스 과일 수확 체험 행사', '미나미알프스시 과수원 및 농업 체험장', '매년 6월~10월', '체리와 복숭아, 자두, 포도 등 다양한 과일을 생산하는 미나미알프스시에서 진행되는 계절별 수확 체험 행사이다. 방문객들은 과수원에서 제철 과일을 직접 수확하고 지역 농산물의 풍미를 경험할 수 있다.');
+
+-- [니라사키]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 20, 228, 'NULL', '니라사키 와인 페스타 (にらさきワインフェスタ)', '니라사키시 중심 시가지', '매년 가을', '포도 재배와 와인 생산으로 유명한 니라사키시에서 지역 와인과 농산물을 소개하는 행사이다. 지역 생산자들이 참여해 다양한 와인과 향토 음식을 선보이며 야마나시현의 와인 문화를 체험할 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 20, 228, 'NULL', '니라사키 벚꽃 축제', '니라사키시 와카미야하치만 주변 및 신푸 지역', '매년 3월 하순~4월 중순', '봄철 벚꽃이 만개하는 시기에 개최되는 지역 행사이다. 벚꽃 명소를 중심으로 봄의 풍경을 감상할 수 있으며 지역 주민과 관광객들이 함께 봄철 관광을 즐긴다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 20, 228, 'NULL', '니라사키 불꽃 축제', '니라사키시 가마나시강 주변', '매년 여름', '여름밤 니라사키의 하늘을 화려하게 수놓는 지역 불꽃 행사이다. 가족과 지역 주민들이 함께 모여 불꽃놀이를 감상하며 여름철 지역 축제의 분위기를 즐길 수 있다.');
+
+-- [오시노]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 20, 229, 'NULL', '오시노 핫카이 축제 (忍野八海祭り)', '오시노무라 오시노 핫카이 주변', '매년 8월 8일', '후지산의 눈 녹은 물이 솟아나는 오시노 핫카이를 중심으로 개최되는 지역 축제이다. 전통 공연과 다양한 행사, 불꽃놀이 등이 진행되며 후지산의 자연경관과 일본 전통 축제의 분위기를 함께 즐길 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 20, 229, 'NULL', '오시노 도사이진 축제 (忍野村道祖神祭り)', '오시노무라 마을 내 각 신사 및 지역 거리', '매년 1월 13일~16일', '마을의 평안과 액운 퇴치, 풍년을 기원하는 전통 민속 행사이다. 지역 주민들이 도사이진 신앙에 따라 다양한 의식과 전통 행사를 진행하며 오랜 지역 문화를 계승하고 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 20, 229, 'NULL', '오시노 단풍 축제 (忍野村紅葉まつり)', '오시노무라 쇼텐지 주변', '매년 11월', '가을 단풍이 절정을 이루는 시기에 개최되는 지역 행사이다. 후지산을 배경으로 오시노 마을의 아름다운 자연과 단풍을 감상할 수 있으며 지역의 가을 정취와 관광 명소를 함께 즐길 수 있다.');
+
+-- [후지요시다]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 20, 230, 'NULL', '요시다 화재 축제 (吉田の火祭り)', '후지요시다시 가미요시다 지역 및 기타구치혼구 후지센겐 신사', '매년 8월 26일~27일', '후지산의 분화를 진정시키고 마을의 평안을 기원하는 전통 축제로 일본 3대 기이한 축제 중 하나로 알려져 있다. 거대한 횃불 수십 개에 불을 붙여 거리를 밝히는 장관이 펼쳐지며 오랜 역사와 신앙을 간직한 행사이다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 20, 230, 'NULL', '후지산 개산제 (富士山開山祭)', '후지요시다시 기타구치혼구 후지센겐 신사 및 후지산 요시다 등산로 입구', '매년 7월 1일', '후지산의 여름 등산 시즌 시작을 알리는 전통 행사이다. 산의 안전과 무사 등반을 기원하는 의식이 진행되며 후지산과 깊은 관계를 맺어 온 지역의 산악 신앙과 문화를 경험할 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 20, 230, 'NULL', '하타오리마치 페스티벌 (ハタオリマチフェスティバル)', '후지요시다시 시모요시다 지역', '매년 10월 중순', '직물 산업으로 유명한 후지요시다시의 전통 섬유 문화를 소개하는 축제이다. 지역 직물 공방과 상점들이 참여해 수공예품과 직물 제품을 선보이며 거리 곳곳에서 음악 공연과 먹거리 행사도 함께 진행된다.');
+
+
+--==나가노==
+
+-- [마쓰모토]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 21, 231, 'NULL', '마쓰모토 아메이치 (松本あめ市)', '마쓰모토시 중심 시가지', '매년 1월 둘째 주 주말', '에도시대부터 이어져 온 마쓰모토의 대표적인 신년 전통 행사이다. 사탕과 지역 특산품을 판매하는 장터가 열리며 우에스기군과 다케다군으로 나뉘어 진행하는 소금 쟁탈전과 전통 공연, 퍼레이드 등 다양한 행사를 즐길 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 21, 231, 'NULL', '마쓰모토성 야간 벚꽃 축제 (国宝松本城 夜桜会)', '마쓰모토시 마쓰모토성 본환 정원', '매년 3월 하순~4월 중순', '마쓰모토성 주변에 벚꽃이 만개하는 봄철에 개최되는 행사이다. 약 300그루의 벚꽃이 성 주변을 아름답게 장식하며 밤에는 조명이 설치되어 국보 마쓰모토성과 벚꽃이 어우러진 환상적인 야경을 감상할 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 21, 231, 'NULL', '마쓰모토 본본 축제 (松本ぼんぼん)', '마쓰모토시 중심 상업 지구', '매년 8월 첫째 주 토요일', '마쓰모토를 대표하는 여름 축제로 시민과 단체들이 연을 이루어 전통적인 춤을 추며 시내 중심가를 행진한다. 거리 전체가 보행자 천국으로 운영되며 음악과 춤, 지역 주민들의 열정이 어우러지는 대규모 축제이다.');
+
+-- [가루이자와]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 21, 232, 'NULL', '가루이자와 와카바 축제 (軽井沢若葉まつり)', '가루이자와정 일대 관광 명소 및 자연 산책로', '매년 4월 하순~6월 초순', '신록이 아름다운 봄철 가루이자와에서 개최되는 계절 행사이다. 자연 속 걷기 행사와 스포츠 체험, 지역 문화 프로그램 등이 진행되며 싱그러운 초여름의 자연을 만끽할 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 21, 232, 'NULL', '가루이자와 고원 교회 서머 캔들 나이트 (軽井沢高原教会 サマーキャンドルナイト)', '가루이자와정 가루이자와 고원 교회', '매년 8월', '여름밤 가루이자와 고원 교회에서 수많은 촛불을 밝히는 낭만적인 행사이다. 숲속 교회와 촛불이 어우러져 환상적인 분위기를 연출하며 음악과 다양한 체험 프로그램을 통해 방문객들에게 특별한 여름밤을 선사한다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 21, 232, 'NULL', '가루이자와 윈터 페스티벌 (軽井沢ウインターフェスティバル)', '가루이자와정 중심 시가지 및 주요 관광 명소', '매년 11월~2월', '겨울철 가루이자와를 아름다운 조명으로 장식하는 겨울 축제이다. 거리와 관광 시설 곳곳에 일루미네이션이 설치되며 크리스마스 행사와 겨울철 문화 프로그램, 다양한 지역 이벤트가 함께 진행된다.');
+
+-- [지고쿠다니]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 21, 233, 'NULL', '시부 온천 거리 여름 축제 (渋温泉街夏祭り)', '야마노우치정 시부 온천 거리', '매년 8월 1일~23일경', '오래된 목조 건물과 돌길이 남아 있는 시부 온천 거리에서 개최되는 여름 축제이다. 행사 기간 동안 온천 거리 일부가 보행자 전용으로 운영되며 전통 놀이와 사탕 판매, 다양한 수제 체험 행사 등이 진행된다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 21, 233, 'NULL', '시가고원 단풍 축제 (志賀高原紅葉フェスタ)', '야마노우치정 시가고원 일대', '매년 10월', '시가고원의 아름다운 단풍을 배경으로 개최되는 가을 관광 행사이다. 해발고도가 높은 산악 지역의 단풍과 호수, 산책로를 감상할 수 있으며 지역 특산품 판매와 자연 체험 프로그램 등을 함께 즐길 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 21, 233, 'NULL', '시부 온천 겨울 등불 행사', '야마노우치정 시부 온천 거리', '매년 겨울', '겨울철 온천 마을의 정취를 느낄 수 있는 계절 행사이다. 전통적인 온천 거리와 눈 내린 골목을 배경으로 따뜻한 조명과 겨울 풍경을 감상할 수 있으며 온천 순례와 함께 야마노우치 지역의 겨울 관광을 즐길 수 있다.');
+
+-- [아즈미노]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 21, 234, 'NULL', '아즈미노 신치쿠토 (安曇野神竹灯)', '아즈미노시 호타카 신사', '매년 12월 초순~중순', '호타카 신사 경내에 약 1만 개의 대나무 등롱을 밝혀 신비로운 풍경을 연출하는 겨울 행사이다. 방문객들이 직접 등롱에 불을 밝히는 체험도 가능하며 음악 공연과 지역 먹거리, 수공예품 판매 등도 함께 진행된다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 21, 234, 'NULL', '신슈 아즈미노 음식 감사제 (信州安曇野 食の感謝祭)', '아즈미노시 중심 행사장', '매년 11월', '아즈미노 지역에서 생산되는 쌀과 채소, 과일, 가공식품 등 다양한 먹거리를 소개하는 음식 축제이다. 지역 생산자들이 참여해 신선한 농산물과 향토 음식을 판매하며 무대 공연과 체험 프로그램도 함께 진행된다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 21, 234, 'NULL', '도요시나 후쿠다와라 히키 (豊科福俵曳き)', '아즈미노시 도요시나 지역', '매년 1월 중순', '오곡풍양과 가정의 평안을 기원하는 아즈미노의 전통 소정월 행사이다. 지역 청년들이 약 100kg에 달하는 복을 상징하는 짚단을 끌고 거리를 행진하며 힘찬 구호와 함께 마을의 번영을 기원한다.');
+
+-- [하쿠바]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 21, 235, 'NULL', '하쿠바 핫포오네 불꽃 축제 (白馬八方尾根火祭り)', '하쿠바무라 핫포오네 스키장 주변', '매년 2월', '하쿠바의 겨울 관광 시즌을 대표하는 축제로 스키장 주변에서 다양한 공연과 이벤트가 개최된다. 겨울 스포츠와 지역 문화를 소개하며 밤에는 화려한 불꽃놀이가 펼쳐져 설산을 배경으로 특별한 겨울 풍경을 선사한다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 21, 235, 'NULL', '하쿠바 알프스 꽃 삼매 축제 (白馬アルプス花三昧)', '하쿠바무라 핫포오네 및 이와타케, 쓰가이케 지역', '매년 6월~10월', '북알프스의 웅장한 산맥을 배경으로 고산 식물과 계절별 꽃을 감상할 수 있는 여름철 자연 행사이다. 곤돌라와 리프트를 이용해 고지대 꽃밭을 둘러볼 수 있으며 아름다운 산악 경관과 다양한 자연 체험을 즐길 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 21, 235, 'NULL', '하쿠바 스노 캠프 인 신슈 (スノーキャンプ in 信州)', '하쿠바무라 스키장 및 주변 설원', '매년 12월~3월', '하쿠바의 풍부한 적설량과 아름다운 설산을 활용한 겨울 체험 행사이다. 눈을 활용한 야외 활동과 캠프 프로그램을 통해 겨울 자연을 경험할 수 있으며 가족과 겨울 스포츠 애호가들에게 인기가 높다.');
+
+-- [스와]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 21, 236, 'NULL', '스와코 축제 호상 불꽃놀이 (諏訪湖祭湖上花火大会)', '스와시 스와호수 호반공원', '매년 8월 15일', '일본을 대표하는 대규모 불꽃놀이 축제 중 하나로 스와호수 위에서 화려한 불꽃이 발사된다. 호수의 넓은 수면을 활용한 스타마인과 대형 불꽃 연출이 특징이며 산으로 둘러싸인 호수에 울려 퍼지는 폭발음과 아름다운 야경을 감상할 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 21, 236, 'NULL', '전국 신작 불꽃 챌린지 컵 (全国新作花火チャレンジカップ)', '스와시 스와호수 주변', '매년 여름~가을', '전국의 불꽃 장인들이 참여해 독창적인 신작 불꽃을 선보이는 행사이다. 음악과 불꽃을 결합한 다양한 작품을 감상할 수 있으며 일본 불꽃놀이의 최신 기술과 예술성을 경험할 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 21, 236, 'NULL', '스와코 음악의 저녁 (諏訪湖音楽の夕べ)', '스와시 스와호수 호반공원', '매년 8월 초순', '여름철 스와호수 주변에서 개최되는 야외 음악 행사이다. 호수의 아름다운 풍경을 배경으로 다양한 음악 공연이 펼쳐지며 지역 주민과 관광객들이 함께 여름밤의 낭만을 즐길 수 있다.');
+
+-- [나라이주쿠]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 21, 237, 'NULL', '나라이주쿠바 축제 (奈良井宿場祭)', '시오지리시 나라이주쿠 전통 거리', '매년 6월 첫째 주 주말', '에도시대 나카센도 역참 마을의 역사를 기념하는 전통 축제이다. 축제의 하이라이트인 오차쓰보 도추 행렬에서는 에도시대 도쿠가와 쇼군에게 차를 운반하던 행렬을 재현하며 당시의 의상과 전통적인 거리 풍경을 감상할 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 21, 237, 'NULL', '기소 칠기 축제 (木曽漆器祭)', '시오지리시 기소히라사와 지역', '매년 6월 첫째 주 주말', '일본 전통 칠기 생산지인 기소히라사와에서 개최되는 공예 축제이다. 약 120개의 상점이 참여해 장인들이 제작한 다양한 칠기 제품을 선보이며 전통 공예품 전시와 판매, 지역 문화 체험을 즐길 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 21, 237, 'NULL', '나라이주쿠 겨울 얼음 등불 행사', '시오지리시 나라이주쿠 전통 거리', '매년 겨울', '에도시대의 분위기가 남아 있는 나라이주쿠의 옛 거리에서 겨울 풍경을 즐기는 계절 행사이다. 눈이 쌓인 전통 목조 건물과 거리의 조명이 어우러져 고즈넉한 겨울 풍경을 연출하며 나카센도의 역사적인 분위기를 경험할 수 있다.');
+
+-- [아치무라]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 21, 238, 'NULL', '아치무라 하나모모 축제 (花桃まつり)', '아치무라 쓰키카와 및 하나모모 가도', '매년 4월 중순~5월 초순', '아치무라의 봄을 대표하는 꽃 축제로 마을 곳곳에 약 5,000그루의 하나모모 나무가 꽃을 피운다. 흰색과 분홍색, 붉은색 꽃이 계곡과 도로를 따라 아름답게 펼쳐지며 봄철 지역 특산품 판매와 관광 행사도 진행된다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 21, 238, 'NULL', '일본 제일의 별하늘 나이트 투어 (天空の楽園 日本一の星空ナイトツアー)', '아치무라 헤븐스 소노하라 후지미다이 고원', '매년 4월~다음 해 3월', '일본에서 별이 아름답게 보이는 장소로 유명한 아치무라에서 진행되는 야간 관광 행사이다. 로프웨이를 타고 해발 약 1,400m 지점으로 올라가 빛 공해가 적은 환경에서 밤하늘의 별을 감상할 수 있으며 별자리 해설과 조명 연출 등 다양한 프로그램이 마련된다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 21, 238, 'NULL', '히루가미 온천 여름 축제 (昼神温泉夏祭り)', '아치무라 히루가미 온천 마을', '매년 8월', '산으로 둘러싸인 히루가미 온천 마을에서 개최되는 여름 축제이다. 전통적인 일본 여름 축제 분위기 속에서 지역 공연과 다양한 행사, 먹거리 판매 등을 즐길 수 있으며 온천 관광과 함께 여름철 아치무라의 매력을 경험할 수 있다.');
+
+-- [오부세]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 21, 239, 'NULL', '오부세 안시 축제 (小布施安市)', '오부세정 시가지 및 조코지 주변', '매년 1월 14일~15일경', '오부세에서 오랜 세월 이어져 온 전통 다루마 시장 축제이다. 다양한 크기의 다루마 인형과 복을 기원하는 물품을 판매하는 노점이 들어서며 새해의 건강과 사업 번창, 가정의 평안을 기원하는 지역 전통 행사이다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 21, 239, 'NULL', '오부세 미니 마라톤 (小布施見にマラソン)', '오부세정 시가지 및 주변 농촌 지역', '매년 7월 중순', '오부세의 아름다운 거리와 농촌 풍경을 달리며 즐기는 시민 참여형 마라톤 대회이다. 지역 주민들이 코스 곳곳에서 참가자들을 응원하며 다양한 먹거리와 볼거리를 제공해 달리기와 지역 관광을 함께 경험할 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 21, 239, 'NULL', '오부세 로쿠사이시 (小布施六斎市)', '오부세정 중심 시가지', '매년 10월 하순', '가을 수확철을 맞아 개최되는 오부세의 대표적인 농산물 축제이다. 지역에서 생산된 사과와 포도, 채소 등 신선한 농산물을 판매하며 향토 음식과 야외 공연, 골동품 시장 등 다양한 행사가 진행된다.');
+
+-- [노자와온천]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 21, 240, 'NULL', '노자와온천 도소진 축제 (野沢温泉の道祖神祭り)', '노자와온천촌 도소진 축제장', '매년 1월 15일', '일본 3대 불 축제 중 하나로 알려진 노자와온천의 대표적인 전통 축제이다. 마을 주민들이 거대한 목조 신전을 세우고 액운을 막으며 풍년과 가정의 평안을 기원한다. 밤에는 신전을 둘러싸고 격렬한 불 의식이 펼쳐지는 장관을 볼 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 21, 240, 'NULL', '노자와온천 스키 축제 (野沢温泉スキー祭り)', '노자와온천 스키장 및 온천 마을', '매년 2월', '일본의 대표적인 스키 관광지인 노자와온천에서 개최되는 겨울 스포츠 행사이다. 스키와 스노보드 관련 프로그램을 비롯해 다양한 겨울 체험과 지역 행사가 진행되며 설산을 배경으로 노자와온천만의 겨울 문화를 즐길 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 21, 240, 'NULL', '노자와온천 여름 축제 (野沢温泉夏祭り)', '노자와온천촌 중심 시가지', '매년 8월', '여름철 노자와온천 마을에서 개최되는 지역 축제이다. 전통 공연과 거리 행사, 지역 주민들이 참여하는 다양한 프로그램이 진행되며 온천 마을 특유의 정겨운 분위기와 일본 여름 축제 문화를 경험할 수 있다.');
+
+
+-- ===기후===
+-- [다카야마]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 22, 241, 'NULL', '봄의 다카야마 축제 (春の高山祭)', '다카야마시 히에 신사 및 시가지', '매년 4월 14일~15일', '일본 3대 아름다운 축제 중 하나로 꼽히는 다카야마의 대표적인 봄 축제이다. 화려하게 장식된 전통 수레와 정교한 가라쿠리 인형 공연, 전통 행렬이 펼쳐지며 밤에는 등불을 밝힌 수레가 거리를 누비는 야제도 진행된다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 22, 241, 'NULL', '가을의 다카야마 축제 (秋の高山祭)', '다카야마시 사쿠라야마 하치만구 및 시가지', '매년 10월 9일~10일', '사쿠라야마 하치만구의 가을 예대제로 화려하게 장식된 11대의 축제 수레가 거리에 등장한다. 전통 행렬과 가라쿠리 인형 공연이 펼쳐지며 밤에는 수레에 등불을 밝혀 다카야마의 역사적인 거리와 어우러지는 환상적인 풍경을 연출한다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 22, 241, 'NULL', '다카야마 봄의 아침시장 축제', '다카야마시 미야가와 아침시장 및 진야마에 아침시장', '매년 봄~가을', '다카야마의 대표적인 관광 명소인 아침시장에서 지역 주민과 생산자들이 직접 참여하는 전통 시장 행사이다. 신선한 농산물과 향토 식품, 수공예품 등을 판매하며 지역의 생활문화와 특산물을 경험할 수 있다.');
+
+-- [시라카와고]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 22, 242, 'NULL', '시라카와고 도부로쿠 축제 (どぶろく祭)', '시라카와무라 하치만 신사 및 오기마치 주변', '매년 9월 하순~10월 중순', '세계문화유산 시라카와고에서 풍작과 마을의 평안을 기원하며 열리는 전통 축제이다. 신사에서 전통 의식이 진행되고 지역에서 빚은 탁주인 도부로쿠를 맛볼 수 있으며 사자춤과 전통 공연도 함께 펼쳐진다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 22, 242, 'NULL', '시라카와고 겨울 라이트업 (白川郷ライトアップ)', '시라카와무라 오기마치 갓쇼즈쿠리 마을', '매년 1월~2월 중 지정일', '눈으로 뒤덮인 갓쇼즈쿠리 전통 가옥에 조명을 밝혀 마을 전체를 환상적인 겨울 풍경으로 만드는 행사이다. 세계문화유산으로 지정된 전통 마을과 새하얀 설경, 따뜻한 조명이 어우러져 시라카와고를 대표하는 겨울 관광 행사로 알려져 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 22, 242, 'NULL', '시라카와고 문화재 방수 훈련 (白川郷一斉放水)', '시라카와무라 오기마치 갓쇼즈쿠리 마을', '매년 11월 초순', '갓쇼즈쿠리 전통 가옥을 화재로부터 보호하기 위해 실시하는 방수 훈련이다. 마을 곳곳에 설치된 방수 설비에서 일제히 물을 뿜어 올리는 장관을 볼 수 있으며 세계문화유산의 보존과 지역 주민들의 문화재 보호 의식을 알리는 행사이다.');
+
+-- [게로온천]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 22, 243, 'NULL', '게로 온천 축제 (下呂温泉まつり)', '게로시 게로 온천 시가지 및 히다강 주변', '매년 8월 1일~4일', '게로 온천을 대표하는 여름 축제로 용신이 빛과 불꽃 속에서 춤추는 용신 불 축제를 비롯해 온천 미코시 행렬과 게로 오도리 등이 진행된다. 지역 주민과 관광객이 함께 참여하며 게로 온천의 역사와 문화를 즐길 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 22, 243, 'NULL', '게로 온천 불꽃 뮤지컬 여름 공연 (下呂温泉花火ミュージカル夏公演)', '게로시 히다강 하천 부지', '매년 8월 3일경', '음악과 불꽃을 결합한 게로 온천의 대표적인 여름 야간 행사이다. 유명 불꽃 장인들이 제작한 화려한 불꽃이 음악의 리듬에 맞춰 밤하늘을 수놓으며 히다강 주변에서 특별한 여름밤을 즐길 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 22, 243, 'NULL', '게로 온천 불꽃 이야기 (下呂温泉花火物語)', '게로시 게로 온천 시가지 및 히다강 주변', '매년 1월~3월 토요일', '겨울철 게로 온천에서 개최되는 계절별 불꽃놀이 행사이다. 매회 다른 테마를 바탕으로 다양한 색상과 형태의 불꽃을 선보이며 겨울 온천 여행과 함께 아름다운 야경을 감상할 수 있다.');
+
+-- [히다후루카와]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 22, 244, 'NULL', '후루카와 축제 (古川祭)', '히다시 후루카와초 시가지 및 기에타 와카미야 신사', '매년 4월 19일~20일', '일본 중요무형민속문화재로 지정된 히다후루카와의 대표적인 전통 축제이다. 화려하게 장식된 축제 수레와 밤에 펼쳐지는 오카시라 행렬, 수많은 남성들이 거대한 북을 둘러싸고 펼치는 오코시 다이코 공연이 유명하다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 22, 244, 'NULL', '히다후루카와 여우불 축제 (飛騨古川きつね火まつり)', '히다시 후루카와초 시가지 및 마쓰리 광장', '매년 9월 하순', '여우 신부의 혼례 이야기를 현대적으로 재현한 히다후루카와의 가을 전통 축제이다. 여우로 분장한 신랑과 신부가 등불을 든 행렬과 함께 마을을 행진하며 풍년과 가정의 평안, 사업 번창을 기원한다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 22, 244, 'NULL', '히다후루카와 세토가와 잉어 축제', '히다시 후루카와초 세토가와 및 시가지', '매년 4월~6월', '후루카와의 상징적인 관광 명소인 세토가와에 화려한 색상의 잉어들이 헤엄치는 봄철 계절 행사이다. 하얀 흙벽 창고와 전통적인 거리 풍경을 배경으로 잉어들이 물살을 가르는 모습을 감상할 수 있으며 지역의 역사적인 수로 문화를 알리는 관광 행사이다.');
+
+-- [세키]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 22, 245, 'NULL', '세키 칼 축제 (関市刃物まつり)', '세키시 혼마치 거리 및 세키 시가지', '매년 10월 스포츠의 날 전 토요일~일요일', '일본을 대표하는 칼의 도시 세키에서 개최되는 대규모 전통 산업 축제이다. 약 40개 이상의 칼 제조업체가 참여하는 칼 대할인 시장을 비롯해 일본도 단련 시연과 칼 연마 기술 시연, 검술 공연 등 다양한 행사가 펼쳐진다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 22, 245, 'NULL', '세키 일본도 단련 공개 행사 (古式日本刀鍛錬)', '세키시 세키 단련 전승관', '매월 지정된 일요일', '700년 이상의 역사를 자랑하는 세키의 일본도 제작 기술을 공개하는 전통 행사이다. 장인들이 뜨거운 철을 망치로 두드리고 접쇠하는 전통적인 일본도 제작 과정을 직접 선보이며 일본 도검 문화와 장인 정신을 경험할 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 22, 245, 'NULL', '세키 등불 축제 (関市民花火大会)', '세키시 쓰보가와 하천 주변', '매년 여름', '세키 지역 주민과 관광객이 함께 즐기는 여름철 불꽃놀이 행사이다. 강변을 배경으로 다채로운 불꽃이 밤하늘을 수놓으며 지역의 여름 분위기를 한층 뜨겁게 만든다.');
+
+-- [미노]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 22, 246, 'NULL', '미노 축제 (美濃まつり)', '미노시 하치만 신사 및 우다쓰 거리', '매년 4월 둘째 주 토요일~일요일', '미노시의 봄을 대표하는 전통 축제로 화려하게 장식된 하나미코시가 거리를 행진한다. 전통 의상을 입은 참가자들이 축제에 참여하며 지역의 역사와 문화를 느낄 수 있는 다양한 공연과 행사가 함께 진행된다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 22, 246, 'NULL', '미노 와시 아카리 아트전 (美濃和紙あかりアート展)', '미노시 우다쓰가 있는 거리', '매년 가을', '일본 전통 종이인 미노 와시를 활용해 제작한 다양한 등불 작품을 전시하는 예술 축제이다. 역사적인 우다쓰 거리 곳곳에 독창적인 조명 작품이 설치되어 전통 건축물과 현대 예술이 어우러지는 환상적인 야간 경관을 연출한다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 22, 246, 'NULL', '미노 와시 종이 축제', '미노시 미노 와시노사토 회관 및 시가지', '매년 가을~겨울', '1300년 이상의 역사를 지닌 미노 와시의 전통을 알리는 문화 행사이다. 전통 종이 제작 체험과 공예품 전시, 지역 특산품 판매 등이 진행되며 장인들의 섬세한 기술과 일본 전통 종이의 매력을 직접 경험할 수 있다.');
+
+-- [나카쓰가와]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 22, 247, 'NULL', '나카센도 마고메 슈쿠바 축제 (中山道馬籠宿場まつり)', '나카쓰가와시 마고메주쿠 및 시마다 공원', '매년 11월', '에도시대 나카센도의 역참 마을이었던 마고메주쿠에서 개최되는 가을 축제이다. 전통적인 돌길과 목조 건물이 남아 있는 거리에 등불을 밝히는 아카리 가이도가 진행되며 단풍으로 물든 마을의 아름다운 야간 풍경을 감상할 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 22, 247, 'NULL', '나카쓰가와 축제 (中津川おいでん祭)', '나카쓰가와시 JR 나카쓰가와역 주변 및 시가지', '매년 8월 초순', '나카쓰가와를 대표하는 여름 시민 축제로 지역 주민들이 참여하는 춤과 퍼레이드가 펼쳐진다. 전통 공연과 다양한 먹거리 노점, 지역 문화 행사가 함께 진행되며 활기찬 일본 여름 축제 분위기를 즐길 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 22, 247, 'NULL', '쓰케치 협곡 단풍 축제', '나카쓰가와시 쓰케치 협곡 및 주변 관광 지역', '매년 10월 하순~11월 중순', '기후현의 아름다운 단풍 명소인 쓰케치 협곡에서 가을철 자연경관을 즐기는 계절 행사이다. 맑은 계곡물과 기암괴석, 붉고 노랗게 물든 단풍이 어우러지며 주변 산책로와 관광 시설에서 가을철 지역 특산물과 자연 체험을 즐길 수 있다.');
+
+-- [에나]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 22, 248, 'NULL', '에나쿄 벚꽃 축제 (恵那峡さくらまつり)', '에나시 에나쿄 공원 및 에나쿄 주변', '매년 3월 하순~4월 초순', '에나쿄의 아름다운 호수와 벚꽃을 함께 즐길 수 있는 봄철 대표 관광 행사이다. 호수 주변에 만개한 벚꽃을 감상할 수 있으며 지역 특산품 판매와 다양한 체험 프로그램 등이 마련되어 봄철 관광객들에게 인기가 높다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 22, 248, 'NULL', '이와무라 성하마을 축제 (いわむら城下町まつり)', '에나시 이와무라 성하마을 전통 거리', '매년 가을', '에도시대의 전통적인 거리 풍경이 남아 있는 이와무라 성하마을에서 개최되는 지역 문화 축제이다. 역사적인 건물과 상점가를 중심으로 전통 공연과 지역 특산품 판매, 다양한 체험 행사가 진행되며 옛 일본의 생활문화를 경험할 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 22, 248, 'NULL', '에나쿄 불꽃놀이 대회 (恵那峡花火大会)', '에나시 에나쿄 주변', '매년 여름', '에나쿄의 아름다운 호수를 배경으로 개최되는 여름철 불꽃놀이 행사이다. 호수 위로 펼쳐지는 다채로운 불꽃과 주변 산들의 야경이 어우러져 환상적인 풍경을 연출하며 여름철 에나 지역의 대표적인 관광 행사로 알려져 있다.');
+
+-- [구조하치만]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 22, 249, 'NULL', '구조 오도리 (郡上おどり)', '구조시 구조하치만 시가지 및 야외 춤 행사장', '매년 7월 중순~9월 초순', '일본 3대 본오도리 중 하나로 꼽히는 전통 춤 축제이다. 여름철 약 두 달 동안 다양한 장소에서 개최되며 특히 8월 중순 오봉 기간에는 밤새도록 춤을 추는 철야 오도리가 진행된다. 참가자와 관광객이 함께 전통 음악에 맞춰 춤을 즐길 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 22, 249, 'NULL', '구조하치만 가을 축제 (郡上八幡秋祭り)', '구조시 구조하치만 시가지 및 신사 주변', '매년 가을', '구조하치만의 전통적인 가을 지역 행사로 마을의 풍요와 평안을 기원하는 신사 의식과 지역 주민들의 전통 공연이 펼쳐진다. 오래된 성하마을의 거리와 전통 건축물을 배경으로 지역 특유의 축제 분위기를 경험할 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 22, 249, 'NULL', '구조하치만성 단풍 축제 (郡上八幡城もみじまつり)', '구조시 구조하치만성 및 성 주변', '매년 11월', '일본에서 가장 오래된 목조 재건 성 중 하나인 구조하치만성에서 개최되는 가을철 관광 행사이다. 성 주변의 단풍이 붉게 물들며 야간에는 조명으로 성과 단풍을 아름답게 연출한다. 역사적인 성곽과 가을 자연경관을 함께 감상할 수 있다.');
+
+-- [이케다]
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 22, 250, 'NULL', '가마마 계곡 벚꽃 축제 (霞間ヶ渓さくらまつり)', '이케다초 가마마 계곡 및 주변 벚꽃 명소', '매년 3월 하순~4월 초순', '일본 벚꽃 명소 100선에 선정된 가마마 계곡에서 개최되는 봄철 관광 행사이다. 산기슭을 따라 약 1,500그루의 벚나무가 꽃을 피우며 다양한 종류의 벚꽃이 순차적으로 개화해 아름다운 봄 풍경을 감상할 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 22, 250, 'NULL', '이케다 온천 지역 행사 (池田温泉イベント)', '이케다초 이케다 온천 및 주변 시설', '연중 지정일', '천연 온천으로 유명한 이케다 온천에서 지역 주민과 관광객을 위해 진행하는 계절별 행사이다. 지역 특산품 판매와 온천 관련 체험, 가족 단위 방문객을 위한 프로그램 등이 마련되어 온천과 지역 관광을 함께 즐길 수 있다.');
+INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 22, 250, 'NULL', '이케다산 수국 축제', '이케다초 이케다산 기슭 및 수국 명소', '매년 6월', '초여름 이케다산 기슭을 아름답게 수놓는 수국을 감상하는 계절 관광 행사이다. 푸른 산과 다채로운 색상의 수국이 어우러지는 풍경이 특징이며 산책과 사진 촬영을 즐기려는 관광객들이 방문한다.');
+
+
+
+
+
+
+
+
 
 
 select * from EVENT;
-UPDATE EVENT
-SET E_BA_NO = 28,
-    E_SA_NO = 40
-where e_name like '하베스트 힐 계절 꽃 축제';
-
-SELECT E_BA_NO, E_SA_NO, COUNT(*) AS EVENT_COUNT
-FROM EVENT
-WHERE E_BA_NO = 2
-GROUP BY E_BA_NO, E_SA_NO
-ORDER BY E_SA_NO;
-
-SELECT *
-FROM SMALL_AREA
-WHERE SA_NO IN (1, 2, 21, 22, 23, 24, 25, 26, 27, 28)
-ORDER BY SA_NO;
