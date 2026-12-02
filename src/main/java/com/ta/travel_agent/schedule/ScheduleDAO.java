@@ -23,10 +23,11 @@ public class ScheduleDAO {
         try {
             ss = MyBatis.connect();
 
+            String id = UserDAO.getUserInfo(req).getU_id();
+
             Map<String, String> params = new HashMap<>();
             params.put("r_no", req.getParameter("r_no"));
-//            params.put("u_id", req.getParameter("u_id"));
-            params.put("u_id", "bo");
+            params.put("u_id", id);
             params.put("title", req.getParameter("title"));
             params.put("startDate", req.getParameter("startDate"));
             params.put("endDate", req.getParameter("endDate"));
