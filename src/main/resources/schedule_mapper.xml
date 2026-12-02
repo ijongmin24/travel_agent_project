@@ -30,7 +30,7 @@
 
     <!-- addSpot 이후 전제 -->
     <insert id="addSchedulePlace">
-        insert into schedule_place values(schedule_place_seq.nextval, #{s_no}, #{spot_no}, #{visit_order}, 0)
+        insert into schedule_place values(schedule_place_seq.nextval, #{s_no}, #{spot_no}, #{visit_order}, #{spot_price})
     </insert>
 
     <!-- 일정 조회 -->
@@ -77,16 +77,6 @@
         select count(*) from schedule_place where s_p_s_no = #{s_no}
     </select>
 
-<!--    추후 삭제 예정-->
-    <select id="getSpots" resultType="com.ta.travel_agent.schedule.spot.ScheduleSpotDTO">
-        select *
-        from schedule_place, spot, schedule
-        where s_p_spot_no = spot_no
-        and s_no = s_p_s_no
-        and s_t_no = #{t_no}
-        order by s_day, s_p_visit_order asc
-    </select>
-
     <select id="getSchedule" resultType="com.ta.travel_agent.schedule.spot.ScheduleDTO">
         select *
         from schedule
@@ -100,6 +90,12 @@
         where s_p_spot_no = spot_no
         and s_p_s_no = #{s_no}
         order by s_p_visit_order asc
+    </select>
+
+    <select id="getTotalPriceFromSchedule" resultType="java.lang.Integer">
+        select sum(s_p_price)
+        from schedule_place
+        where s_p_s_no = #{s_no}
     </select>
 
     <!-- 일정 추가 Day 추가 -->
@@ -128,6 +124,42 @@
     <insert id="addDay">
         insert into Schedule values(schedule_seq.nextval, #{t_no}, #{date}, #{day})
     </insert>
+
+    <!-- 일정 수정 -->
+
+    <update id="updateVisitOrder">
+        update schedule_place
+        set s_p_visit_order = #{order}
+        where s_p_spot_no = #{spotNo}
+            and s_p_s_no = #{s_no}
+    </update>
+
+    <select id="getVisitOrder" resultType="java.lang.Integer">
+        select s_p_visit_order
+        from schedule_place
+        where s_p_s_no = #{s_no}
+            and s_p_spot_no = #{spot_no}
+    </select>
+
+    <delete id="deleteSchedulePlace">
+        DELETE schedule_place
+        WHERE s_p_s_no = #{s_no}
+        AND s_p_spot_no = #{spot_no}
+    </delete>
+
+    <update id="updateVisitOrderAfterDelete">
+        UPDATE schedule_place
+        SET s_p_visit_order = s_p_visit_order - 1
+        WHERE s_p_s_no = #{s_no}
+        AND s_p_visit_order > #{visit_order}
+    </update>
+
+    <update id="updatePrice">
+        update Schedule_place
+        set s_p_price = #{updated_price}
+        where s_p_s_no = #{s_no}
+            and s_p_spot_no = #{spot_no}
+    </update>
 
 </mapper>
 

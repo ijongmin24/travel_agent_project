@@ -26,8 +26,6 @@ const url = new URL(window.location.href);
 const data = {};
 
 let map;
-// let center = initRegion();
-// {lat: -34.397, lng: 150.644};
 
 const regions = [
     // 1. 홋카이도
@@ -198,7 +196,6 @@ async function suggestAutoComplete() {
                 map.setZoom(16);
 
                 $('#place').val(place.displayName);
-                $('#memo').val(place.formattedAddress);
             });
 
             suggestions.appendChild(div);
@@ -281,16 +278,15 @@ async function findPlaces(query) {
         let firstPlace = places[0];
         selectPlace(firstPlace);
         $('#place').val(firstPlace.displayName);
-        let memo = `
-            id : ${firstPlace.id}\n
-            latitude : ${firstPlace.location.toJSON().lat}\n
-            longitude : ${firstPlace.location.toJSON().lng}\n
-            주소 : ${firstPlace.formattedAddress}\n
-            전화 번호 : ${firstPlace.nationalPhoneNumber}\n
-            카테고리 (영어) : ${firstPlace.primaryType}\n
-            type : ${firstPlace.types.join(', ')}\n
-        `
-        $('#memo').val(memo);
+        // let memo = `
+        //     id : ${firstPlace.id}\n
+        //     latitude : ${firstPlace.location.toJSON().lat}\n
+        //     longitude : ${firstPlace.location.toJSON().lng}\n
+        //     주소 : ${firstPlace.formattedAddress}\n
+        //     전화 번호 : ${firstPlace.nationalPhoneNumber}\n
+        //     카테고리 (영어) : ${firstPlace.primaryType}\n
+        //     type : ${firstPlace.types.join(', ')}\n
+        // `
 
         places.forEach((place) => {
 
@@ -309,7 +305,6 @@ async function findPlaces(query) {
                 updateInfoWindow(place.displayName, place.formattedAddress, marker);
 
                 $('#place').val(place.displayName);
-                $('#memo').val(place.formattedAddress);
             });
 
             if (place.location != null) {

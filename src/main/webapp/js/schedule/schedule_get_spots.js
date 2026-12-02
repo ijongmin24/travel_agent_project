@@ -19,9 +19,9 @@ function initPlace(spot) {
     }
 }
 
-function renderAddSpot(s_no) {
+function renderAddSpot(s_no, s_date) {
     if (!window.location.pathname.includes("schedule/detail")) {
-        return `<button class="add-spot" data-s_no="${s_no}">+</button>`
+        return `<button class="add-spot" data-s_no="${s_no}" data-s_date="${s_date}">+</button>`
     }
     return "";
 }
@@ -29,10 +29,14 @@ function renderAddSpot(s_no) {
 async function handleViewPlace(dom) {
     // detail db에서 가져오기
 
+    const s_date = $(dom).data("s_date");
+    const s_no = $(dom).data("s_no");
+
     const spot_no = $(dom).data("spot_no");
     const spot_name = $(dom).data("spot_name");
     const spot_address = $(dom).data("spot_address");
     const spot_spotcode = $(dom).data("spot_spotcode");
+    const spot_price = $(dom).data("spot_price");
 
     const latitude = $(dom).data("spot_latitude");
     const longitude = $(dom).data("spot_longitude");
@@ -59,15 +63,48 @@ async function handleViewPlace(dom) {
         console.warn("Google Maps 기능을 사용할 수 없습니다.", error);
     }
 
+    // 오른쪽 창에 입력
+    $('#date').val(s_date);
     $('#place').val(spot_name);
-    $('#memo').val(spot_address);
+    $('#price').val(spot_price);
+
+    if( $("#delete-spot-btn") ){
+        $("#delete-spot-btn").data("s_no", s_no );
+        $("#delete-spot-btn").data("spot_no", spot_no );
+        $("#delete-spot-btn").prop("disabled", false);
+        $("#add-spot-btn").prop("disabled", true);
+    }
+
+    if( $("#update-spot-btn") ){
+        $("#update-spot-btn").data("s_no", s_no );
+        $("#update-spot-btn").data("spot_no", spot_no );
+        $("#update-spot-btn").prop("disabled", false);
+    }
 }
 
-function renderSpot(spots) {
+function renderButton(v){
+    if (!window.location.pathname.includes("schedule/detail")) {
+        return `
+            <span class="drag-handle">⠿</span>
+            <span class="point-icon">${v.s_p_visit_order}</span>
+            <span>${v.spot_name}</span>
+        `;
+    }
+    return `
+        <span class="point-icon">${v.s_p_visit_order}</span>
+        <span>${v.spot_name}</span>
+    `;
+}
+
+function renderSpot(spots, s_no, s_date) {
+    console.log(spots, s_no)
 
     return spots.map((v) => {
         return `
             <button class="route-point spot-item"
+                data-s_date="${s_date}"
+                data-s_no="${s_no}"
+                data-spot_price="${v.s_p_price}"
                 data-spot_no="${v.spot_no}"
                 data-spot_name="${v.spot_name}"
                 data-spot_address="${v.spot_address}"
@@ -79,8 +116,7 @@ function renderSpot(spots) {
                 data-spot_category="${v.spot_category}"
                 data-spot_subcategory="${v.spot_subcategory}"
             >
-                <span class="point-icon">${v.s_p_visit_order}</span>
-                <span>${v.spot_name}</span>
+                ${renderButton(v)}
             </button>
         `
     }).join('');
@@ -114,7 +150,7 @@ function getSpots() {
 
 
             all_spot_list.append(`
-                    <div class="route-container">
+                <div class="route-container">
                     <div>day ${v.s_day} ${formatDate(v.s_date)}</div>
                     <button class="route-point start" id="dep">
                         <span class="point-icon">S</span>
@@ -122,10 +158,10 @@ function getSpots() {
                     </button>
         
                     <div class="spot-list">
-                        ${renderSpot(v.spotList)}
+                        ${renderSpot(v.spotList, v.s_no, formatDate(v.s_date))}
                     </div>
         
-                    ${renderAddSpot(v.s_no)}
+                    ${renderAddSpot(v.s_no, formatDate(v.s_date))}
         
                     <div class="route-line"></div>
         
@@ -145,6 +181,11 @@ function getSpots() {
                 <button class="add-day-btn" onclick="addDay()">+</button>
             `);
         }
+
+        let totalPrice = Number(res.totalPrice);
+        $("#total-price").text(totalPrice + "원")
+
+        // 추후 날짜 별 비용 합계 구하고 싶으면 res.spots.s_price 참조
 
         initPlace(res.spots[0].spotList[0])
 
@@ -169,6 +210,30 @@ function addDay() {
     })
 }
 
+function updateSpotOrder(order) {
+
+    fetch("/spot/order", {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify(order)
+    })
+        .then(res => {
+            if (!res.ok) {
+                throw new Error("순서 변경 실패");
+            }
+            return res.json();
+        })
+        .then(data => {
+            getSpots();
+        })
+        .catch(error => {
+            console.error(error);
+            alert("일정 순서 변경에 실패했습니다.");
+        });
+}
+
 function addEventSpotList() {
     if (document.querySelector(".spot-list")) {
         document.querySelectorAll(".spot-list").forEach((btn) => {
@@ -190,11 +255,51 @@ function addEventSpotList() {
         })
     }
 
+    if (!window.location.pathname.includes("schedule/detail")) {
+        document.querySelectorAll(".spot-list").forEach(list => {
+
+            new Sortable(list, {
+                animation: 150,
+
+                // 핸들을 잡았을 때만 드래그 가능
+                handle: ".drag-handle",
+
+                // 드래그 중 CSS 클래스
+                ghostClass: "sortable-ghost",
+
+                // 드래그 시작 시
+                onStart: function (evt) {
+                    console.log("드래그 시작");
+                },
+
+                // 드래그 종료 시
+                onEnd: function (evt) {
+
+                    const items = [...evt.to.children];
+
+                    console.log(items[0].dataset);
+                    const order = items.map((item, index) => ({
+                        spotNo: item.dataset.spot_no,
+                        s_no: item.dataset.s_no,
+                        order: index + 1
+                    }));
+
+                    console.log(order);
+
+                    // 서버에 변경된 순서 전달
+                    updateSpotOrder(order);
+                }
+            });
+
+        });
+    }
+
     if (document.querySelectorAll(".add-spot")) {
         document.querySelectorAll(".add-spot").forEach(btn => {
             btn.addEventListener("click", (e) => {
 
                 console.log($(e.currentTarget).data("s_no"));
+                console.log($(e.currentTarget).data("s_date"));
 
                 document.querySelectorAll(".spot-item")
                     .forEach(item => item.classList.remove("active"));
@@ -204,9 +309,15 @@ function addEventSpotList() {
                 const btn = e.target.closest(".add-spot");
                 btn.classList.add("active");
 
+                // 오른쪽 창에 입력
                 $("#place").val("");
-                $("#memo").val("");
+                $("#date").val($(e.currentTarget).data("s_date"));
+                $("#price").val(0);
+
                 $("#add-spot-btn").data("s_no", $(e.currentTarget).data("s_no"));
+                $("#add-spot-btn").prop("disabled", false);
+                $("#delete-spot-btn").prop("disabled", true);
+                $("#update-spot-btn").prop("disabled", true);
             })
         })
     }

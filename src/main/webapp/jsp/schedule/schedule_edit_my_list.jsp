@@ -28,7 +28,7 @@
                 <div>${t.t_end_date}</div>
                 <div>${t.t_created_date}</div>
                 <div>${t.t_updated_date}</div>
-                <button onclick="location.href = '/schedule/add/main?t_no=' + ${t.t_no} ">수정하기</button>
+                <button onclick="location.href = '/schedule/add/main?t_no=' + ${t.t_no} + '&r_no=' + ${t.t_r_no}">수정하기</button>
             </div>
         </c:forEach>
     </div>
