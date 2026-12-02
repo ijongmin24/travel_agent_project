@@ -4,7 +4,14 @@ import com.ta.travel_agent.MyBatis;
 import org.apache.ibatis.session.SqlSession;
 
 import javax.servlet.http.HttpServletRequest;
+import javax.servlet.http.HttpServletResponse;
+import java.io.IOException;
+import java.io.InputStream;
+import java.net.HttpURLConnection;
+import java.net.URL;
+import java.net.URLEncoder;
 import java.util.List;
+import java.util.Properties;
 
 public class InfoDAO {
     // 관광지 메인화면 HOT 게시물
@@ -119,5 +126,42 @@ public class InfoDAO {
                 ss.close();
             }
         }
+    }
+
+    public static void getRestaurants(HttpServletRequest request, HttpServletResponse response) {
+        Properties properties = new Properties();
+
+        InputStream input = InfoDAO.class
+                .getClassLoader()
+                .getResourceAsStream("db.properties");
+
+        try {
+            properties.load(input);
+            String apiKey = properties.getProperty("hotpepper");
+            System.out.println(apiKey);
+            String addr = request.getParameter("address");
+            System.out.println(addr);
+            String url = "http://webservice.recruit.co.jp/hotpepper/gourmet/v1/"
+                    + "?count=10&key=" + URLEncoder.encode(apiKey, "UTF-8")
+                    + "&address=" + URLEncoder.encode(addr, "UTF-8")
+                    + "&format=json";
+
+            URL apiUrl = new URL(url);
+
+            HttpURLConnection conn =
+                    (HttpURLConnection) apiUrl.openConnection();
+
+            conn.setRequestMethod("GET");
+
+            response.setContentType("application/json;charset=UTF-8");
+            try (InputStream in = conn.getInputStream()) {
+                in.transferTo(response.getOutputStream());
+            } finally {
+                conn.disconnect();
+            }
+        } catch (IOException e) {
+            throw new RuntimeException(e);
+        }
+
     }
 }

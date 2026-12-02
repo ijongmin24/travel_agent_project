@@ -11,12 +11,19 @@ import java.io.IOException;
 public class InfoEventC extends HttpServlet {
 
     public void doGet(HttpServletRequest request, HttpServletResponse response) throws IOException, ServletException {
-        InfoDAO.viewBA(request);
-        InfoDAO.viewSA(request);
-        InfoDAO.viewEvent(request);
 
-        request.setAttribute("content", "jsp/info/info_event.jsp");
-        request.getRequestDispatcher("/index.jsp").forward(request,response);
+        if (request.getParameter("r_no") == null || request.getParameter("r_no").equals("")) {
+            request.setAttribute("content", "jsp/info/info_error.jsp");
+            request.getRequestDispatcher("/index.jsp").forward(request, response);
+        } else {
+            InfoDAO.viewBA(request);
+            InfoDAO.viewSA(request);
+            InfoDAO.viewEvent(request);
+
+            request.setAttribute("content", "jsp/info/info_event.jsp");
+            request.getRequestDispatcher("/index.jsp").forward(request, response);
+        }
     }
+
 
 }

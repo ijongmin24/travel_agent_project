@@ -24,32 +24,35 @@
 </div>
 
 <%-- 가게 정보 --%>
-<div>
-    <c:forEach items="${viewRes}" var="sa">
-        <div class="sa_names">${sa.sa_name}</div>
+<div style="display: flex">
+    <c:forEach items="${viewRes}" var="sa" varStatus="st">
+        <div class="sa_names" data-jp-name="${sa.sa_jp_name}">${sa.sa_name}</div>
 
-        <c:forEach items="${sa.restaurants}" var="r">
-            <div class="area-info">
-                    <%-- 가게 사진 --%>
-                <div class="area-img">
-                    <img src="${r.rs_img}">
-                </div>
-                    <%-- 가게 이름 + 설명 --%>
-                <div class="area-details">
-                    <div class="area-name">${r.rs_name}</div>
-                    <div class="res-description">
-                        <div>가게위치: ${r.rs_place}</div>
-                        <div>영업시간: ${r.rs_time}</div>
-                        <div>가게전화: ${r.rs_call}</div>
-                        <div>기타정보: ${r.rs_info}</div>
-                    </div>
-                </div>
-            </div>
+<%--        <c:forEach items="${sa.restaurants}" var="r">--%>
+<%--            <div class="area-info">--%>
+<%--                    &lt;%&ndash; 가게 사진 &ndash;%&gt;--%>
+<%--                <div class="area-img">--%>
+<%--                    <img src="${r.rs_img}">--%>
+<%--                </div>--%>
+<%--                    &lt;%&ndash; 가게 이름 + 설명 &ndash;%&gt;--%>
+<%--                <div class="area-details">--%>
+<%--                    <div class="area-name">${r.rs_name}</div>--%>
+<%--                    <div class="res-description">--%>
+<%--                        <div>가게위치: ${r.rs_place}</div>--%>
+<%--                        <div>영업시간: ${r.rs_time}</div>--%>
+<%--                        <div>가게전화: ${r.rs_call}</div>--%>
+<%--                        <div>기타정보: ${r.rs_info}</div>--%>
+<%--                    </div>--%>
+<%--                </div>--%>
+<%--            </div>--%>
 
-        </c:forEach>
+<%--        </c:forEach>--%>
     </c:forEach>
 </div>
+    <div class="restaurant-wrap"></div>
 
 
 </body>
+<script src="/js/config.js"></script>
+<script src="/js/info/temp2.js"></script>
 </html>
