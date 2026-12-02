@@ -26,8 +26,8 @@
     </insert>
 
     <select id="getBoard" resultType="com.ta.travel_agent.board.BoardDTO">
-        select board.b_no, b_u_id, r_name, b_title, b_like, b_scrap, b_view, B_CREATED_DATE
-        from board, region,
+        select board.b_no, users.u_name, r_name, b_title, b_like, b_scrap, b_view, B_CREATED_DATE
+        from board, region, users,
         (select b_no, count(*) as b_like
         From BOARD,
         Board_like
@@ -39,6 +39,7 @@
         where b_no = B_S_B_NO
         group by b_no) board_scrap
         where B_REGION_NO = r_no
+        and board.b_u_id = users.u_id
         and board.b_no = board_like.B_NO(+)
         and board.b_no = board_scrap.B_NO(+)
         and board.b_status = 'Y'
@@ -95,17 +96,20 @@
         #{c_u_id})
     </insert>
 
-<!--    -->
+<!--  댓글 조회  -->
     <select id="selectComment" resultType="com.ta.travel_agent.board.CommentsDTO">
-        select *
-        from comments
-        where c_b_no = #{value}
+        select
+        c.*,
+        u.u_name as u_name
+        from comments c, users u
+        where c.c_u_id = u.u_id
+        and c_b_no = #{value}
         and c_parent_comment is null
         and c_status = 'Y'
         ORDER BY c_created_date DESC, c_no DESC
     </select>
 
-<!--    대댓글 -->
+<!--    대댓글 입력 -->
     <insert id="addReply">
         insert into COMMENTS
         values (comments_seq.nextval,#{c_content}, sysdate,
@@ -113,11 +117,14 @@
         #{c_u_id})
     </insert>
 
-<!--    대댓글 -->
+<!--    대댓글 조회 -->
     <select id="replyComment" resultType="com.ta.travel_agent.board.CommentsDTO">
-        select *
-        from comments
-        where c_parent_comment = #{value}
+        select
+        c.*,
+        u.u_name as u_name
+        from comments c, users u
+        where c.c_u_id = u.u_id
+        and c_parent_comment = #{value}
         and c_status = 'Y'
         order by c_created_date DESC
     </select>

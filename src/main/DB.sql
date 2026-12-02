@@ -11,6 +11,7 @@ create table users
 
 create sequence users_seq;
 
+select * from users;
 -- 지역
 create table region
 (
