@@ -9,7 +9,7 @@ import java.io.IOException;
 
 @WebFilter(urlPatterns = {
         "/mypage/*",
-        "/schedule/*"
+        "/schedule/list", "/schedule/add/pre", "/schedule/add/main", "/schedule/list/edit"
 })
 public class LoginFilter implements Filter {
 
@@ -29,6 +29,13 @@ public class LoginFilter implements Filter {
         }
 
         if (loginUser == null) {
+            String returnUrl = req.getRequestURI();
+
+            if (req.getQueryString() != null) {
+                returnUrl += "?" + req.getQueryString();
+            }
+            req.getSession().setAttribute("returnUrl", returnUrl);
+
             // 로그인 아닐때
             res.sendRedirect(req.getContextPath() + "/login" );
             return;

@@ -46,7 +46,9 @@
         select *
         from travel, region
         where t_r_no = r_no
-        and t_u_id != #{id}
+        <if test="id != null and id != ''">
+            AND t_u_id != #{id}
+        </if>
         order by t_updated_date desc
     </select>
 
