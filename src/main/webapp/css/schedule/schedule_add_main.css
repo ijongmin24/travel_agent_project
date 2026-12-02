@@ -45,7 +45,6 @@ button {
     flex-direction: column;
     align-items: center;
     justify-content: flex-start;
-    min-width: 50%;
     padding: 20px;
 }
 
@@ -514,6 +513,7 @@ button {
 ============================== */
 
 #add-spot-btn,
+#update-spot-btn,
 #delete-spot-btn {
     min-width: 90px;
     padding: 11px 20px;
@@ -525,12 +525,14 @@ button {
     transition: all 0.2s ease;
 }
 
-#add-spot-btn {
+#add-spot-btn,
+#update-spot-btn {
     background: #4285f4;
     color: white;
 }
 
-#add-spot-btn:hover {
+#add-spot-btn:hover,
+#update-spot-btn:hover {
     background: #3367d6;
 }
 
@@ -547,10 +549,55 @@ button {
 
 /* 비활성화 상태 */
 #add-spot-btn:disabled,
+#update-spot-btn:disabled,
 #delete-spot-btn:disabled {
     background: #e2e8f0 !important;
     color: #94a3b8 !important;
     opacity: 0.8;
     cursor: not-allowed;
     box-shadow: none !important;
+}
+
+/* 예산 */
+
+.map-wrapper {
+    position: relative;
+    min-width : 30%;
+    width: 400px;
+    margin-bottom: 20px;
+}
+
+.spend-container {
+    position: absolute;
+    top: 20px;
+    left: calc(100% + 16px);
+    z-index: 10;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    width: 150px;
+    padding: 16px;
+
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.budget-container span {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.budget-container strong {
+    color: #4285f4;
+    font-size: 17px;
+    white-space: nowrap;
+}
+
+.budget-divider {
+    height: 1px;
+    background: #e5e7eb;
 }

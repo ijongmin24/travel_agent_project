@@ -19,9 +19,9 @@ function initPlace(spot) {
     }
 }
 
-function renderAddSpot(s_no) {
+function renderAddSpot(s_no, s_date) {
     if (!window.location.pathname.includes("schedule/detail")) {
-        return `<button class="add-spot" data-s_no="${s_no}">+</button>`
+        return `<button class="add-spot" data-s_no="${s_no}" data-s_date="${s_date}">+</button>`
     }
     return "";
 }
@@ -29,10 +29,14 @@ function renderAddSpot(s_no) {
 async function handleViewPlace(dom) {
     // detail db에서 가져오기
 
+    const s_date = $(dom).data("s_date");
+    const s_no = $(dom).data("s_no");
+
     const spot_no = $(dom).data("spot_no");
     const spot_name = $(dom).data("spot_name");
     const spot_address = $(dom).data("spot_address");
     const spot_spotcode = $(dom).data("spot_spotcode");
+    const spot_price = $(dom).data("spot_price");
 
     const latitude = $(dom).data("spot_latitude");
     const longitude = $(dom).data("spot_longitude");
@@ -59,14 +63,22 @@ async function handleViewPlace(dom) {
         console.warn("Google Maps 기능을 사용할 수 없습니다.", error);
     }
 
+    // 오른쪽 창에 입력
+    $('#date').val(s_date);
     $('#place').val(spot_name);
-    $('#memo').val(spot_address);
+    $('#price').val(spot_price);
 
     if( $("#delete-spot-btn") ){
-        $("#delete-spot-btn").data("s_no", $(dom).data("s_no") );
-        $("#delete-spot-btn").data("spot_no", $(dom).data("spot_no") );
+        $("#delete-spot-btn").data("s_no", s_no );
+        $("#delete-spot-btn").data("spot_no", spot_no );
         $("#delete-spot-btn").prop("disabled", false);
         $("#add-spot-btn").prop("disabled", true);
+    }
+
+    if( $("#update-spot-btn") ){
+        $("#update-spot-btn").data("s_no", s_no );
+        $("#update-spot-btn").data("spot_no", spot_no );
+        $("#update-spot-btn").prop("disabled", false);
     }
 }
 
@@ -84,13 +96,15 @@ function renderButton(v){
     `;
 }
 
-function renderSpot(spots, s_no) {
+function renderSpot(spots, s_no, s_date) {
     console.log(spots, s_no)
 
     return spots.map((v) => {
         return `
             <button class="route-point spot-item"
+                data-s_date="${s_date}"
                 data-s_no="${s_no}"
+                data-spot_price="${v.s_p_price}"
                 data-spot_no="${v.spot_no}"
                 data-spot_name="${v.spot_name}"
                 data-spot_address="${v.spot_address}"
@@ -144,10 +158,10 @@ function getSpots() {
                     </button>
         
                     <div class="spot-list">
-                        ${renderSpot(v.spotList, v.s_no)}
+                        ${renderSpot(v.spotList, v.s_no, formatDate(v.s_date))}
                     </div>
         
-                    ${renderAddSpot(v.s_no)}
+                    ${renderAddSpot(v.s_no, formatDate(v.s_date))}
         
                     <div class="route-line"></div>
         
@@ -167,6 +181,11 @@ function getSpots() {
                 <button class="add-day-btn" onclick="addDay()">+</button>
             `);
         }
+
+        let totalPrice = Number(res.totalPrice);
+        $("#total-price").text(totalPrice + "원")
+
+        // 추후 날짜 별 비용 합계 구하고 싶으면 res.spots.s_price 참조
 
         initPlace(res.spots[0].spotList[0])
 
@@ -280,6 +299,7 @@ function addEventSpotList() {
             btn.addEventListener("click", (e) => {
 
                 console.log($(e.currentTarget).data("s_no"));
+                console.log($(e.currentTarget).data("s_date"));
 
                 document.querySelectorAll(".spot-item")
                     .forEach(item => item.classList.remove("active"));
@@ -289,11 +309,15 @@ function addEventSpotList() {
                 const btn = e.target.closest(".add-spot");
                 btn.classList.add("active");
 
+                // 오른쪽 창에 입력
                 $("#place").val("");
-                $("#memo").val("");
+                $("#date").val($(e.currentTarget).data("s_date"));
+                $("#price").val(0);
+
                 $("#add-spot-btn").data("s_no", $(e.currentTarget).data("s_no"));
                 $("#add-spot-btn").prop("disabled", false);
                 $("#delete-spot-btn").prop("disabled", true);
+                $("#update-spot-btn").prop("disabled", true);
             })
         })
     }
