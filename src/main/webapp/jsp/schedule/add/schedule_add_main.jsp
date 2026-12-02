@@ -14,7 +14,7 @@
 <body>
 
 <div style="display: flex; flex-direction: row; width: 100%; margin-top : 20px">
-    <div style="display:flex; flex-direction: column; justify-content:center; align-items:center; gap:16px;min-width: 50%;"
+    <div style="display:flex; flex-direction: column; align-items:center; gap:16px;min-width: 50%;"
          id="all-spot-list">
         <%--        <div class="route-container">--%>
         <%--            <div>day ${v.s_day} ${formatDate(v.s_date)}</div>--%>

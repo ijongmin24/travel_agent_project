@@ -37,9 +37,8 @@
     <!--  이벤트/축제 페이지  -->
     <select id="viewEvent" resultType="com.ta.travel_agent.info.InfoEventDTO">
         select *
-        from event, big_area, small_area
-        where e_ba_no = ba_no
-        and e_sa_no = sa_no
-        and ba_r_no = #{r_no}
+        from event
+        where e_sa_no = #{sa_no}
     </select>
+
 </mapper>

@@ -27,17 +27,16 @@
 <c:forEach items="${viewSA}" var="sa">
     <div class="area-info">
             <%-- 지역 사진 --%>
-        <div class="area-img">
-                ${sa.sa_img}
-        </div>
+        <div class="area-eng-name">${sa.sa_jp_name}</div>
             <%-- 지역 이름 + 설명 --%>
         <div class="area-details">
+
             <div class="area-name">${sa.sa_name}</div>
             <div class="area-description">${sa.sa_info}</div>
         </div>
     </div>
 </c:forEach>
 
-
 </body>
+<script src="/js/info/temp.js"></script>
 </html>

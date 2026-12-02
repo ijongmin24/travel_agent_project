@@ -96,10 +96,65 @@ function renderButton(v){
     `;
 }
 
+function renderRoute(){
+
+    return `
+        <div class="route-card">
+            <div class="route-content">
+                <div class="route-header">
+                    <div class="route-title">
+                        <span class="route-icon">🚃</span>
+                        <span>이동 경로</span>
+                    </div>
+                    <button type="button" class="route-edit-btn">
+                        수정
+                    </button>
+                </div>
+                <div class="route-info">
+                    <div class="route-transport">
+                        <span class="route-transport-type">전철</span>
+                        <span class="route-duration">약 25분</span>
+                    </div>
+                    <div class="route-details">
+                        <div class="route-detail">
+                            <span class="detail-label">이동 거리</span>
+                            <span class="detail-value">3.5km</span>
+                        </div>
+                        <div class="route-detail">
+                            <span class="detail-label">예상 비용</span>
+                            <span class="detail-value">¥250</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    `;
+    /*
+    `
+    <div class="route-card route-empty">
+        <div class="route-content">
+            <div class="route-header">
+                <div class="route-title">
+                    <span class="route-icon">＋</span>
+                    <span>이동 경로</span>
+                </div>
+                <button type="button" class="route-edit-btn">
+                    경로 등록
+                </button>
+            </div>
+            <div class="route-empty-message">
+                이동 수단과 예상 비용을 등록해 보세요.
+            </div>
+        </div>
+    </div>
+    `
+    */
+}
+
 function renderSpot(spots, s_no, s_date) {
     console.log(spots, s_no)
 
-    return spots.map((v) => {
+    return spots.map((v, i) => {
         return `
             <button class="route-point spot-item"
                 data-s_date="${s_date}"
@@ -118,6 +173,7 @@ function renderSpot(spots, s_no, s_date) {
             >
                 ${renderButton(v)}
             </button>
+            ${spots.length-1 !== i ? renderRoute() : ""}
         `
     }).join('');
 }
