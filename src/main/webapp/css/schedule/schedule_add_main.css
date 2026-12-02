@@ -38,6 +38,9 @@ button {
     width: 50%;
     min-width: 50%;
     padding: 20px;
+
+    height: 100vh;
+    overflow-y: auto;
 }
 
 #all-spot-list + div {
@@ -357,6 +360,7 @@ button {
 
 #text-input-card {
     display: flex;
+    position : relative;
     flex-wrap: wrap;
     gap: 8px;
 
@@ -426,6 +430,11 @@ button {
 
     width: 100%;
     margin-top: 2px;
+
+    position : absolute;
+    top : 100%;
+    background : #ffffff;
+    z-index : 999;
 }
 
 #suggestions:empty {
