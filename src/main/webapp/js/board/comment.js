@@ -177,7 +177,7 @@ $(function () {
                 c_parent_comment: parentNo,
                 c_content: content
             }
-        }).done(function () {
+        }).done(function (writerId) {
             // 현재 답글 입력창이 속한 부모 댓글 찾기
             let parentItem = replyWrite.closest(".comment_item");
 
@@ -197,16 +197,19 @@ $(function () {
             // 새 답글 요소 생성
             let replyItem = $("<div>").addClass("reply_item");
 
+// 작성자
             $("<div>")
                 .addClass("comment_writer")
-                .text("bo")
+                .text(writerId.trim())
                 .appendTo(replyItem);
 
+// 답글 내용
             $("<div>")
                 .addClass("comment_content")
                 .text(content)
                 .appendTo(replyItem);
 
+// 날짜
             let commentInfo = $("<div>").addClass("comment_info");
 
             $("<span>")
@@ -215,12 +218,10 @@ $(function () {
 
             commentInfo.appendTo(replyItem);
 
-            // 해당 답글 목록에만 추가
+// 답글 목록에 추가
             replyList.append(replyItem);
-            console.log("추가 직후 HTML:", replyList[0].outerHTML);
-            console.log("추가된 답글 개수:", replyList.children(".reply_item").length);
 
-            // 입력창 비우기
+// 입력창 비우기
             replyWrite.find(".reply_content").val("");
 
 

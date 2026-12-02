@@ -69,7 +69,7 @@
             <c:forEach items="${comments}" var="com">
 
                 <div class="comment_item">
-                    <div class="comment_writer"> ${com.c_u_id} </div>
+                    <div class="comment_writer"> ${com.u_name} </div>
                     <div class="comment_content"> ${com.c_content}
                         <div class="reply-edit-btn">
                         <button type="button"
@@ -100,7 +100,7 @@
 
                             <div class="reply_item">
                                 <div class="comment_writer">
-                                        ${reply.c_u_id}
+                                        ${reply.u_name}
                                 </div>
 
                                 <div class="comment_content">
