@@ -11,6 +11,7 @@ create table users
 
 create sequence users_seq;
 
+select * from users;
 -- 지역
 create table region
 (
@@ -446,3 +447,6 @@ FROM user_sequences
 WHERE sequence_name LIKE '%LIKE%';
 
 select * from BOARD_SCRAP;
+
+select * from EVENT;
+

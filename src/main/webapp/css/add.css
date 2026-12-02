@@ -1,187 +1,269 @@
 
-/* 게시글 작성 전체 영역 */
-form {
+/* ★ 추가: 전체 작성 화면 */
+.board-write-page {
     width: 100%;
-}
-
-.container {
-    max-width: 900px;
-    margin: 40px auto;
-    padding: 35px 40px;
-    background-color: #fff;
-    border: 1px solid #e5e9ef;
-    border-radius: 10px;
+    padding: 50px 20px;
     box-sizing: border-box;
 }
 
-/* 각 입력 영역 */
-form .container > div {
-    margin-bottom: 24px;
-}
-
-/* 항목 제목 */
-form .container > div > div {
-    font-size: 15px;
-    font-weight: 600;
-    color: #333;
-}
-
-/* 제목 입력 */
-input[type="text"] {
-    display: block;
-    width: 100%;
-    height: 44px;
-    margin-top: 10px;
-    padding: 0 13px;
-    border: 1px solid #d9dee7;
-    border-radius: 6px;
+/* ★ 추가: 작성 영역 */
+.board-write-container {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 40px;
+    background: white;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
     box-sizing: border-box;
+}
+
+/* ★ 추가: 상단 제목 */
+.write-header {
+    margin-bottom: 35px;
+}
+
+.write-header h2 {
+    margin: 0 0 10px;
+    font-size: 26px;
+}
+
+.write-header p {
+    color: #888;
     font-size: 14px;
-    outline: none;
 }
 
-input[type="text"]:focus {
-    border-color: #4779d9;
-}
-
-/* 주제 및 지역 선택 */
-select {
-    min-width: 180px;
-    height: 42px;
-    margin-top: 10px;
-    padding: 0 12px;
-    border: 1px solid #d9dee7;
-    border-radius: 6px;
-    background-color: white;
-    color: #444;
-    font-size: 14px;
-    cursor: pointer;
-    outline: none;
-}
-
-select:focus {
-    border-color: #4779d9;
-}
-
-/* 사진 첨부 */
-input[type="file"] {
-    width: 100%;
-    padding: 12px;
-    background-color: #f8f9fb;
-    box-sizing: border-box;
-    font-size: 12px;
-    cursor: pointer;
-}
-
-/* 내용 입력 */
-textarea {
-    display: block;
-    width: 100%;
-    min-height: 300px;
-    margin-top: 10px;
-    padding: 14px;
-    border: 1px solid #d9dee7;
-    border-radius: 6px;
-    box-sizing: border-box;
-    font-size: 14px;
-    line-height: 1.7;
-    resize: vertical;
-    outline: none;
-}
-
-textarea:focus {
-    border-color: #4779d9;
-}
-
-/* 완료 버튼 영역 */
-form .container > div:last-child {
+/* ★ 추가: 입력 영역 공통 */
+.write-section {
     display: flex;
-    justify-content: flex-end;
-    margin-top: 30px;
-    margin-bottom: 0;
-    gap: 5px;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 25px;
 }
 
-/* 완료 버튼 */
-form button {
-    min-width: 35px;
-    height: 35px;
-    padding: 0 25px;
-    border: none;
-    border-radius: 6px;
-    background-color: #3568c8;
-    color: white;
+.write-section label {
     font-size: 15px;
-    font-weight: 600;
+    font-weight: bold;
+}
+
+/* ★ 수정: 제목과 선택창 디자인 */
+.write-section input[type="text"],
+.write-section select {
+    width: 100%;
+    height: 45px;
+    padding: 0 13px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+/* ★ 추가: 주제와 지역 나란히 배치 */
+.write-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+
+/* 이미지 업로드 전체 영역 */
+.file-upload-box {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* ★ 추가: 업로드 버튼 디자인 */
+.upload-label {
+    min-height: 180px;
+    border: 2px dashed #d5d5d5;
+    border-radius: 12px;
+    background: #fafafa;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
     cursor: pointer;
     transition: 0.2s;
 }
 
-form button:hover {
-    background-color: #2855a8;
+.upload-label:hover {
+    border-color: #777;
+    background: #f4f4f4;
 }
 
-/* 모바일 대응 */
-@media (max-width: 600px) {
-    .container {
-        margin: 20px auto;
-        padding: 25px 18px;
-    }
+/* 업로드 아이콘 */
+.upload-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #eee;
 
-    select {
-        width: 100%;
-    }
+    display: flex;
+    align-items: center;
+    justify-content: center;
 
-    textarea {
-        min-height: 220px;
-    }
+    font-size: 28px;
+    color: #555;
 }
 
-.file-upload-box {
-    width: 100%;
-    box-sizing: border-box;
-    border: 1px dashed #ccc;
-    border-radius: 8px;
-    padding: 5px;
-    background-color: #fafafa;
+.upload-label strong {
+    font-size: 15px;
 }
 
-/* 파일 선택 영역 */
+.upload-label span:not(.upload-icon) {
+    color: #888;
+    font-size: 13px;
+}
+
+.upload-label small {
+    color: #aaa;
+    font-size: 11px;
+}
+
+/* ★ 수정: 실제 파일 선택 input 숨김 */
 #b_file {
-    width: 100%;
-    font-size: 12px;
+    display: none;
 }
 
-/* 선택한 파일 목록 */
+/* ★ 수정: 이미지 미리보기 */
+
+/* 미리보기 전체 영역 */
 #preview {
     display: flex;
-    flex-direction: column;
-    gap: 8px;
-    margin-top: 12px;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
 }
 
-/* 파일 목록 하나 */
-#preview > div {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 8px 10px;
-    border-top: 1px solid #eee;
-    font-size: 12px;
-    color: #333;
+/* ★ 추가: 이미지 하나의 영역 */
+.preview-item {
+    position: relative;
+    width: 120px;
+    height: 120px;
 }
 
-/* 삭제 버튼 */
-#preview button {
-    border: none;
-    background: #eee;
-    color: #555;
-    border-radius: 5px;
-    padding: 5px 10px;
+
+/* ★ 추가: 이미지 드래그 */
+.preview-item {
+    cursor: grab;
+    transition: opacity 0.2s, transform 0.2s;
+}
+
+/* 드래그 중인 이미지 */
+.preview-item.dragging {
+    opacity: 0.4;
+    transform: scale(0.95);
+}
+
+/* 삭제 버튼은 드래그 대신 클릭할 수 있도록 */
+.preview-delete {
     cursor: pointer;
 }
 
-#preview button:hover {
-    background: #dc3545;
+/* ★ 수정: 이미지 크기 */
+.preview-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 9px;
+    border: 1px solid #ddd;
+}
+
+/* ★ 추가: 이미지 삭제 버튼 */
+.preview-delete {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+
+    width: 25px;
+    height: 25px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.preview-delete:hover {
+    background: #e74c3c;
+}
+
+
+/* ★ 추가: 안내 문구 */
+.write-guide {
+    margin: 8px 0 0;
+    color: #999;
+    font-size: 12px;
+}
+
+/* ★ 수정: 본문 입력창 */
+.write-section textarea {
+    width: 100%;
+    min-height: 350px;
+    padding: 18px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    resize: vertical;
+    font-size: 15px;
+    line-height: 1.8;
+    font-family: inherit;
+    box-sizing: border-box;
+}
+
+/* ★ 추가: 입력창 포커스 */
+.write-section input:focus,
+.write-section select:focus,
+.write-section textarea:focus {
+    outline: none;
+    border-color: #777;
+}
+
+/* ★ 추가: 하단 버튼 */
+.write-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.write-buttons button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.cancel-btn {
+    background: #eee;
+    color: #555;
+}
+
+.submit-btn {
+    background: #3568c8;
     color: white;
 }
+
+.submit-btn:hover {
+    background: #555;
+}
+
+/* ★ 추가: 모바일 대응 */
+@media (max-width: 600px) {
+    .board-write-container {
+        padding: 22px;
+    }
+
+    .write-options {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+}
+
