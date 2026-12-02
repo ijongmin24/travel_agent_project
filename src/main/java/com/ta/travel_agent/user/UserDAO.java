@@ -29,8 +29,17 @@ public class UserDAO {
 
                 session.setAttribute("loginUser", user);
 
-                res.sendRedirect(req.getContextPath() + "/main");
+                // 원래 접근하려던 URL 가져오기
+                String returnUrl = (String) session.getAttribute("returnUrl");
 
+                // 사용 후 삭제
+                session.removeAttribute("returnUrl");
+
+                if (returnUrl != null) {
+                    res.sendRedirect(returnUrl);
+                } else {
+                    res.sendRedirect(req.getContextPath() + "/main");
+                }
             } else {
                 req.setAttribute("error", "아이디 또는 비밀번호가 틀렸습니다.");
 
