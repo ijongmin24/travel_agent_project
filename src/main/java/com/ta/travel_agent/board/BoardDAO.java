@@ -5,6 +5,8 @@ import com.google.gson.JsonParser;
 import com.oreilly.servlet.multipart.*;
 import com.ta.travel_agent.MyBatis;
 import org.apache.ibatis.session.SqlSession;
+import com.ta.travel_agent.user.UserDTO;
+import com.ta.travel_agent.user.UserDAO;
 
 import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
@@ -131,10 +133,16 @@ public class BoardDAO {
             int b_no = ss.selectOne("jmqqq.getBoardNo");
 
             params.put("b_no", String.valueOf(b_no));
-
             params.put("b_view", "0");
             params.put("b_status", "Y");
-            params.put("b_u_id", "bo");
+
+            UserDTO user = UserDAO.getUserInfo(request);
+
+            if (user == null) {
+                throw new Exception("로그인이 필요합니다");
+            }
+            params.put("b_u_id", user.getU_id());
+
             params.put("b_region_no", params.get("b_region"));
             params.put("b_cg_no", params.get("b_category"));
 
@@ -236,8 +244,17 @@ public class BoardDAO {
             String c_status = "N";
             String c_b_no = request.getParameter("c_b_no");
             String c_parent_comment = request.getParameter("c_parent_comment");
-            String c_u_id ="bo";
+//            String c_u_id ="bo";
 //            String c_u_id = request.getParameter("c_u_id");
+
+            UserDTO user = UserDAO.getUserInfo(request);
+
+            if (user == null) {
+                response.sendError(HttpServletResponse.SC_UNAUTHORIZED);
+                return;
+            }
+
+            String c_u_id = user.getU_id();
 
             Map<String, String> params = new HashMap<>();
             params.put("c_content", c_content);
@@ -254,20 +271,26 @@ public class BoardDAO {
 
             if (ss.insert("jmqqq.addComment", params) == 1) {
                 System.out.println("add success");
-                ss.commit(); // batis가 커밋 수동으로 돌려놓음.
+                ss.commit();
 
-                List<CommentsDTO> comments = ss.selectList("jmqqq.selectComment", c_b_no);
+                // 답글인 경우
+                if (c_parent_comment != null && !c_parent_comment.trim().isEmpty()) {
 
-                ArrayList<String> comments_json = new ArrayList<>();
-                for (CommentsDTO comment : comments) {
-                    comments_json.add(comment.toJson());
+                    response.setContentType("text/plain;charset=UTF-8");
+                    response.getWriter().print(c_u_id);
+
+                } else {
+                    // 일반 댓글인 경우
+                    List<CommentsDTO> comments = ss.selectList("jmqqq.selectComment", c_b_no);
+
+                    ArrayList<String> comments_json = new ArrayList<>();
+                    for (CommentsDTO comment : comments) {
+                        comments_json.add(comment.toJson());
+                    }
+
+                    response.setContentType("application/json;charset=UTF-8");
+                    response.getWriter().println(comments_json);
                 }
-                JsonObject obj = new JsonObject();
-                obj.addProperty("content", c_content );
-
-                response.setContentType("application/json;charset=UTF-8");
-                response.getWriter().println(comments_json);
-
             }
 
         } catch (Exception e) {
@@ -445,8 +468,15 @@ public class BoardDAO {
 
             String b_no = request.getParameter("b_no");
 
+            UserDTO user = UserDAO.getUserInfo(request);
+
+            if (user == null) {
+                response.sendError(HttpServletResponse.SC_UNAUTHORIZED);
+                return;
+            }
+
             // 임시 로그인 사용자
-            String u_id = "bo";
+            String u_id = user.getU_id();
 
             Map<String, String> data = new HashMap<>();
             data.put("b_no", b_no);

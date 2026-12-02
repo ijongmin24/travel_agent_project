@@ -11,6 +11,7 @@ import java.util.Date;
 @AllArgsConstructor
 public class BoardDTO {
     private int b_no;
+    private String u_name;
     private String b_title;
     private String b_content;
     private String r_name;

@@ -13,6 +13,7 @@ import java.util.List;
 @NoArgsConstructor
 public class CommentsDTO {
     private int c_no;
+    private String u_name;
     private String c_content;
     Date c_created_date;
     Date c_updated_date;

@@ -57,7 +57,7 @@
         </div>
         <c:forEach items="${boards}" var="b">
             <div class="board" onclick="location.href='/board/detail?b_no=' + ${b.b_no}">
-                <div>${b.b_u_id}</div>
+                <div>${b.u_name}</div>
                 <div>${b.r_name}</div>
                 <div>${b.b_title}</div>
                 <div>${b.b_like}</div>
