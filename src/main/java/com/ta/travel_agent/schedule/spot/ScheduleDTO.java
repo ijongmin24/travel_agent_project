@@ -18,6 +18,7 @@ public class ScheduleDTO {
     private int s_t_no;
     private Date s_date;
     private int s_day;
+    private int s_price; // 날짜별 총액
 
     private List<SpotDTO> spotList;
 
