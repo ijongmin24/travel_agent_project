@@ -9,7 +9,7 @@ import java.io.IOException;
 
 @WebFilter(urlPatterns = {
         "/mypage/*",
-        "/schedule/*",
+        "/schedule/*"
 })
 public class LoginFilter implements Filter {
 
