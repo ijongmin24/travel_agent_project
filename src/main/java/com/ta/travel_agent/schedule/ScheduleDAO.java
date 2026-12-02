@@ -6,6 +6,7 @@ import com.ta.travel_agent.MyBatis;
 import com.ta.travel_agent.board.RegionDTO;
 import com.ta.travel_agent.schedule.spot.ScheduleSpotDTO;
 import com.ta.travel_agent.schedule.spot.SpotDTO;
+import com.ta.travel_agent.user.UserDAO;
 import org.apache.ibatis.session.SqlSession;
 
 import javax.servlet.http.HttpServletRequest;
@@ -90,8 +91,7 @@ public class ScheduleDAO {
         try {
             ss = MyBatis.connect();
 
-//            String id = req.getParameter("id");
-            String id = "bo";
+            String id = UserDAO.getUserInfo(req).getU_id();
 
             List<TravelDTO> travels = ss.selectList("bo.getMyTravel", id);
             req.setAttribute("travels", travels);
@@ -109,8 +109,7 @@ public class ScheduleDAO {
         try {
             ss = MyBatis.connect();
 
-//            String id = req.getParameter("id");
-            String id = "bo";
+            String id = UserDAO.getUserInfo(req).getU_id();
 
             List<TravelDTO> travels = ss.selectList("bo.getOthersTravel", id);
             req.setAttribute("travels", travels);

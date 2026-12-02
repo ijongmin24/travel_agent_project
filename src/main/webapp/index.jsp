@@ -12,8 +12,7 @@
     </div>
 
     <div class="login-box">
-        <div>dokoe를 더 안전하고 편리하게 이용하세요</div>
-        <div><button class="login-button">dokoe 로그인</button></div>
+        <jsp:include page="jsp/login_box.jsp"></jsp:include>
     </div>
 </div>
 

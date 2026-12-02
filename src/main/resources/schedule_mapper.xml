@@ -93,7 +93,7 @@
     </select>
 
     <select id="getTotalPriceFromSchedule" resultType="java.lang.Integer">
-        select sum(s_p_price)
+        select NVL( sum(s_p_price), 0)
         from schedule_place
         where s_p_s_no = #{s_no}
     </select>
