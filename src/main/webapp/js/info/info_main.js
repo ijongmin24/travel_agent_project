@@ -40,3 +40,4 @@ $(document).ready(function () {
         $('.restaurant-slider').slick('slickNext');
     });
 });
+

@@ -314,3 +314,16 @@
     justify-content: center;
     align-items: center;
 }
+
+/*************
+ 이벤트/축제 페이지
+**************/
+/* 기본적으로 제품 목록 숨기기 */
+.product-list {
+    display: none;
+}
+
+/* active 클래스가 붙으면 보이기 */
+.product-list.active {
+    display: block;
+}
