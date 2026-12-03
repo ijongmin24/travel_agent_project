@@ -12,7 +12,7 @@
     </div>
 
     <div class="login-box">
-        <jsp:include page="jsp/login_box.jsp"></jsp:include>
+        <jsp:include page="jsp/user/login_box.jsp"></jsp:include>
     </div>
 </div>
 
