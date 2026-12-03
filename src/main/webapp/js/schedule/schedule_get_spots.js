@@ -1,5 +1,7 @@
 let INIT_PLACE_BOOL = false;
 
+let IS_NOT_DETAIL = !window.location.pathname.includes("schedule/detail");
+
 function initPlace(spot) {
     if (
         window.location.pathname.includes("schedule/detail") ||
@@ -20,7 +22,7 @@ function initPlace(spot) {
 }
 
 function renderAddSpot(s_no, s_date) {
-    if (!window.location.pathname.includes("schedule/detail")) {
+    if ( IS_NOT_DETAIL ) {
         return `<button class="add-spot" data-s_no="${s_no}" data-s_date="${s_date}">+</button>`
     }
     return "";
@@ -83,7 +85,7 @@ async function handleViewPlace(dom) {
 }
 
 function renderButton(v){
-    if (!window.location.pathname.includes("schedule/detail")) {
+    if ( IS_NOT_DETAIL ) {
         return `
             <span class="drag-handle">⠿</span>
             <span class="point-icon">${v.s_p_visit_order}</span>
@@ -119,28 +121,29 @@ function renderRoute(routes, s_no, fromNo, toNo, fromName, toName) {
 
     // 경로가 등록되지 않은 경우
     if (!route) {
-        return `
-            <div class="route-card route-empty"
-                data-from="${fromNo}"
-                data-to="${toNo}">
-
-                <div class="route-content" onclick="openRouteCreate(
-                    ${s_no},
-                    ${fromNo},
-                    ${toNo},
-                    '${fromName}',
-                    '${toName}'
-                )">
-                    <div class="route-header">
-                        <span>＋ 이동 경로</span>
-                    </div>
-
-                    <div class="route-empty-message">
-                        이동 정보를 등록해 보세요.
+        return IS_NOT_DETAIL ? `
+                <div class="route-card route-empty"
+                    data-from="${fromNo}"
+                    data-to="${toNo}">
+    
+                    <div class="route-content" onclick="openRouteCreate(
+                        ${s_no},
+                        ${fromNo},
+                        ${toNo},
+                        '${fromName}',
+                        '${toName}'
+                    )">
+                        <div class="route-header">
+                            <span>＋ 이동 경로</span>
+                        </div>
+    
+                        <div class="route-empty-message">
+                            이동 정보를 등록해 보세요.
+                        </div>
                     </div>
                 </div>
-            </div>
-        `;
+            `
+            : "";
     }
 
     // 경로가 등록된 경우
@@ -155,28 +158,30 @@ function renderRoute(routes, s_no, fromNo, toNo, fromName, toName) {
                         ${getTransportIcon(route.rt_transport_type)}
                         ${route.rt_transport_type}
                     </span>
-
-                    <div>
-                        <button type="button"
-                            class="route-edit-btn"
-                            data-route-no="${route.rt_no}"
-                            data-s-no="${route.rt_s_no}"
-                            data-from="${route.rt_spot_no_from}"
-                            data-to="${route.rt_spot_no_to}"
-                            data-transport="${route.rt_transport_type}"
-                            data-distance="${route.rt_distance || ''}"
-                            data-duration="${route.rt_duration || ''}"
-                            data-price="${route.rt_price ?? 0}"
-                        >
-                            수정
-                        </button>
-
-                        <button type="button"
-                            class="route-delete-btn"
-                            onclick="deleteRoute(${route.rt_no})">
-                            삭제
-                        </button>
-                    </div>
+                    
+                    ${  IS_NOT_DETAIL ? 
+                        `<div>
+                            <button type="button"
+                                class="route-edit-btn"
+                                data-route-no="${route.rt_no}"
+                                data-s-no="${route.rt_s_no}"
+                                data-from="${route.rt_spot_no_from}"
+                                data-to="${route.rt_spot_no_to}"
+                                data-transport="${route.rt_transport_type}"
+                                data-distance="${route.rt_distance || ''}"
+                                data-duration="${route.rt_duration || ''}"
+                                data-price="${route.rt_price ?? 0}"
+                            >
+                                수정
+                            </button>
+    
+                            <button type="button"
+                                class="route-delete-btn"
+                                onclick="deleteRoute(${route.rt_no})">
+                                삭제
+                            </button>
+                        </div>` : ""
+                    }                    
                 </div>
 
                 <div class="route-info">
