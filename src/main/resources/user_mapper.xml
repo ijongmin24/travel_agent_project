@@ -40,6 +40,7 @@
         )
     </insert>
 
+<!--    프로필 수정  -->
     <update id="updateUser" parameterType="com.ta.travel_agent.user.UserDTO">
         UPDATE users
         SET
@@ -50,6 +51,38 @@
         u_mail = #{u_mail}
         WHERE u_id = #{u_id}
     </update>
+
+    <!-- 내가 쓴 게시글 조회 -->
+    <select id="getMyBoards" resultType="com.ta.travel_agent.board.BoardDTO">
+        SELECT
+        b_no,
+        b_title,
+        b_created_date,
+        b_view,
+        b_u_id
+        FROM board
+        WHERE b_u_id = #{value}
+        AND b_status = 'Y'
+        ORDER BY b_created_date DESC
+    </select>
+
+    <!-- 내가 쓴 댓글 조회 -->
+    <select id="getMyComments" resultType="com.ta.travel_agent.board.CommentsDTO">
+        SELECT
+        c.c_no,
+        c.c_content,
+        c.c_created_date,
+        c.c_b_no,
+        c.c_parent_comment,
+        c.c_u_id,
+        b.b_title
+        FROM comments c, board b
+        WHERE c.c_b_no = b.b_no
+        AND c.c_u_id = #{value}
+        AND c.c_status = 'Y'
+        AND b.b_status = 'Y'
+        ORDER BY c.c_created_date DESC
+    </select>
 </mapper>
 
 

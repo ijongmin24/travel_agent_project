@@ -2,6 +2,8 @@ package com.ta.travel_agent.user;
 
 import com.oreilly.servlet.multipart.*;
 import com.ta.travel_agent.MyBatis;
+import com.ta.travel_agent.board.BoardDTO;
+import com.ta.travel_agent.board.CommentsDTO;
 import org.apache.ibatis.session.SqlSession;
 
 import javax.servlet.ServletException;
@@ -11,6 +13,7 @@ import javax.servlet.http.HttpSession;
 import java.io.File;
 import java.io.IOException;
 import java.util.HashMap;
+import java.util.List;
 import java.util.Map;
 import java.util.UUID;
 
@@ -305,5 +308,45 @@ public class UserDAO {
             }
         }
 
+    }
+
+    // 내가 쓴 게시글 조회
+    public static List<BoardDTO> getMyBoards(String userId) {
+        SqlSession ss = null;
+
+        try {
+            ss = MyBatis.connect();
+
+            return ss.selectList("users.getMyBoards", userId);
+
+        } catch (Exception e) {
+            e.printStackTrace();
+            return null;
+
+        } finally {
+            if (ss != null) {
+                ss.close();
+            }
+        }
+    }
+
+    // 내가 쓴 댓글 조회
+    public static List<CommentsDTO> getMyComments(String userId) {
+        SqlSession ss = null;
+
+        try {
+            ss = MyBatis.connect();
+
+            return ss.selectList("users.getMyComments", userId);
+
+        } catch (Exception e) {
+            e.printStackTrace();
+            return null;
+
+        } finally {
+            if (ss != null) {
+                ss.close();
+            }
+        }
     }
 }
