@@ -102,6 +102,12 @@
         AND rt_status = 'Y'
     </select>
 
+    <select id="getAllRoutesFromSchedule" resultType="com.ta.travel_agent.schedule.route.RouteDTO">
+        SELECT *
+        FROM route
+        WHERE rt_s_no = #{s_no}
+    </select>
+
     <insert id="addRoute">
         insert into Route values(route_seq.nextval, #{rt_s_no}, #{rt_spot_no_from}, #{rt_spot_no_to}, #{rt_distance}, #{rt_duration}, #{rt_transport_type}, #{rt_price}, 'Y')
     </insert>
@@ -208,29 +214,47 @@
     </update>
 
     <!-- 일정 삭제 -->
-    <!-- cascade 설정? -->
+    <delete id="deleteTravel">
+        delete Travel
+        where t_no = #{t_no}
+            and t_u_id = #{u_id}
+    </delete>
 
     <!-- 다른 사람 일정 불러오기 -->
-    <select id="getTravelInfo">
+    <select id="getTravelInfo" resultType="com.ta.travel_agent.schedule.TravelDTO">
         select *
         from travel
         where t_no = #{t_no}
     </select>
 
     <insert id="copyTravel">
-        insert info Travel values(travel_seq.nextval, #{t_r_no}, #{t_u_id}, #{t_title}, #{t_img}, #{t_start_date}, #{t_end_date}, sysdate, sysdate)
+        insert into Travel values(travel_seq.nextval, #{t_r_no}, #{t_u_id}, #{t_title}, #{t_img, jdbcType=VARCHAR}, #{t_start_date}, #{t_end_date}, sysdate, sysdate)
     </insert>
 
     <insert id="copySchedule">
         insert into schedule values(schedule_seq.nextval, #{s_t_no}, #{s_date}, #{s_day})
     </insert>
 
+    <select id="getScheduleSeqNo" resultType="java.lang.Integer">
+        select schedule_seq.currval from dual
+    </select>
+
     <insert id="copySchedulePlace">
-        insert into schedule_place values(schedule_place_seq.nextval, #{s_p_s_no}, #{spot_no}, #{s_p_visit_order}, #{s_p_price})
+        insert into schedule_place values(schedule_place_seq.nextval, schedule_seq.currval, #{spot_no}, #{s_p_visit_order}, #{s_p_price})
     </insert>
 
+    <select id="getCopyedSchedulePlaceNumber" resultType="java.lang.Integer">
+        select s_p_no
+        from schedule_place
+        where s_p_s_no = #{s_no} and s_p_spot_no = (
+            select s_p_spot_no
+            from schedule_place
+            where s_p_no = ${s_p_no}
+        )
+    </select>
+
     <insert id="copyRoute">
-        insert into Route values(route_seq.nextval, #{rt_s_no}, #{rt_spot_no_from}, #{rt_spot_no_to}, #{rt_distance}, #{rt_duration}, #{rt_transport_type}, #{rt_price}, #{rt_status})
+        insert into Route values(route_seq.nextval, schedule_seq.currval, #{rt_spot_no_from}, #{rt_spot_no_to}, #{rt_distance}, #{rt_duration}, #{rt_transport_type}, #{rt_price}, #{rt_status})
     </insert>
 
 

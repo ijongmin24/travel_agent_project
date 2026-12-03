@@ -131,7 +131,7 @@ public class ScheduleDAO {
         }
     }
 
-    public static void importTravel(HttpServletRequest req){
+    public static int importTravel(HttpServletRequest req){
         SqlSession ss = null;
 
         try {
@@ -139,7 +139,7 @@ public class ScheduleDAO {
 
             SimpleDateFormat sdf = new SimpleDateFormat("yyyy-MM-dd");
 
-            String t_no = req.getParameter("t_no");
+            String t_no = req.getParameter("t_no"); // 기존 TRAVEL NO
             String title = req.getParameter("title");
             String startDate = req.getParameter("startDate");
             String endDate = req.getParameter("endDate");
@@ -148,11 +148,18 @@ public class ScheduleDAO {
 
             String id = UserDAO.getUserInfo(req).getU_id();
 
+            System.out.println(t_no);
+
             ss.getConnection()
                     .createStatement()
                     .execute("ALTER SESSION DISABLE PARALLEL DML");
 
             TravelDTO travelInfo = ss.selectOne("bo.getTravelInfo", t_no);
+
+            if(id.equals( travelInfo.getT_u_id() )){
+                return 0;
+            }
+
             // TRAVEL 정보 변경
             travelInfo.setT_u_id(id);
             travelInfo.setT_title(title);
@@ -161,13 +168,18 @@ public class ScheduleDAO {
 
             // Title 변경, t_start_date, t_end_date 변경
             ss.insert("bo.copyTravel", travelInfo);
+            int new_t_no = ss.selectOne("getTravelSeqNumber");
 
             // TRAVEL 복사
             List<ScheduleDTO> schedules = ss.selectList("bo.getSchedule", t_no);
+            System.out.println(schedules.size());
             for( ScheduleDTO schedule : schedules ){
                 int s_no = schedule.getS_no();
+                schedule.setS_t_no(new_t_no);
+
                 // SCHEDULE 복사
                 ss.insert("bo.copySchedule", schedule);
+                int new_s_no = ss.selectOne("bo.getScheduleSeqNo");
 
                 List<SpotDTO> spotList = ss.selectList("bo.getSpotsFromSchedule", s_no);
                 // SCHEDULE_PLACE 복사
@@ -175,9 +187,18 @@ public class ScheduleDAO {
                     ss.insert("bo.copySchedulePlace", spot);
                 }
 
-                List<RouteDTO> routeList = ss.selectList("bo.getActiveRoutesFromSchedule", s_no);
+                List<RouteDTO> routeList = ss.selectList("bo.getAllRoutesFromSchedule", s_no);
                 // ROUTE 복사
+                Map<String, Object> routeParams = new HashMap<>();
                 for(RouteDTO route : routeList){
+                    routeParams.put("s_no", new_s_no);
+                    routeParams.put("s_p_no", route.getRt_spot_no_from());
+                    int s_p_no_from = ss.selectOne("bo.getCopyedSchedulePlaceNumber", routeParams);
+                    route.setRt_spot_no_from(s_p_no_from);
+                    routeParams.put("s_p_no", route.getRt_spot_no_to());
+                    int s_p_no_to = ss.selectOne("bo.getCopyedSchedulePlaceNumber", routeParams);
+                    route.setRt_spot_no_to(s_p_no_to);
+
                     ss.insert("bo.copyRoute", route);
                 }
             }
@@ -186,10 +207,73 @@ public class ScheduleDAO {
 
             ss.commit();
 
+            return new_t_no;
+
         } catch (Exception e) {
             e.printStackTrace();
         } finally {
             ss.close();
+        }
+
+        return 0;
+    }
+
+    public static TravelDTO getTravelInfo(HttpServletRequest req) {
+        SqlSession ss = null;
+
+        try {
+            ss = MyBatis.connect();
+
+            String t_no = req.getParameter("t_no");
+
+            TravelDTO travelInfo = ss.selectOne("bo.getTravelInfo", t_no);
+
+            return travelInfo;
+
+        } catch (Exception e) {
+            e.printStackTrace();
+
+        } finally {
+            if (ss != null) {
+                ss.close();
+            }
+        }
+
+        return null;
+    }
+
+    public static void deleteTravel(HttpServletRequest req) {
+        SqlSession ss = null;
+
+        try {
+            ss = MyBatis.connect();
+
+            String t_no = req.getParameter("t_no");
+
+            UserDTO user = UserDAO.getUserInfo(req);
+
+            if (user != null) {
+                String u_id = user.getU_id();
+
+                Map<String, String> params = new HashMap<>();
+                params.put("t_no", t_no);
+                params.put("u_id", u_id);
+
+                int row = ss.delete("bo.deleteTravel", params);
+
+                if(row == 1){
+                    System.out.println("delete successfully");
+                    ss.commit();
+                }
+            }
+
+        } catch (Exception e) {
+            e.printStackTrace();
+
+        } finally {
+            if (ss != null) {
+                ss.close();
+            }
         }
     }
 
