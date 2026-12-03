@@ -1,0 +1,120 @@
+
+#route-modal {
+    width: 420px;
+    max-width: calc(100% - 32px);
+    padding: 0;
+    border: none;
+    border-radius: 14px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+}
+
+#route-modal::backdrop {
+    background: rgba(0,0,0,0.45);
+}
+
+#route-form {
+    padding: 24px;
+}
+
+.route-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.route-modal-header h2 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.modal-close {
+    border: none;
+    background: none;
+    font-size: 26px;
+    cursor: pointer;
+    color: #888;
+}
+
+.route-location {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 9px;
+    background: #f4f6f8;
+}
+
+.route-location > div {
+    min-width: 0;
+    flex: 1;
+}
+
+.route-location label {
+    display: block;
+    margin-bottom: 6px;
+    color: #888;
+    font-size: 12px;
+}
+
+.route-location span {
+    color: #888;
+}
+
+.route-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-bottom: 16px;
+    flex: 1;
+    min-width: 0;
+}
+
+.route-form-group label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.route-form-group input,
+.route-form-group select {
+    width: 100%;
+    box-sizing: border-box;
+    height: 40px;
+    padding: 0 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background: white;
+    font-size: 14px;
+}
+
+.route-form-row {
+    display: flex;
+    gap: 12px;
+}
+
+.route-modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 24px;
+}
+
+.route-modal-footer button {
+    padding: 9px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.cancel-btn {
+    border: 1px solid #ddd;
+    background: white;
+}
+
+.save-btn {
+    border: none;
+    background: #4b78a8;
+    color: white;
+}

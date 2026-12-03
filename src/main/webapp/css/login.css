@@ -64,5 +64,10 @@
         background-color: #3565d0;
     }
 
+
+    .error-msg {
+        color : red;
+    }
+
 }
 

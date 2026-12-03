@@ -7,6 +7,7 @@
     <script src="https://code.jquery.com/jquery-3.8.0.js"
             integrity="sha256-/kBJEgNvXFuC0vfFREdzfv7vyPT1es3X+YuHXzwOmtA=" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="/css/schedule/schedule_add_main.css">
+    <link rel="stylesheet" href="/css/schedule/schedule_add_main_route_modal.css">
     <script src="/js/date_share.js"></script>
     <script src="/js/debounce.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.6/Sortable.min.js"></script>
@@ -40,11 +41,9 @@
 
     <div class="map-wrapper">
 
-        <div style="display:flex; flex-direction:column; align-items:center; justify-content:center;">
-            <div style="display: flex; width: 100%; gap :12px; justify-content:center; margin-bottom: 20px">
-                <button>보조 기능</button>
+        <div style="display:flex; flex-direction:column; align-items:center;">
+            <div style="display: flex; width: 100%; gap :12px; margin-bottom: 20px">
                 <div>상세 보기</div>
-                <button>다른 사람 일정 가져오기</button>
             </div>
 
             <div id="map-container" style="height: 400px; width: 400px;"></div>
@@ -82,8 +81,85 @@
         </div>
     </div>
 </div>
+
+<%-- 경로 등록 및 수정 모달 --%>
+<dialog id="route-modal">
+    <form id="route-form">
+
+        <div class="route-modal-header">
+            <h2 id="route-modal-title">이동 경로 정보 등록</h2>
+            <button type="button" class="modal-close"
+                    onclick="closeRouteModal()">×</button>
+        </div>
+
+        <!-- 출발지 / 도착지 -->
+        <div class="route-location">
+            <div>
+                <label>출발 장소</label>
+                <div id="route-from-name"></div>
+            </div>
+
+            <span>→</span>
+
+            <div>
+                <label>도착 장소</label>
+                <div id="route-to-name"></div>
+            </div>
+        </div>
+
+        <!-- 실제 전송할 ID -->
+        <input type="hidden" name="rt_no">
+        <input type="hidden" name="rt_s_no">
+        <input type="hidden" name="rt_spot_no_from">
+        <input type="hidden" name="rt_spot_no_to">
+
+        <div class="route-form-group">
+            <label for="rt_transport_type">교통수단</label>
+            <select name="rt_transport_type"
+                    id="rt_transport_type" required>
+                <option value="">선택하세요</option>
+                <option value="도보">도보</option>
+                <option value="전철">전철</option>
+                <option value="버스">버스</option>
+                <option value="택시">택시</option>
+                <option value="자동차">자동차</option>
+                <option value="기타">기타</option>
+            </select>
+        </div>
+
+        <div class="route-form-row">
+            <div class="route-form-group">
+                <label for="rt_distance">이동 거리</label>
+                <input type="text" name="rt_distance"
+                       id="rt_distance" placeholder="예: 3.5km">
+            </div>
+
+            <div class="route-form-group">
+                <label for="rt_duration">소요 시간</label>
+                <input type="text" name="rt_duration"
+                       id="rt_duration" placeholder="예: 25분">
+            </div>
+        </div>
+
+        <div class="route-form-group">
+            <label for="rt_price">예상 비용</label>
+            <input type="number" name="rt_price"
+                   id="rt_price" min="0" value="0">
+        </div>
+
+        <div class="route-modal-footer">
+            <button type="button" class="cancel-btn"
+                    onclick="closeRouteModal()">취소</button>
+
+            <button type="submit" class="save-btn">등록</button>
+        </div>
+
+    </form>
+</dialog>
+
 </body>
 <script src="/js/schedule/google_map.js"></script>
 <script src="/js/schedule/schedule_get_spots.js"></script>
 <script src="/js/schedule/schedule_add_main.js"></script>
+<script src="/js/schedule/schedule_add_main_route_modal.js"></script>
 </html>

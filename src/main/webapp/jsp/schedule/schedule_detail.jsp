@@ -35,11 +35,9 @@
 <%--        </div>--%>
     </div>
 
-    <div style="display:flex; flex-direction:column; align-items:center; justify-content:center;  min-width: 50%;">
-        <div style="display: flex; width: 100%; gap :12px; justify-content:center; margin-bottom: 20px">
-            <button>보조 기능</button>
+    <div style="display:flex; flex-direction:column; align-items:center; min-width: 50%;">
+        <div style="display: flex; width: 100%; gap :12px; margin-bottom: 20px">
             <div>상세 보기</div>
-            <button>다른 사람 일정 가져오기</button>
         </div>
 
         <div id="map-container" style="height: 400px; width: 400px;"></div>

@@ -9,6 +9,7 @@ import com.ta.travel_agent.schedule.spot.ScheduleDTO;
 import com.ta.travel_agent.schedule.spot.ScheduleSpotDTO;
 import com.ta.travel_agent.schedule.spot.SpotDTO;
 import com.ta.travel_agent.schedule.spot.SpotOrderDTO;
+import com.ta.travel_agent.schedule.route.RouteDTO;
 import org.apache.ibatis.session.SqlSession;
 
 import javax.servlet.http.HttpServletRequest;
@@ -108,7 +109,7 @@ public class SpotDAO {
             params.put("s_no", req.getParameter("s_no"));
             params.put("spot_no", req.getParameter("spot_no"));
 
-            System.out.println(params);
+//            System.out.println(params);
 
             ss.getConnection()
                     .createStatement()
@@ -151,6 +152,9 @@ public class SpotDAO {
                 int s_no = schedule.getS_no();
                 List<SpotDTO> spotList = ss.selectList("bo.getSpotsFromSchedule", s_no);
                 schedule.setSpotList(spotList);
+
+                List<RouteDTO> routeList = ss.selectList("bo.getActiveRoutesFromSchedule", s_no);
+                schedule.setRouteList(routeList);
 
                 int totalPriceSch = ss.selectOne("bo.getTotalPriceFromSchedule", s_no);
                 schedule.setS_price(totalPriceSch);
@@ -250,11 +254,12 @@ public class SpotDAO {
                     gson.fromJson(json, listType);
 
             // 데이터 확인
-            for (SpotOrderDTO spot : orderList) {
-                System.out.println(
-                        spot.getSpotNo() + " : " + spot.getOrder() + " : " + spot.getS_no()
-                );
-            }
+            int s_no = orderList.get(0).getS_no();
+//            for (SpotOrderDTO spot : orderList) {
+//                System.out.println(
+//                        spot.getSpotNo() + " : " + spot.getOrder() + " : " + spot.getS_no()
+//                );
+//            }
 
             // 데이터 변경
             ss.getConnection()
@@ -263,6 +268,23 @@ public class SpotDAO {
 
             for (SpotOrderDTO spot : orderList) {
                 ss.update("bo.updateVisitOrder", spot);
+            }
+
+            // Route 수정
+            ss.update("bo.inactiveAllRoute", s_no);
+
+            Map<String, Object> params = new HashMap<>();
+            params.put("s_no", s_no);
+
+            List<SpotDTO> spotList = ss.selectList("bo.getSpotsFromSchedule", s_no);
+            for( int i = 0; i < spotList.size() - 1; i++ ){
+                int fromNo = spotList.get(i).getS_p_no();
+                int toNo = spotList.get(i + 1).getS_p_no();
+
+                params.put("fromNo", fromNo);
+                params.put("toNo", toNo);
+
+                ss.update("bo.activeRoute", params);
             }
 
             ss.commit();
