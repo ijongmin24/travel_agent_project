@@ -87,7 +87,7 @@
     <form id="route-form">
 
         <div class="route-modal-header">
-            <h2 id="route-modal-title">이동 경로 등록</h2>
+            <h2 id="route-modal-title">이동 경로 정보 등록</h2>
             <button type="button" class="modal-close"
                     onclick="closeRouteModal()">×</button>
         </div>
@@ -96,14 +96,14 @@
         <div class="route-location">
             <div>
                 <label>출발 장소</label>
-                <div id="route-from-name">도쿄 스카이트리</div>
+                <div id="route-from-name"></div>
             </div>
 
             <span>→</span>
 
             <div>
                 <label>도착 장소</label>
-                <div id="route-to-name">아사쿠사</div>
+                <div id="route-to-name"></div>
             </div>
         </div>
 
@@ -142,7 +142,7 @@
         </div>
 
         <div class="route-form-group">
-            <label for="rt_price">예상 비용 (엔)</label>
+            <label for="rt_price">예상 비용</label>
             <input type="number" name="rt_price"
                    id="rt_price" min="0" value="0">
         </div>

@@ -124,20 +124,15 @@ function renderRoute(routes, s_no, fromNo, toNo, fromName, toName) {
                 data-from="${fromNo}"
                 data-to="${toNo}">
 
-                <div class="route-content">
+                <div class="route-content" onclick="openRouteCreate(
+                    ${s_no},
+                    ${fromNo},
+                    ${toNo},
+                    '${fromName}',
+                    '${toName}'
+                )">
                     <div class="route-header">
                         <span>＋ 이동 경로</span>
-
-                        <button type="button"
-                            onclick="openRouteCreate(
-                                ${s_no},
-                                ${fromNo},
-                                ${toNo},
-                                '${fromName}',
-                                '${toName}'
-                            )">
-                            경로 등록
-                        </button>
                     </div>
 
                     <div class="route-empty-message">
@@ -177,6 +172,7 @@ function renderRoute(routes, s_no, fromNo, toNo, fromName, toName) {
                         </button>
 
                         <button type="button"
+                            class="route-delete-btn"
                             onclick="deleteRoute(${route.rt_no})">
                             삭제
                         </button>
