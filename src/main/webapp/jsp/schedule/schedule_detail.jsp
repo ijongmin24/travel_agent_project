@@ -12,6 +12,23 @@
 </head>
 <body>
 
+<div style="display : flex; justify-content : end; gap : 16px">
+    <button id="like-button">
+        <img id="heartIcon"
+         src="${pageContext.request.contextPath}/img/board/heart_empty.jpg"
+         alt="좋아요"
+         width="22">
+        좋아요 <span id="like-count">0</span>
+    </button>
+    <button id="scrap-button">
+        <img id="scrapIcon"
+             src="${pageContext.request.contextPath}/img/board/heart_empty.jpg"
+             alt="좋아요"
+             width="22">
+        스크랩 <span id="scrap-count">0</span>
+    </button>
+</div>
+
 <div style="display: flex; flex-direction: row; width: 100%; margin-top : 20px">
     <div style="display:flex; flex-direction: column; align-items:center; gap:16px;min-width: 50%;" id="all-spot-list">
 <%--        <div class="route-container">--%>
@@ -53,4 +70,5 @@
 </body>
 <script src="/js/schedule/google_map.js"></script>
 <script src="/js/schedule/schedule_get_spots.js"></script>
+<script src="/js/schedule/travel_scrap_like.js"></script>
 </html>

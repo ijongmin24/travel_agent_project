@@ -1,5 +1,6 @@
 package com.ta.travel_agent.schedule;
 
+import com.google.gson.Gson;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
 import com.ta.travel_agent.MyBatis;
@@ -189,6 +190,180 @@ public class ScheduleDAO {
             e.printStackTrace();
         } finally {
             ss.close();
+        }
+    }
+
+    public static void getScrapTravel(HttpServletRequest req, HttpServletResponse res) {
+        SqlSession ss = null;
+
+        try {
+            ss = MyBatis.connect();
+
+            String t_no = req.getParameter("t_no");
+
+            UserDTO user = UserDAO.getUserInfo(req);
+
+            Map<String, String> params = new HashMap<>();
+            params.put("t_no", t_no);
+
+            Map<String, Object> result = new HashMap<>();
+
+            if (user != null) {
+                // 스크랩 여부 확인
+                String u_id = user.getU_id();
+                params.put("u_id", u_id);
+                int check = ss.selectOne("bo.checkScrapTravel", params);
+
+                result.put("check", check);
+            }
+
+            // 스크랩 카운트 확인
+            int count = ss.selectOne("bo.getCountScrapTravel", params);
+            result.put("count", count);
+
+            String json = new Gson().toJson(result);
+
+            res.setContentType("application/json; charset=UTF-8");
+            res.getWriter().println(json);
+
+        } catch (Exception e) {
+            e.printStackTrace();
+
+        } finally {
+            if (ss != null) {
+                ss.close();
+            }
+        }
+    }
+
+    public static void scrapTravel(HttpServletRequest req, HttpServletResponse res) {
+        SqlSession ss = null;
+
+        try {
+            ss = MyBatis.connect();
+
+            String t_no = req.getParameter("t_no");
+
+            UserDTO user = UserDAO.getUserInfo(req);
+
+            if (user == null) {
+                res.sendError(HttpServletResponse.SC_UNAUTHORIZED);
+                return;
+            }
+
+            String u_id = user.getU_id();
+
+            Map<String, String> params = new HashMap<>();
+            params.put("t_no", t_no);
+            params.put("u_id", u_id);
+
+            // 스크랩 여부 확인
+            int check = ss.selectOne("bo.checkScrapTravel", params);
+
+            if (check == 0) {
+                ss.insert("bo.scrapTravel", params);
+            }
+            else {
+                ss.delete("bo.deleteScrapTravel", params);
+            }
+
+            // 변경사항 저장
+            ss.commit();
+
+        } catch (Exception e) {
+            e.printStackTrace();
+
+        } finally {
+            if (ss != null) {
+                ss.close();
+            }
+        }
+    }
+
+    public static void getLikeTravel(HttpServletRequest req, HttpServletResponse res) {
+        SqlSession ss = null;
+
+        try {
+            ss = MyBatis.connect();
+
+            String t_no = req.getParameter("t_no");
+
+            UserDTO user = UserDAO.getUserInfo(req);
+
+            Map<String, String> params = new HashMap<>();
+            params.put("t_no", t_no);
+
+            Map<String, Object> result = new HashMap<>();
+
+            if (user != null) {
+
+                String u_id = user.getU_id();
+                params.put("u_id", u_id);
+                int check = ss.selectOne("bo.checkLikeTravel", params);
+
+                result.put("check", check);
+            }
+
+            // 좋아요 여부 확인
+            int count = ss.selectOne("bo.getCountLikeTravel", params);
+            result.put("count", count);
+
+            String json = new Gson().toJson(result);
+
+            res.setContentType("application/json; charset=UTF-8");
+            res.getWriter().println(json);
+
+        } catch (Exception e) {
+            e.printStackTrace();
+
+        } finally {
+            if (ss != null) {
+                ss.close();
+            }
+        }
+    }
+
+    public static void likeTravel(HttpServletRequest req, HttpServletResponse res) {
+        SqlSession ss = null;
+
+        try {
+            ss = MyBatis.connect();
+
+            String t_no = req.getParameter("t_no");
+
+            UserDTO user = UserDAO.getUserInfo(req);
+
+            if (user == null) {
+                res.sendError(HttpServletResponse.SC_UNAUTHORIZED);
+                return;
+            }
+
+            String u_id = user.getU_id();
+
+            Map<String, String> params = new HashMap<>();
+            params.put("t_no", t_no);
+            params.put("u_id", u_id);
+
+            // 좋아요 여부 확인
+            int check = ss.selectOne("bo.checkLikeTravel", params);
+
+            if (check == 0) {
+                ss.insert("bo.likeTravel", params);
+            }
+            else {
+                ss.delete("bo.deleteLikeTravel", params);
+            }
+
+            // 변경사항 저장
+            ss.commit();
+
+        } catch (Exception e) {
+            e.printStackTrace();
+
+        } finally {
+            if (ss != null) {
+                ss.close();
+            }
         }
     }
 }
