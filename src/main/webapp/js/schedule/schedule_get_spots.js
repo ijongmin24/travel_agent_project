@@ -8,7 +8,7 @@ function initPlace(spot) {
         if(INIT_PLACE_BOOL){
             return;
         }
-        console.log("initPlace", spot.spot_latitude, spot.spot_longitude);
+        // console.log("initPlace", spot.spot_latitude, spot.spot_longitude);
         // detail 페이지와 add/main에서 r_no 없을 때 실행
         map.setCenter({
             lat: spot.spot_latitude,
@@ -191,7 +191,6 @@ function renderRoute(routes, s_no, fromNo, toNo, fromName, toName) {
 }
 
 function renderSpot(spots, s_no, s_date, routes) {
-    console.log(spots, s_no)
 
     return spots.map((v, i) => {
 
@@ -244,7 +243,7 @@ function getSpots() {
     }).done((res) => {
         all_spot_list.children().remove();
 
-        console.log("getSpots", res)
+        // console.log("getSpots", res)
 
         res.spots.forEach((v) => {
             let first_spot;
@@ -378,22 +377,22 @@ function addEventSpotList() {
 
                 // 드래그 시작 시
                 onStart: function (evt) {
-                    console.log("드래그 시작");
+                    // console.log("드래그 시작");
                 },
 
                 // 드래그 종료 시
                 onEnd: function (evt) {
 
-                    const items = [...evt.to.children];
+                    const items = [...evt.to.querySelectorAll(":scope > .spot-item")];
 
-                    console.log(items[0].dataset);
+                    // console.log("드래그 종료", items[0].dataset);
                     const order = items.map((item, index) => ({
                         spotNo: item.dataset.spot_no,
                         s_no: item.dataset.s_no,
                         order: index + 1
                     }));
 
-                    console.log(order);
+                    // console.log("order", order);
 
                     // 서버에 변경된 순서 전달
                     updateSpotOrder(order);
@@ -407,8 +406,8 @@ function addEventSpotList() {
         document.querySelectorAll(".add-spot").forEach(btn => {
             btn.addEventListener("click", (e) => {
 
-                console.log($(e.currentTarget).data("s_no"));
-                console.log($(e.currentTarget).data("s_date"));
+                // console.log($(e.currentTarget).data("s_no"));
+                // console.log($(e.currentTarget).data("s_date"));
 
                 document.querySelectorAll(".spot-item")
                     .forEach(item => item.classList.remove("active"));

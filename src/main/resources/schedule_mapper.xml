@@ -122,7 +122,19 @@
         where rt_no = #{rt_no}
     </delete>
 
+    <update id="inactiveAllRoute">
+        update Route
+        set rt_status = 'N'
+        where rt_s_no = #{s_no}
+    </update>
 
+    <update id="activeRoute">
+        UPDATE route
+        SET rt_status = 'Y'
+        WHERE rt_spot_no_from = #{fromNo}
+            and rt_spot_no_to = #{toNo}
+            and rt_s_no = #{s_no}
+    </update>
 
     <!-- [END] 장소 조회 spot api관련 -->
 

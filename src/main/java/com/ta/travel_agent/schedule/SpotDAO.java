@@ -254,6 +254,7 @@ public class SpotDAO {
                     gson.fromJson(json, listType);
 
             // 데이터 확인
+            int s_no = orderList.get(0).getS_no();
             for (SpotOrderDTO spot : orderList) {
                 System.out.println(
                         spot.getSpotNo() + " : " + spot.getOrder() + " : " + spot.getS_no()
@@ -267,6 +268,23 @@ public class SpotDAO {
 
             for (SpotOrderDTO spot : orderList) {
                 ss.update("bo.updateVisitOrder", spot);
+            }
+
+            // Route 수정
+            ss.update("bo.inactiveAllRoute", s_no);
+
+            Map<String, Object> params = new HashMap<>();
+            params.put("s_no", s_no);
+
+            List<SpotDTO> spotList = ss.selectList("bo.getSpotsFromSchedule", s_no);
+            for( int i = 0; i < spotList.size() - 1; i++ ){
+                int fromNo = spotList.get(i).getS_p_no();
+                int toNo = spotList.get(i + 1).getS_p_no();
+
+                params.put("fromNo", fromNo);
+                params.put("toNo", toNo);
+
+                ss.update("bo.activeRoute", params);
             }
 
             ss.commit();
