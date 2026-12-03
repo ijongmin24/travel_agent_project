@@ -22,6 +22,7 @@ public class SpotDTO {
 
     //SCHEDULE_PLACE
     private int s_p_no;
+    private int s_p_s_no;
     private int s_p_visit_order;
     private int s_p_price;
 

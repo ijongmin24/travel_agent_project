@@ -109,7 +109,7 @@ public class SpotDAO {
             params.put("s_no", req.getParameter("s_no"));
             params.put("spot_no", req.getParameter("spot_no"));
 
-            System.out.println(params);
+//            System.out.println(params);
 
             ss.getConnection()
                     .createStatement()
@@ -255,11 +255,11 @@ public class SpotDAO {
 
             // 데이터 확인
             int s_no = orderList.get(0).getS_no();
-            for (SpotOrderDTO spot : orderList) {
-                System.out.println(
-                        spot.getSpotNo() + " : " + spot.getOrder() + " : " + spot.getS_no()
-                );
-            }
+//            for (SpotOrderDTO spot : orderList) {
+//                System.out.println(
+//                        spot.getSpotNo() + " : " + spot.getOrder() + " : " + spot.getS_no()
+//                );
+//            }
 
             // 데이터 변경
             ss.getConnection()
