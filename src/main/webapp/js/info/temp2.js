@@ -14,6 +14,10 @@ function renderRes(data){
     let content = "";
     data.forEach((e) => {
        content += `<img src=${e.logo_image} >`;
+       content += `${e.name}`;
+       content += `${e.address}`;
+       content += `${e.budget}`;
+       content += `${e.access}`;
     })
     resWrap.innerHTML = content;
 

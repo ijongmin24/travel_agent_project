@@ -12,6 +12,8 @@
     <!-- Slick 테마 CSS -->
     <link rel="stylesheet"
           href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css">
+    <!-- JS 연결 -->
+    <script src="/js/info/info_event.js" defer></script>
 </head>
 <body>
 
@@ -23,11 +25,17 @@
     ${viewBA[0].ba_name}
 </div>
 
-
 <%-- 이벤트/축제 정보 --%>
-<div>
-    <c:forEach items="${viewEvent}" var="sa">
-        <div class="sa_names">${sa.sa_name}</div>
+<%-- 클릭할 소도시명 --%>
+<c:forEach items="${viewEvent}" var="sa" varStatus="status">
+    <div class="sa_names"
+         onclick="clickSA('products-${status.index}')">
+            ${sa.sa_name}
+    </div>
+
+
+    <div id="products-${status.index}" class="product-list">
+
 
         <c:forEach items="${sa.events}" var="e">
             <div class="area-info">
@@ -46,9 +54,8 @@
                 </div>
             </div>
         </c:forEach>
-    </c:forEach>
-</div>
-
+    </div>
+</c:forEach>
 
 
 </body>
