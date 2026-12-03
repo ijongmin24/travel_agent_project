@@ -71,4 +71,62 @@ public class UserDAO {
         HttpSession session = req.getSession(false);
         return (UserDTO) session.getAttribute("loginUser");
     }
+
+    public static void register(HttpServletRequest req, HttpServletResponse res) {
+        SqlSession ss = null;
+
+        try {
+            ss = MyBatis.connect();
+
+            String userId = req.getParameter("id");
+            String userName = req.getParameter("name");
+            String userPw  = req.getParameter("pw");
+            String userImg = req.getParameter("u_img");
+            String userPhone = req.getParameter("phone");
+            String userEmail = req.getParameter("mail");
+
+            // 아이디 중복 확인
+            int count = ss.selectOne("users.checkUserId", userId);
+
+            if (count > 0) {
+                req.setAttribute("error", "이미 사용중인 아이디입니다.");
+                req.setAttribute("content", "/jsp/register.jsp");
+                req.getRequestDispatcher("/index.jsp").forward(req, res);
+                return;
+            }
+
+            UserDTO users  = new UserDTO();
+
+            users.setU_id(userId);
+            users.setU_name(userName);
+            users.setU_password(userPw);
+            users.setU_img("default.png");
+            users.setU_phone(userPhone);
+            users.setU_mail(userEmail);
+
+            // 회원가입
+            int result = ss.insert("users.insertUser", users);
+
+            if (result == 1) {
+                ss.commit();
+                res.sendRedirect(req.getContextPath() + "/login");
+            } else {
+                ss.rollback();
+                req.setAttribute("error", "회원가입에 실패했습니다.");
+                req.setAttribute("content", "/jsp/register.jsp");
+                req.getRequestDispatcher("/index.jsp").forward(req, res);
+            }
+
+        } catch (Exception e) {
+            e.printStackTrace();
+            if (ss != null) {
+                ss.rollback();
+            }
+        } finally {
+            if (ss != null) {
+                ss.close();
+            }
+        }
+
+    }
 }
