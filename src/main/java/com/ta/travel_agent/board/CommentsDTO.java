@@ -21,6 +21,7 @@ public class CommentsDTO {
     private int c_b_no;
     private int c_parent_comment;
     private String c_u_id;
+    private String b_title;
 
     private List<CommentsDTO> replies;
 

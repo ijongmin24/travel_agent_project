@@ -12,7 +12,7 @@ public class LoginC extends HttpServlet {
 
     public void doGet(HttpServletRequest req, HttpServletResponse res) throws IOException, ServletException {
 
-        req.setAttribute("content", "/jsp/login.jsp");
+        req.setAttribute("content", "/jsp/user/login.jsp");
 
         req.getRequestDispatcher("/index.jsp").forward(req, res);
 

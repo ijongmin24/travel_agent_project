@@ -151,10 +151,11 @@
     </update>
 
 <!--   댓글 삭제 -->
-    <update id="deleteComment">
-        update comments
-        set c_status = 'N'
-        where c_no = #{c_no}
+    <update id="deleteComment" parameterType="map">
+        UPDATE comments
+        SET c_status = 'N'
+        WHERE c_no = #{c_no}
+        AND c_u_id = #{userId}
     </update>
 
 <!--    게시글 수정 -->
