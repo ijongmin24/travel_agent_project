@@ -4,6 +4,6 @@
     <title>Title</title>
 </head>
 <body>
-    main
+    어디로 가볼까요?
 </body>
 </html>

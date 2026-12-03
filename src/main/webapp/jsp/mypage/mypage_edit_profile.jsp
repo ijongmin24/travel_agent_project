@@ -6,12 +6,15 @@
 </head>
 <body>
 <div class="login-container">
-    <h1>회원가입</h1>
+    <h1>내 정보 수정</h1>
 
-    <form action="/mypage/edit" method="post">
+    <form action="/mypage/edit" method="post" enctype="multipart/form-data">
 
         <label for="id">아이디</label>
-        <input id="id" name="id" maxlength="15" required value="${sessionScope.loginUser.u_id}">
+        <input id="id" name="id" maxlength="15" required value="${sessionScope.loginUser.u_id}" disabled>
+
+        <label for="profile">프로필 사진</label>
+        <input id="profile" name="profile" type="file" accept="image/*">
 
         <label for="name">이름</label>
         <input id="name" name="name" maxlength="10" required value="${sessionScope.loginUser.u_name}">
