@@ -9,6 +9,7 @@ import com.ta.travel_agent.schedule.spot.ScheduleDTO;
 import com.ta.travel_agent.schedule.spot.ScheduleSpotDTO;
 import com.ta.travel_agent.schedule.spot.SpotDTO;
 import com.ta.travel_agent.schedule.spot.SpotOrderDTO;
+import com.ta.travel_agent.schedule.route.RouteDTO;
 import org.apache.ibatis.session.SqlSession;
 
 import javax.servlet.http.HttpServletRequest;
@@ -151,6 +152,9 @@ public class SpotDAO {
                 int s_no = schedule.getS_no();
                 List<SpotDTO> spotList = ss.selectList("bo.getSpotsFromSchedule", s_no);
                 schedule.setSpotList(spotList);
+
+                List<RouteDTO> routeList = ss.selectList("bo.getActiveRoutesFromSchedule", s_no);
+                schedule.setRouteList(routeList);
 
                 int totalPriceSch = ss.selectOne("bo.getTotalPriceFromSchedule", s_no);
                 schedule.setS_price(totalPriceSch);

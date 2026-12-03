@@ -94,6 +94,38 @@
         order by s_p_visit_order asc
     </select>
 
+    <!-- ==> Route 관련 로직 -->
+    <select id="getActiveRoutesFromSchedule" resultType="com.ta.travel_agent.schedule.route.RouteDTO">
+        SELECT *
+        FROM route
+        WHERE rt_s_no = #{s_no}
+        AND rt_status = 'Y'
+    </select>
+
+    <insert id="addRoute">
+        insert into Route values(route_seq.nextval, #{rt_s_no}, #{rt_spot_no_from}, #{rt_spot_no_to}, #{rt_distance}, #{rt_duration}, #{rt_transport_type}, #{rt_price}, 'Y')
+    </insert>
+
+    <update id="updateRoute">
+        update Route
+        set rt_spot_no_from = #{rt_spot_no_from},
+            rt_spot_no_to = #{rt_spot_no_to},
+            rt_distance = #{rt_distance},
+            rt_duration = #{rt_duration},
+            rt_transport_type = #{rt_transport_type},
+            rt_price = #{rt_price}
+        where rt_no = #{rt_no}
+    </update>
+
+    <delete id="deleteRoute">
+        delete Route
+        where rt_no = #{rt_no}
+    </delete>
+
+
+
+    <!-- [END] 장소 조회 spot api관련 -->
+
     <select id="getTotalPriceFromSchedule" resultType="java.lang.Integer">
         select NVL( sum(s_p_price), 0)
         from schedule_place

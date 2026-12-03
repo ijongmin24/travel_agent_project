@@ -1,6 +1,7 @@
 package com.ta.travel_agent.schedule.spot;
 
 import com.google.gson.Gson;
+import com.ta.travel_agent.schedule.route.RouteDTO;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
@@ -21,6 +22,8 @@ public class ScheduleDTO {
     private int s_price; // 날짜별 총액
 
     private List<SpotDTO> spotList;
+
+    private List<RouteDTO> routeList;
 
     private String toDataString(Date date) {
         String dateStr = new SimpleDateFormat("yyyy-MM-dd").format(date);

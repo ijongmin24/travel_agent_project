@@ -96,65 +96,111 @@ function renderButton(v){
     `;
 }
 
-function renderRoute(){
+function getTransportIcon(type) {
+    const icons = {
+        "도보": "🚶",
+        "전철": "🚃",
+        "버스": "🚌",
+        "택시": "🚕",
+        "자동차": "🚗"
+    };
 
+    return icons[type] || "🚏";
+}
+
+function renderRoute(routes, s_no, fromNo, toNo, fromName, toName) {
+
+    // 현재 두 장소 사이의 활성 경로 검색
+    const route = routes.find(r =>
+        r.rt_spot_no_from === fromNo &&
+        r.rt_spot_no_to === toNo &&
+        r.rt_status === 'Y'
+    );
+
+    // 경로가 등록되지 않은 경우
+    if (!route) {
+        return `
+            <div class="route-card route-empty"
+                data-from="${fromNo}"
+                data-to="${toNo}">
+
+                <div class="route-content">
+                    <div class="route-header">
+                        <span>＋ 이동 경로</span>
+
+                        <button type="button"
+                            onclick="openRouteCreate(
+                                ${s_no},
+                                ${fromNo},
+                                ${toNo},
+                                '${fromName}',
+                                '${toName}'
+                            )">
+                            경로 등록
+                        </button>
+                    </div>
+
+                    <div class="route-empty-message">
+                        이동 정보를 등록해 보세요.
+                    </div>
+                </div>
+            </div>
+        `;
+    }
+
+    // 경로가 등록된 경우
     return `
-        <div class="route-card">
+        <div class="route-card"
+            data-route-no="${route.rt_no}">
+
             <div class="route-content">
+
                 <div class="route-header">
-                    <div class="route-title">
-                        <span class="route-icon">🚃</span>
-                        <span>이동 경로</span>
+                    <span>
+                        ${getTransportIcon(route.rt_transport_type)}
+                        ${route.rt_transport_type}
+                    </span>
+
+                    <div>
+                        <button type="button"
+                            class="route-edit-btn"
+                            data-route-no="${route.rt_no}"
+                            data-s-no="${route.rt_s_no}"
+                            data-from="${route.rt_spot_no_from}"
+                            data-to="${route.rt_spot_no_to}"
+                            data-transport="${route.rt_transport_type}"
+                            data-distance="${route.rt_distance || ''}"
+                            data-duration="${route.rt_duration || ''}"
+                            data-price="${route.rt_price ?? 0}"
+                        >
+                            수정
+                        </button>
+
+                        <button type="button"
+                            onclick="deleteRoute(${route.rt_no})">
+                            삭제
+                        </button>
                     </div>
-                    <button type="button" class="route-edit-btn">
-                        수정
-                    </button>
                 </div>
+
                 <div class="route-info">
-                    <div class="route-transport">
-                        <span class="route-transport-type">전철</span>
-                        <span class="route-duration">약 25분</span>
-                    </div>
-                    <div class="route-details">
-                        <div class="route-detail">
-                            <span class="detail-label">이동 거리</span>
-                            <span class="detail-value">3.5km</span>
-                        </div>
-                        <div class="route-detail">
-                            <span class="detail-label">예상 비용</span>
-                            <span class="detail-value">¥250</span>
-                        </div>
-                    </div>
+                    <span>거리 ${route.rt_distance || '-'}</span>
+                    <span>시간 ${route.rt_duration || '-'}</span>
+                    <span>비용 ¥${route.rt_price ?? 0}</span>
                 </div>
+
             </div>
         </div>
     `;
-    /*
-    `
-    <div class="route-card route-empty">
-        <div class="route-content">
-            <div class="route-header">
-                <div class="route-title">
-                    <span class="route-icon">＋</span>
-                    <span>이동 경로</span>
-                </div>
-                <button type="button" class="route-edit-btn">
-                    경로 등록
-                </button>
-            </div>
-            <div class="route-empty-message">
-                이동 수단과 예상 비용을 등록해 보세요.
-            </div>
-        </div>
-    </div>
-    `
-    */
 }
 
-function renderSpot(spots, s_no, s_date) {
+function renderSpot(spots, s_no, s_date, routes) {
     console.log(spots, s_no)
 
     return spots.map((v, i) => {
+
+        const nextSpot = spots[i + 1];
+
         return `
             <button class="route-point spot-item"
                 data-s_date="${s_date}"
@@ -173,7 +219,18 @@ function renderSpot(spots, s_no, s_date) {
             >
                 ${renderButton(v)}
             </button>
-            ${spots.length-1 !== i ? renderRoute() : ""}
+            ${
+                nextSpot
+                    ? renderRoute(
+                        routes,
+                        s_no,
+                        v.s_p_no,
+                        nextSpot.s_p_no,
+                        v.spot_name,
+                        nextSpot.spot_name
+                    )
+                    : ""
+            }
         `
     }).join('');
 }
@@ -214,7 +271,7 @@ function getSpots() {
                     </button>
         
                     <div class="spot-list">
-                        ${renderSpot(v.spotList, v.s_no, formatDate(v.s_date))}
+                        ${renderSpot(v.spotList, v.s_no, formatDate(v.s_date), v.routeList)}
                     </div>
         
                     ${renderAddSpot(v.s_no, formatDate(v.s_date))}
