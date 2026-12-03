@@ -19,6 +19,8 @@ public class RegisterC extends HttpServlet {
     }
 
     public void doPost(HttpServletRequest req, HttpServletResponse res) throws IOException, ServletException {
+        req.setCharacterEncoding("UTF-8");
+
         UserDAO.register(req, res);
 
         req.setAttribute("content", "/jsp/user/login.jsp");

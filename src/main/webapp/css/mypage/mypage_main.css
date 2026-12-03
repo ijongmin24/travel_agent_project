@@ -1,0 +1,118 @@
+
+.mypage-wrapper{
+    background-color: #f5f7fb;
+    color: #333;
+
+    h1 {
+        max-width: 1000px;
+        margin: 40px auto 25px;
+        font-size: 28px;
+        font-weight: 700;
+        color: #222;
+    }
+
+    /* 프로필 영역 */
+    body > div:not(.button-container) {
+        box-sizing: border-box;
+    }
+
+    .profile-container {
+        max-width: 1000px;
+        margin: 0 auto 25px;
+        padding: 30px;
+        background: white;
+        border-radius: 14px;
+        box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .profile-image {
+        width: 85px;
+        height: 85px;
+        border-radius: 50%;
+        background: #e9efff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #5278d8;
+        font-size: 14px;
+        font-weight: 600;
+        flex-shrink: 0;
+    }
+
+    .profile-name {
+        font-size: 22px;
+        font-weight: 700;
+    }
+
+    /* 상단 바로가기 버튼 */
+    .button-container {
+        max-width: 1000px;
+        margin: 0 auto 30px;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+    }
+
+    .button-container > div {
+        padding: 22px 15px;
+        background: white;
+        border: 1px solid #edf0f5;
+        border-radius: 12px;
+        text-align: center;
+        font-weight: 600;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+
+    .button-container > div:hover {
+        border-color: #7797e8;
+        color: #5278d8;
+        transform: translateY(-3px);
+        box-shadow: 0 5px 15px rgba(60, 90, 160, 0.08);
+    }
+
+    /* 메뉴 섹션 */
+    .menu-section {
+        max-width: 1000px;
+        margin: 0 auto 25px;
+        padding: 25px 30px;
+        background: white;
+        border-radius: 14px;
+        box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+    }
+
+    .menu-title {
+        margin-bottom: 18px;
+        padding-bottom: 15px;
+        border-bottom: 1px solid #edf0f5;
+        font-size: 19px;
+        font-weight: 700;
+    }
+
+    /* 메뉴 항목 */
+    .menu-list {
+        display: flex;
+        flex-direction : column;
+        gap: 12px;
+    }
+
+    .menu-list > div {
+        padding: 17px 18px;
+        border-radius: 9px;
+        background: #f8f9fc;
+        color: #555;
+        font-size: 15px;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+
+    .menu-list > div:hover {
+        background: #edf2ff;
+        color: #416bd0;
+    }
+
+}
