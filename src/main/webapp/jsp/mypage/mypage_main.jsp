@@ -8,9 +8,20 @@
 <body>
 <div class="mypage-wrapper">
     <div class="profile-container">
-        <div class="profile-image">프로필 사진</div>
+        <div class="profile-image">
+            <c:choose>
+                <c:when test="${not empty sessionScope.loginUser.u_img}">
+                        <img src="${pageContext.request.contextPath}/img/uploadImg/${sessionScope.loginUser.u_img}"
+                             alt="프로필 사진">
+                </c:when>
+                <c:otherwise>
+                    <img src="${pageContext.request.contextPath}/img/uploadImg/default.png"
+                         alt="기본 프로필 사진">
+                </c:otherwise>
+            </c:choose>
+        </div>
         <div class="profile-name">
-            ${sessionScope.loginUser.u_name}님
+            ${sessionScope.loginUser.u_name}
         </div>
     </div>
 

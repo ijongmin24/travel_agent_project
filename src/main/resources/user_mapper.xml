@@ -39,6 +39,17 @@
         #{u_mail}
         )
     </insert>
+
+    <update id="updateUser" parameterType="com.ta.travel_agent.user.UserDTO">
+        UPDATE users
+        SET
+        u_name = #{u_name},
+        u_password = #{u_password},
+        u_img = #{u_img},
+        u_phone = #{u_phone},
+        u_mail = #{u_mail}
+        WHERE u_id = #{u_id}
+    </update>
 </mapper>
 
 
