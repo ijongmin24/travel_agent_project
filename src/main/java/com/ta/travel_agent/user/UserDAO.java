@@ -69,6 +69,10 @@ public class UserDAO {
 
     public static UserDTO getUserInfo(HttpServletRequest req){
         HttpSession session = req.getSession(false);
+
+        if (session == null) {
+            return null;
+        }
         return (UserDTO) session.getAttribute("loginUser");
     }
 

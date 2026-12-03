@@ -329,7 +329,16 @@ public class BoardDAO {
 
             int c_no = Integer.parseInt(request.getParameter("c_no"));
 
-            int result = ss.update("jmqqq.deleteComment", c_no);
+            // 로그인 사용자 확인
+            UserDTO loginUser = (UserDTO) request.getSession().getAttribute("loginUser");
+            String userId = loginUser.getU_id();
+
+            // 댓글 번호와 작성자 ID를 함께 전달
+            Map<String, Object> param = new HashMap<>();
+            param.put("c_no", c_no);
+            param.put("userId", userId);
+
+            int result = ss.update("jmqqq.deleteComment", param);
 
             ss.commit();
 

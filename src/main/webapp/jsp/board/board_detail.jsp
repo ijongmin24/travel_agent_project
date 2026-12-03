@@ -15,15 +15,19 @@
     <c:forEach items="${boards}" var="b">
     <div class="wrap">
         <div>${b.b_title}
-            <button type="button" onclick="location.href='${pageContext.request.contextPath}/board/edit?b_no=${b.b_no}'">
-                수정</button>
-            <button type="button"
-                    onclick="if(confirm('정말 삭제하시겠습니까?')) {
-                            location.href=
-                            '${pageContext.request.contextPath}/board/delete?b_no=${b.b_no}';
-                            }">
-                삭제
-            </button>
+            <c:if test="${sessionScope.loginUser.u_id eq b.b_u_id}">
+                <button type="button"
+                        onclick="location.href='${pageContext.request.contextPath}/board/edit?b_no=${b.b_no}'">
+                    수정
+                </button>
+
+                <button type="button"
+                        onclick="if(confirm('정말 삭제하시겠습니까?')) {
+                                location.href='${pageContext.request.contextPath}/board/delete?b_no=${b.b_no}';
+                                }">
+                    삭제
+                </button>
+            </c:if>
         </div>
         <div>${b.cg_name}</div>
         <div>${b.r_name}</div>
@@ -72,18 +76,21 @@
                     <div class="comment_writer"> ${com.u_name} </div>
                     <div class="comment_content"> ${com.c_content}
                         <div class="reply-edit-btn">
-                        <button type="button"
-                                class="deleteCommentBtn"
-                                data-no="${com.c_no}"
-                                data-b_no="${boards[0].b_no}">
-                            삭제
-                        </button>
+                            <c:if test="${sessionScope.loginUser.u_id eq com.c_u_id}">
+                            <button type="button"
+                                    class="deleteCommentBtn"
+                                    data-no="${com.c_no}"
+                                    data-b_no="${boards[0].b_no}">
+                                삭제
+                            </button>
                         <button type="button"
                                 class="editCommentBtn"
                                 data-no="${com.c_no}"
                                 data-b_no="${boards[0].b_no}">
                             수정
                         </button>
+                            </c:if>
+
                     </div>
                     </div>
                     <div class="comment_info">
