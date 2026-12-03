@@ -27,6 +27,8 @@
              width="22">
         스크랩 <span id="scrap-count">0</span>
     </button>
+
+    <button onclick="location.href='/schedule/import?t_no='+${param.t_no}">내 일정으로 불러오기</button>
 </div>
 
 <div style="display: flex; flex-direction: row; width: 100%; margin-top : 20px">
