@@ -34,42 +34,6 @@ insert into SMALL_AREA values (SMALL_AREA_SEQ.nextval,28,'돈다바야시','돈�
 insert into SMALL_AREA values (SMALL_AREA_SEQ.nextval,28,'미노오','미노오','미노오');
 insert into SMALL_AREA values (SMALL_AREA_SEQ.nextval,28,'이즈미','이즈미','이즈미');
 
-update SMALL_AREA
-set SA_INFO = '에메랄드빛 바다와 아름다운 산호초, 스노클링으로 유명한 섬'
-where SA_NAME = '이시가키섬';
-update SMALL_AREA
-set SA_INFO = '투명한 바다와 새하얀 모래 해변이 펼쳐지는 열대 휴양지'
-where SA_NAME = '미야코섬';
-update SMALL_AREA
-set SA_INFO = '전통 붉은 기와집과 물소 마차로 유명한 아름다운 섬'
-where SA_NAME = '다케토미섬';
-update SMALL_AREA
-set SA_INFO = '고래 관찰과 투명한 바다, 아름다운 산호초로 유명한 섬'
-where SA_NAME = '자마미섬';
-update SMALL_AREA
-set SA_INFO = '독특한 산악 지형과 아름다운 해안 풍경을 간직한 작은 섬'
-where SA_NAME = '이에섬';
-update SMALL_AREA
-set SA_INFO = '맑고 푸른 바다와 새하얀 모래톱으로 유명한 휴양 섬'
-where SA_NAME = '구메섬';
-update SMALL_AREA
-set SA_INFO = '아름다운 해안과 열대 식물, 오키나와 북부 관광의 중심 도시'
-where SA_NAME = '나고';
-update SMALL_AREA
-set SA_INFO = '추라우미 수족관과 에메랄드빛 해변으로 유명한 관광 지역'
-where SA_NAME = '모토부';
-update SMALL_AREA
-set SA_INFO = '전통 류큐 도자기와 아름다운 해안 절벽이 매력적인 마을'
-where SA_NAME = '요미탄';
-update SMALL_AREA
-set SA_INFO = '세계문화유산과 아름다운 해안 절경, 전통 류큐 문화가 남아있는 도시'
-where SA_NAME = '난조';
-
-
-select * from SMALL_AREA where SA_BA_NO= 48;
-
-select * from SMALL_AREA;
-
 
 -- 아오모리 (BA_NO = 3)
 INSERT INTO SMALL_AREA VALUES (SMALL_AREA_SEQ.NEXTVAL, 3, '히로사키', '히로사키', '히로사키');
@@ -598,10 +562,6 @@ INSERT INTO SMALL_AREA VALUES (SMALL_AREA_SEQ.NEXTVAL, 48, '나고', '나고', '
 INSERT INTO SMALL_AREA VALUES (SMALL_AREA_SEQ.NEXTVAL, 48, '모토부', '모토부', '모토부');
 INSERT INTO SMALL_AREA VALUES (SMALL_AREA_SEQ.NEXTVAL, 48, '요미탄', '요미탄', '요미탄');
 INSERT INTO SMALL_AREA VALUES (SMALL_AREA_SEQ.NEXTVAL, 48, '난조', '난조', '난조');
-
-
-
-
 
 
 select * from SMALL_AREA;
