@@ -207,6 +207,9 @@
             and s_p_spot_no = #{spot_no}
     </update>
 
+    <!-- 일정 삭제 -->
+    <!-- cascade 설정? -->
+
     <!-- 다른 사람 일정 불러오기 -->
     <select id="getTravelInfo">
         select *
@@ -229,6 +232,40 @@
     <insert id="copyRoute">
         insert into Route values(route_seq.nextval, #{rt_s_no}, #{rt_spot_no_from}, #{rt_spot_no_to}, #{rt_distance}, #{rt_duration}, #{rt_transport_type}, #{rt_price}, #{rt_status})
     </insert>
+
+
+    <!-- 스크랩 및 좋아요 -->
+    <insert id="scrapTravel">
+        insert into Travel_Scrap values(travel_scrap_seq.nextval, #{t_no}, #{u_id}, sysdate)
+    </insert>
+
+    <select id="checkScrapTravel" resultType="java.lang.Integer">
+        select count(*) from Travel_Scrap where t_s_t_no = #{t_no} and t_s_u_id = #{u_id}
+    </select>
+
+    <delete id="deleteScrapTravel">
+        delete travel_scrap where t_s_t_no = #{t_no} and t_s_u_id = #{u_id}
+    </delete>
+
+    <select id="getCountScrapTravel" resultType="java.lang.Integer">
+        select count(*) from Travel_Scrap where t_s_t_no = #{t_no}
+    </select>
+
+    <insert id="likeTravel">
+        insert into Travel_like values(travel_like_seq.nextval, #{t_no}, #{u_id}, sysdate)
+    </insert>
+
+    <select id="checkLikeTravel" resultType="java.lang.Integer">
+        select count(*) from Travel_like where t_l_t_no = #{t_no} and t_l_u_id = #{u_id}
+    </select>
+
+    <delete id="deleteLikeTravel">
+        delete Travel_like where t_l_t_no = #{t_no} and t_l_u_id = #{u_id}
+    </delete>
+
+    <select id="getCountLikeTravel" resultType="java.lang.Integer">
+        select count(*) from Travel_like where t_l_t_no = #{t_no}
+    </select>
 
 </mapper>
 
