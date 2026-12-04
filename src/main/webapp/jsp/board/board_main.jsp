@@ -52,7 +52,6 @@
             <div>제목</div>
             <div>좋아요</div>
             <div>조회수</div>
-            <div>스크랩수</div>
             <div>날짜</div>
         </div>
         <c:forEach items="${boards}" var="b">
@@ -62,7 +61,6 @@
                 <div>${b.b_title}</div>
                 <div>${b.b_like}</div>
                 <div>${b.b_view}</div>
-                <div>${b.b_scrap}</div>
                 <div><fmt:formatDate value="${b.b_created_date}" pattern="yyyy-MM-dd"/></div>
             </div>
         </c:forEach>
