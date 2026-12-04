@@ -32,6 +32,15 @@
 </div>
 
 <h1>다른 회원들이 많이 본 일정</h1>
+<div class="top3-schedule">
+    <c:forEach items="${top3}" var="t">
+        <div>
+            <div>${t.t_title}</div>
+            <div>${t.r_name}</div>
+            <div>${t.t_like}</div>
+        </div>
+    </c:forEach>
+</div>
 
 <h1><span>모몽가</span> 님을 위한 추천</h1>
 
@@ -40,10 +49,10 @@
     <div class="recommend-slider">
         <%--        forEach--%>
         <div><img src="img/info/slider-event/matsuyama.jpeg"></div>
-            <div><img src="img/info/slider-event/nagasaki.jpeg"></div>
-            <div><img src="img/info/slider-event/yakusima.jpeg"></div>
-            <div><img src="img/info/slider-event/matsuyama.jpeg"></div>
-            <div><img src="img/info/slider-event/yakusima.jpeg"></div>
+        <div><img src="img/info/slider-event/nagasaki.jpeg"></div>
+        <div><img src="img/info/slider-event/yakusima.jpeg"></div>
+        <div><img src="img/info/slider-event/matsuyama.jpeg"></div>
+        <div><img src="img/info/slider-event/yakusima.jpeg"></div>
     </div>
     <button type="button" class="custom-next" id="slide2-next">❯</button>
 </div>
