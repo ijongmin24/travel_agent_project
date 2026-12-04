@@ -315,6 +315,19 @@
         select count(*) from Travel_like where t_l_t_no = #{t_no}
     </select>
 
+    <!-- 스케쥴 image -->
+    <update id="updateTravelImage">
+        update travel
+        set t_img = #{savedName}
+        where t_no = #{t_no}
+    </update>
+
+    <select id="getTravelImage" resultType="java.lang.String">
+        select t_img
+        from travel
+        where t_no = #{t_no}
+    </select>
+
 </mapper>
 
 
