@@ -42,6 +42,15 @@
         order by t_updated_date desc
     </select>
 
+    <select id="getMyScrapTravel" resultType="com.ta.travel_agent.schedule.TravelDTO">
+        select *
+        from travel_scrap, travel, region
+        where t_r_no = r_no
+        and t_s_u_id = #{id}
+        and t_s_t_no = t_no
+        order by t_s_created_date desc
+    </select>
+
     <select id="getOthersTravel" resultType="com.ta.travel_agent.schedule.TravelDTO">
         select *
         from travel, region

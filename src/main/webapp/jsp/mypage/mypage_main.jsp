@@ -43,6 +43,10 @@
         <div class="menu-list">
             <div class="menu-subtitle" onclick="location.href='${pageContext.request.contextPath}/mypage/comment'">내가 쓴 댓글</div>
         </div>
+
+        <div class="menu-list">
+            <div class="menu-subtitle" onclick="location.href='${pageContext.request.contextPath}/mypage/schedule'">내가 만든 일정</div>
+        </div>
     </div>
 
     <!-- 스크랩 -->
@@ -50,7 +54,7 @@
         <div class="menu-title">스크랩</div>
 
         <div class="menu-list">
-            <div>스크랩한 일정</div>
+            <div class="menu-subtitle" onclick="location.href='${pageContext.request.contextPath}/mypage/schedule/scrap'">스크랩한 일정</div>
         </div>
     </div>
 
