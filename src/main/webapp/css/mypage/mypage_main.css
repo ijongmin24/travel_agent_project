@@ -48,6 +48,27 @@
         font-weight: 700;
     }
 
+    .profile-btn {
+        margin-left: auto;
+        padding: 11px 20px;
+        background: #f5f7ff;
+        border: 1px solid #dce5ff;
+        border-radius: 10px;
+        color: #555;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.2s ease;
+        white-space: nowrap;
+    }
+
+    .profile-btn:hover {
+        background: #edf2ff;
+        color: #416bd0;
+        box-shadow: 0 4px 10px rgba(82, 120, 216, 0.2);
+        transform: translateY(-2px);
+    }
+
     /* 상단 바로가기 버튼 */
     .button-container {
         max-width: 1000px;

@@ -9,7 +9,7 @@
 <div class="mypage-wrapper">
     <!-- 내가 쓴 댓글 -->
     <div class="menu-list">
-        <div class="menu-subtitle" onclick="location.href='${pageContext.request.contextPath}/mypage/comment'">내가 쓴 댓글</div>
+        <div class="menu-subtitle"><h1 style="text-align: center">내가 쓴 댓글</h1></div>
 
         <c:choose>
             <c:when test="${not empty myComments}">
