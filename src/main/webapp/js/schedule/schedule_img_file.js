@@ -1,4 +1,3 @@
-
 $(function () {
     const t_no = new URLSearchParams(location.search).get("t_no");
 
@@ -57,7 +56,7 @@ $(function () {
 
         const formData = new FormData();
         formData.append("b_file", selectedFile);
-        formData.append("t_no", t_no );
+        formData.append("t_no", t_no);
 
         $.ajax({
             url: "/schedule/add/image",
@@ -111,8 +110,9 @@ $(function () {
                 imgWrapper.empty();
                 uploadWrapper.empty();
 
-                if(!res.img) {
-                    uploadWrapper.append(`
+                if (!res.img) {
+                    if (window.location.pathname.includes("schedule/add/main")) {
+                        uploadWrapper.append(`
                         <div class="write-section">
                             <label>이미지 첨부</label>
 
@@ -138,8 +138,8 @@ $(function () {
                             </div>
                         </div>
                     `)
-                }
-                else{
+                    }
+                } else {
                     const img = $("<img>").attr({
                         src: res.img.url,
                         alt: res.img.name

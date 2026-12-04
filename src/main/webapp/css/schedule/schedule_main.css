@@ -61,3 +61,38 @@
 .custom-next{
     right: 0;
 }
+
+/* TOP 3 일정 */
+.top3-schedule {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 50px;
+}
+
+.schedule-item {
+    min-height: 180px;
+    padding: 25px;
+    background-color: white;
+    border: 1px solid #eee;
+    border-radius: 14px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+    transition: 0.2s;
+}
+
+.schedule-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.schedule-item h3 {
+    margin: 0;
+    font-size: 19px;
+    font-weight: 700;
+}
+.schedule-img img {
+    width: 200px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+}
