@@ -20,7 +20,7 @@ const url = new URL(window.location.href);
         }));
     d[l] ? console.warn(p + " only loads once. Ignoring:", g) : d[l] = (f, ...n) => r.add(f) && u().then(() => d[l](f, ...n))
 })({
-    key: CONFIG.DEMO_KEY,
+    key: CONFIG.GOOGLE_MAPS_API_KEY,
     v: "weekly",
 });
 const data = {};
