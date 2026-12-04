@@ -51,7 +51,6 @@
 
         <div class="menu-list">
             <div>스크랩한 일정</div>
-            <div>스크랩한 게시물</div>
         </div>
     </div>
 

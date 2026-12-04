@@ -117,6 +117,12 @@ create table board_scrap
 
 create sequence board_scrap_seq;
 
+drop table BOARD_SCRAP;
+
+drop sequence BOARD_SCRAP_SEQ;
+
+select * from board_scrap;
+
 -- 스팟
 create table spot
 (
