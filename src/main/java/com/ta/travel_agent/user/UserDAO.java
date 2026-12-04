@@ -349,4 +349,22 @@ public class UserDAO {
             }
         }
     }
+
+    public static List<BoardDTO> getMyLikes(String userId) {
+        SqlSession ss = null;
+
+        try {
+            ss = MyBatis.connect();
+
+            return ss.selectList("users.getMyLikes", userId);
+        } catch (Exception e) {
+            e.printStackTrace();
+            return null;
+        } finally {
+            if (ss != null) {
+                ss.close();
+            }
+        }
+
+    }
 }

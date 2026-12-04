@@ -26,8 +26,13 @@
     </div>
 
     <div class="button-container">
+<<<<<<< HEAD
+        <div onclick="location.href='${pageContext.request.contextPath}/mypage/like'">내 좋아요 내역</div>
+        <div>내 스크랩 내역</div>
+=======
         <div>내 좋아요 내역</div>
         <div onclick="location.href='/mypage/schedule/scrap'">내 스크랩 내역</div>
+>>>>>>> 349359e53a56599022010fc8bfd11e5e7063f07a
         <div onclick="location.href='/mypage/edit'">내 정보 수정</div>
     </div>
     <!-- 내 활동 -->

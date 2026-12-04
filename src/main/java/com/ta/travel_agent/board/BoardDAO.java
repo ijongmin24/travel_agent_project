@@ -52,7 +52,9 @@ public class BoardDAO {
         } catch (Exception e) {
             e.printStackTrace();
         } finally {
-            ss.close();
+            if (ss != null) {
+                ss.close();
+            }
         }
     }
 
@@ -200,6 +202,25 @@ public class BoardDAO {
             // 게시글 조회
             List<BoardDTO> boards = ss.selectList("jmqqq.detailBoard", b_no);
             request.setAttribute("boards",boards);
+
+            // 좋아요 수 조회
+            int likeCount = ss.selectOne("jmqqq.countLike", b_no);
+            request.setAttribute("likeCount", likeCount);
+
+            // 로그인 사용자 좋아요 여부 확인
+            UserDTO user = UserDAO.getUserInfo(request);
+
+            int isLiked = 0;
+
+            if (user != null) {
+                Map<String, String> data = new HashMap<>();
+                data.put("b_no", b_no);
+                data.put("u_id", user.getU_id());
+
+                isLiked = ss.selectOne("jmqqq.checkLike", data);
+            }
+
+            request.setAttribute("isLiked", isLiked);
 
             // 지역 목록 조회
             List<RegionDTO> regions = ss.selectList("jmqqq.getRegion");
