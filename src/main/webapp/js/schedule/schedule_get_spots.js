@@ -295,7 +295,8 @@ function getSpots() {
             `);
         }
 
-        let totalPrice = Number(res.totalPrice);
+        $("#total-price-yen").text(res.totalPrice + "¥");
+        let totalPrice = convertToKRW(Number(res.totalPrice));
         $("#total-price").text(totalPrice + "원")
 
         // 추후 날짜 별 비용 합계 구하고 싶으면 res.spots.s_price 참조
@@ -436,6 +437,9 @@ function addEventSpotList() {
     }
 }
 
-$(() => {
+$(async () => {
+
+    await initExchangeRate();
+
     getSpots();
 })
