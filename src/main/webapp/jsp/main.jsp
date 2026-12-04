@@ -1,3 +1,4 @@
+<%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
 <%@ page contentType="text/html;charset=UTF-8" language="java" %>
 <html>
 <head>
@@ -5,9 +6,14 @@
     <script src="https://code.jquery.com/jquery-3.8.0.js"></script>
     <script type="text/javascript" src="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
     <link rel="stylesheet" type="text/css" href="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
-    <link rel="stylesheet" href="/css/schedule/schedule_main.css"/>
+    <link rel="stylesheet" href="/css/index.css"/>
 </head>
 <body>
+
+<div class="search">
+    <jsp:include page="/jsp/search.jsp"></jsp:include>
+</div>
+
     <div class="banner-slider-wrapper">
         <button type="button" class="custom-prev" id="slide1-prev">❮</button>
         <div class="banner-slider">
@@ -21,7 +27,7 @@
     <div>
 <h4>- 내 조건에 맞는 여행지는 어디일까?</h4>
     </div>
-<div>
+<div class="search-filter">
     <select name="" id="">
         <option value=""></option>
     </select>
@@ -45,8 +51,15 @@
     <button>
         검색
     </button>
+</div>
 
-    
+    <div class="schedule">
+        <c:forEach items="${top3}" var="s">
+            <div class="schedule-item">
+                <h3>${s.t_title}</h3>
+            </div>
+        </c:forEach>
+    </div>
 
 </div>
 </body>

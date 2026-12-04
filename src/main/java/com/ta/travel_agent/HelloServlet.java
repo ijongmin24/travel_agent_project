@@ -11,8 +11,8 @@ import javax.servlet.annotation.*;
 public class HelloServlet extends HttpServlet {
 
     public void doGet(HttpServletRequest request, HttpServletResponse response) throws IOException, ServletException {
-//        ScheduleDAO.
-        
+        ScheduleDAO.getTop3TravelByLike(request);
+
         request.setAttribute("content", "/jsp/main.jsp");
 
         request.getRequestDispatcher("/index.jsp").forward(request, response);
