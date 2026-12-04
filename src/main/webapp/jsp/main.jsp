@@ -56,6 +56,9 @@
 <div class="schedule">
     <c:forEach items="${top3}" var="s">
         <div class="schedule-item">
+            <div class="schedule-img">
+                <img src="/upload/schedule/${s.t_img}">
+            </div>
             <h3>${s.t_title}</h3>
         </div>
     </c:forEach>

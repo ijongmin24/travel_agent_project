@@ -5,6 +5,7 @@ import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
 import com.ta.travel_agent.MyBatis;
 import com.ta.travel_agent.board.RegionDTO;
+import com.ta.travel_agent.info.InfoSADTO;
 import com.ta.travel_agent.schedule.route.RouteDTO;
 import com.ta.travel_agent.schedule.spot.ScheduleDTO;
 import com.ta.travel_agent.schedule.spot.ScheduleSpotDTO;
@@ -479,6 +480,22 @@ public class ScheduleDAO {
 
             List<TravelDTO> travels = ss.selectList("bo.getTop3TravelByLike");
             req.setAttribute("top3", travels);
+
+        } catch (Exception e) {
+            e.printStackTrace();
+        } finally {
+            ss.close();
+        }
+    }
+
+    public static void getRandomSA(HttpServletRequest req) {
+        SqlSession ss = null;
+
+        try {
+            ss = MyBatis.connect();
+
+            List<InfoSADTO> randomSAs = ss.selectList("bo.getRandomSmallArea");
+            req.setAttribute("randomSA6", randomSAs);
 
         } catch (Exception e) {
             e.printStackTrace();

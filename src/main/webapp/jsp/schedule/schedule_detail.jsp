@@ -31,6 +31,10 @@
     <button onclick="location.href='/schedule/import?t_no='+${param.t_no}">내 일정으로 불러오기</button>
 </div>
 
+<div id="schedule-img-wrapper"></div>
+
+<div id="schedule-upload-wrapper"></div>
+
 <div style="display: flex; flex-direction: row; width: 100%; margin-top : 20px">
     <div style="display:flex; flex-direction: column; align-items:center; gap:16px;min-width: 50%;" id="all-spot-list">
 <%--        <div class="route-container">--%>
@@ -73,4 +77,5 @@
 <script src="/js/schedule/google_map.js"></script>
 <script src="/js/schedule/schedule_get_spots.js"></script>
 <script src="/js/schedule/travel_scrap_like.js"></script>
+<script src="/js/schedule/schedule_img_file.js"></script>
 </html>
