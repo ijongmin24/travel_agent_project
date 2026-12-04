@@ -27,29 +27,9 @@
 <div style="display: flex">
     <c:forEach items="${viewRes}" var="sa" varStatus="st">
         <div class="sa_names" data-jp-name="${sa.sa_jp_name}">${sa.sa_name}</div>
-
-<%--        <c:forEach items="${sa.restaurants}" var="r">--%>
-<%--            <div class="area-info">--%>
-<%--                    &lt;%&ndash; 가게 사진 &ndash;%&gt;--%>
-<%--                <div class="area-img">--%>
-<%--                    <img src="${r.rs_img}">--%>
-<%--                </div>--%>
-<%--                    &lt;%&ndash; 가게 이름 + 설명 &ndash;%&gt;--%>
-<%--                <div class="area-details">--%>
-<%--                    <div class="area-name">${r.rs_name}</div>--%>
-<%--                    <div class="res-description">--%>
-<%--                        <div>가게위치: ${r.rs_place}</div>--%>
-<%--                        <div>영업시간: ${r.rs_time}</div>--%>
-<%--                        <div>가게전화: ${r.rs_call}</div>--%>
-<%--                        <div>기타정보: ${r.rs_info}</div>--%>
-<%--                    </div>--%>
-<%--                </div>--%>
-<%--            </div>--%>
-
-<%--        </c:forEach>--%>
     </c:forEach>
 </div>
-    <div class="restaurant-wrap"></div>
+<div class="restaurant-wrap"></div>
 
 
 </body>
