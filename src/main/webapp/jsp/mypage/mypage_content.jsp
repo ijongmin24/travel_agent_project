@@ -9,7 +9,7 @@
 <div class="mypage-wrapper">
         <!-- 내 게시물 -->
         <div class="menu-list">
-            <div class="menu-subtitle">내 게시물</div>
+            <div class="menu-subtitle"><h1 style="text-align: center">내 게시물</h1></div>
 
             <c:choose>
                 <c:when test="${not empty myBoards}">

@@ -9,24 +9,24 @@
     <link rel="stylesheet" href="/css/index.css"/>
 </head>
 <body>
-
+<div>
 <div class="search">
     <jsp:include page="/jsp/search.jsp"></jsp:include>
 </div>
 
-    <div class="banner-slider-wrapper">
-        <button type="button" class="custom-prev" id="slide1-prev">❮</button>
-        <div class="banner-slider">
-            <%--        forEach--%>
-            <div><img src="${pageContext.request.contextPath}/img/info/slider-event/matsuyama.jpeg"></div>
-            <div><img src="${pageContext.request.contextPath}/img/info/slider-event/nagasaki.jpeg"></div>
-            <div><img src="${pageContext.request.contextPath}/img/info/slider-event/yakusima.jpeg"></div>
-        </div>
-        <button type="button" class="custom-next" id="slide1-next">❯</button>
+<div class="banner-slider-wrapper">
+    <button type="button" class="custom-prev" id="slide1-prev">❮</button>
+    <div class="banner-slider">
+        <%--        forEach--%>
+        <div><img src="${pageContext.request.contextPath}/img/info/slider-event/matsuyama.jpeg"></div>
+        <div><img src="${pageContext.request.contextPath}/img/info/slider-event/nagasaki.jpeg"></div>
+        <div><img src="${pageContext.request.contextPath}/img/info/slider-event/yakusima.jpeg"></div>
     </div>
-    <div>
-<h4>- 내 조건에 맞는 여행지는 어디일까?</h4>
-    </div>
+    <button type="button" class="custom-next" id="slide1-next">❯</button>
+</div>
+<div>
+    <h4>- 내 조건에 맞는 여행지는 어디일까?</h4>
+</div>
 <div class="search-filter">
     <select name="" id="">
         <option value=""></option>
@@ -53,14 +53,17 @@
     </button>
 </div>
 
-    <div class="schedule">
-        <c:forEach items="${top3}" var="s">
-            <div class="schedule-item">
-                <h3>${s.t_title}</h3>
-            </div>
-        </c:forEach>
-    </div>
+<div class="schedule">
+    <c:forEach items="${top3}" var="s">
+        <div class="schedule-item">
+            <h3>${s.t_title}</h3>
+        </div>
+    </c:forEach>
+</div>
 
+<div>
+    <h4>관광지 추천</h4>
+</div>
 </div>
 </body>
 <script src="/js/schedule/schedule_main.js"></script>

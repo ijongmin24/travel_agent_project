@@ -8,8 +8,9 @@
 <body>
 <div class="mypage-wrapper">
         <!-- 좋아요 누른 게시물 -->
-        <div class="menu-list">
-            <div class="menu-subtitle">내 좋아요 내역</div>
+        <div class="menu-list">    
+
+            <div class="menu-subtitle"><h1 style="text-align: center">내 좋아요 내역</h1></div>
 
             <c:choose>
                 <c:when test="${not empty myLikes}">
