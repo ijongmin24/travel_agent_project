@@ -83,6 +83,18 @@
         AND b.b_status = 'Y'
         ORDER BY c.c_created_date DESC
     </select>
+
+    <!--내가 좋아요 누른 게시글 조회 -->
+    <select id="getMyLikes" resultType="com.ta.travel_agent.board.BoardDTO">
+    SELECT b.*
+    FROM BOARD b
+    JOIN BOARD_LIKE bl
+    ON b.B_NO = bl.B_L_B_NO
+    WHERE bl.B_L_U_ID = #{u_id}
+    AND b.B_STATUS = 'Y'
+    ORDER BY bl.B_L_CREATED_DATE DESC
+    </select>
+
 </mapper>
 
 

@@ -40,14 +40,20 @@
         </div>
     </div>
 
-        <!-- 좋아요 / 스크랩 -->
         <div class="board-actions">
-            <button type="button" id="likeBtn" data-no="${b.b_no}">
+            <button type="button"
+                    id="likeBtn"
+                    data-no="${b.b_no}"
+                    data-liked="${isLiked}"
+                    data-empty="${pageContext.request.contextPath}/img/board/heart_empty.jpg"
+                    data-filled="${pageContext.request.contextPath}/img/board/heart_filled.jpg">
+
                 <img id="heartIcon"
-                     src="${pageContext.request.contextPath}/img/board/heart_empty.jpg"
+                     src="${pageContext.request.contextPath}/img/board/${isLiked == 1 ? 'heart_filled.jpg' : 'heart_empty.jpg'}"
                      alt="좋아요"
                      width="22">
-                좋아요 <span id="likeCount">${b.b_like}</span>
+
+                좋아요 <span id="likeCount">${likeCount}</span>
             </button>
         </div>
     </c:forEach>
