@@ -492,14 +492,14 @@ public class BoardDAO {
             data.put("u_id", u_id);
 
             // 좋아요 여부 확인
-//            int check = ss.selectOne("jmqqq.checkLike", data);
+            int check = ss.selectOne("jmqqq.checkLike", data);
 
-//            if (check == 0) {
+            if (check == 0) {
                 ss.insert("jmqqq.addLike", data);
-//            }
-//            else {
-//                ss.delete("jmqqq.deleteLike", data);
-//            }
+            }
+            else {
+                ss.delete("jmqqq.deleteLike", data);
+            }
 
             // 변경사항 저장
             ss.commit();

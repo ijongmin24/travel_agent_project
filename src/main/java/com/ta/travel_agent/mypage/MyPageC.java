@@ -38,6 +38,10 @@ public class MyPageC extends HttpServlet {
 
 
     public void doPost(HttpServletRequest req, HttpServletResponse res) throws IOException, ServletException {
+        req.setAttribute("content", "/jsp/mypage/mypage_content.jsp");
+
+        req.getRequestDispatcher("/index.jsp").forward(req, res);
+
 
     }
 }
