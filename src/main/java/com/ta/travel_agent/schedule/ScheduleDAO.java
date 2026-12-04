@@ -450,4 +450,23 @@ public class ScheduleDAO {
             }
         }
     }
+
+
+    public static void getMyScrapTravelList(HttpServletRequest req) {
+        SqlSession ss = null;
+
+        try {
+            ss = MyBatis.connect();
+
+            String id = UserDAO.getUserInfo(req).getU_id();
+
+            List<TravelDTO> travels = ss.selectList("bo.getMyScrapTravel", id);
+            req.setAttribute("travels", travels);
+
+        } catch (Exception e) {
+            e.printStackTrace();
+        } finally {
+            ss.close();
+        }
+    }
 }
