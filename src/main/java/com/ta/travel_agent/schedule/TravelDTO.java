@@ -22,6 +22,8 @@ public class TravelDTO {
     private Date t_created_date;
     private Date t_updated_date;
 
+    private int t_like;
+
     private String toDataString(Date date) {
         String dateStr = new SimpleDateFormat("yyyy-MM-dd").format(date);
 

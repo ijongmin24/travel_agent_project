@@ -53,7 +53,7 @@ public class UserDAO {
             } else {
                 req.setAttribute("error", "아이디 또는 비밀번호가 틀렸습니다.");
 
-                req.setAttribute("content", "/jsp/login.jsp");
+                req.setAttribute("content", "/jsp/user/login.jsp");
                 req.getRequestDispatcher("/index.jsp").forward(req, res);
             }
         } catch (Exception e) {

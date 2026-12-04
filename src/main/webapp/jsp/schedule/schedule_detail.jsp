@@ -12,6 +12,25 @@
 </head>
 <body>
 
+<div style="display : flex; justify-content : end; gap : 16px">
+    <button id="like-button">
+        <img id="heartIcon"
+         src="${pageContext.request.contextPath}/img/board/heart_empty.jpg"
+         alt="좋아요"
+         width="22">
+        좋아요 <span id="like-count">0</span>
+    </button>
+    <button id="scrap-button">
+        <img id="scrapIcon"
+             src="${pageContext.request.contextPath}/img/board/heart_empty.jpg"
+             alt="좋아요"
+             width="22">
+        스크랩 <span id="scrap-count">0</span>
+    </button>
+
+    <button onclick="location.href='/schedule/import?t_no='+${param.t_no}">내 일정으로 불러오기</button>
+</div>
+
 <div style="display: flex; flex-direction: row; width: 100%; margin-top : 20px">
     <div style="display:flex; flex-direction: column; align-items:center; gap:16px;min-width: 50%;" id="all-spot-list">
 <%--        <div class="route-container">--%>
@@ -35,11 +54,9 @@
 <%--        </div>--%>
     </div>
 
-    <div style="display:flex; flex-direction:column; align-items:center; justify-content:center;  min-width: 50%;">
-        <div style="display: flex; width: 100%; gap :12px; justify-content:center; margin-bottom: 20px">
-            <button>보조 기능</button>
+    <div style="display:flex; flex-direction:column; align-items:center; min-width: 50%;">
+        <div style="display: flex; width: 100%; gap :12px; margin-bottom: 20px">
             <div>상세 보기</div>
-            <button>다른 사람 일정 가져오기</button>
         </div>
 
         <div id="map-container" style="height: 400px; width: 400px;"></div>
@@ -55,4 +72,5 @@
 </body>
 <script src="/js/schedule/google_map.js"></script>
 <script src="/js/schedule/schedule_get_spots.js"></script>
+<script src="/js/schedule/travel_scrap_like.js"></script>
 </html>

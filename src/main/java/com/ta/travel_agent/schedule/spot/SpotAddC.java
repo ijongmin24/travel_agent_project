@@ -20,6 +20,7 @@ public class SpotAddC extends HttpServlet {
     }
 
     public void doPost(HttpServletRequest req, HttpServletResponse res) throws IOException, ServletException {
+
         JsonObject obj = SpotDAO.addSpot(req, res);
 
         res.setContentType("application/json; charset=UTF-8");

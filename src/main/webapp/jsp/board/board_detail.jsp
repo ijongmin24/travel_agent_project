@@ -49,10 +49,6 @@
                      width="22">
                 좋아요 <span id="likeCount">${b.b_like}</span>
             </button>
-
-            <button type="button" id="scrapBtn">
-                저장
-            </button>
         </div>
     </c:forEach>
 
