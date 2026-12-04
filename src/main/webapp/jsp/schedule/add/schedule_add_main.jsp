@@ -71,7 +71,7 @@
             <input type="date" id="date" readonly>
             <label for="place">장소</label>
             <input type="text" id="place" readonly>
-            <label for="price">비용</label>
+            <label for="price">비용 ¥</label>
             <input type="number" id="price"/>
 
             <div style="display: flex; align-items: center; justify-content: center; gap: 16px">
@@ -87,6 +87,7 @@
         <%--    총예산--%>
         <div class="spend-container">
             <span>총 예상 비용</span>
+            <strong id="total-price-yen">0¥</strong>
             <strong id="total-price">0원</strong>
         </div>
     </div>
@@ -153,7 +154,7 @@
         </div>
 
         <div class="route-form-group">
-            <label for="rt_price">예상 비용</label>
+            <label for="rt_price">예상 비용 ¥</label>
             <input type="number" name="rt_price"
                    id="rt_price" min="0" value="0">
         </div>
@@ -171,6 +172,7 @@
 
 </body>
 <script src="/js/schedule/google_map.js"></script>
+<script src="/js/schedule/exchange_rate.js"></script>
 <script src="/js/schedule/schedule_get_spots.js"></script>
 <script src="/js/schedule/schedule_add_main.js"></script>
 <script src="/js/schedule/schedule_add_main_route_modal.js"></script>

@@ -337,6 +337,16 @@
         where rownum &lt;=6
     </select>
 
+    <select id="searchKeywordSchedule" resultType="com.ta.travel_agent.schedule.TravelDTO">
+        select distinct t_no, R_NAME, t_title, t_img
+        from TRAVEL, Schedule, schedule_place, spot, region
+        where S_T_NO = t_no
+        and S_p_s_no = s_no
+        and S_P_SPOT_NO = SPOT_NO
+        and r_no = T_R_NO
+        and (spot_name like '%'||#{keyword}||'%' OR t_title like '%'||#{keyword}||'%')
+    </select>
+
 </mapper>
 
 
