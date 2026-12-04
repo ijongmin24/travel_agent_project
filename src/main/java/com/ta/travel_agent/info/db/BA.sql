@@ -328,4 +328,4 @@ set BA_INFO = '오키나와는 일본 최남단에 위치한 섬 지역으로 �
 where BA_R_NO = 47;
 
 
-
+select * from BIG_AREA;
