@@ -20,7 +20,7 @@
     </div>
     <div>
 <h4>- 내 조건에 맞는 여행지는 어디일까?</h4>
-    </div> 
+    </div>
 <div>
     <select name="" id="">
         <option value=""></option>
@@ -45,6 +45,8 @@
     <button>
         검색
     </button>
+
+    
 
 </div>
 </body>

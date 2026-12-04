@@ -469,4 +469,21 @@ public class ScheduleDAO {
             ss.close();
         }
     }
+
+
+    public static void getTop3TravelByLike(HttpServletRequest req) {
+        SqlSession ss = null;
+
+        try {
+            ss = MyBatis.connect();
+
+            List<TravelDTO> travels = ss.selectList("bo.getTop3TravelByLike");
+            req.setAttribute("top3", travels);
+
+        } catch (Exception e) {
+            e.printStackTrace();
+        } finally {
+            ss.close();
+        }
+    }
 }

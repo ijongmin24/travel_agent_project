@@ -11,6 +11,7 @@ import java.io.IOException;
 public class MainC extends HttpServlet {
 
     public void doGet(HttpServletRequest req, HttpServletResponse res) throws IOException, ServletException {
+        ScheduleDAO.getTop3TravelByLike(req);
 
         req.setAttribute("content", "/jsp/schedule/schedule_main.jsp");
 

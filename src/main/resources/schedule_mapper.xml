@@ -51,6 +51,21 @@
         order by t_s_created_date desc
     </select>
 
+    <select id="getTop3TravelByLike" resultType="com.ta.travel_agent.schedule.TravelDTO">
+        select *
+        from (select travel.*, r_name, t_like
+        from travel, region,
+        (select t_no, count(t_l_no) as t_like
+        from TRAVEL,
+        travel_like
+        where t_no = t_l_t_no(+)
+        group by t_no) like_travel
+        where travel.t_no = like_travel.T_NO
+        and r_no = T_R_NO
+        order by t_like DESC)
+        where ROWNUM &lt;= 3
+    </select>
+
     <select id="getOthersTravel" resultType="com.ta.travel_agent.schedule.TravelDTO">
         select *
         from travel, region
