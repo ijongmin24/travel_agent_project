@@ -2,27 +2,50 @@ $(function () {
 
     $("#likeBtn").click(function () {
 
-        let b_no = $(this).data("no");
+        let btn = $(this);
+
+        // 중복 클릭 방지
+        if (btn.prop("disabled")) return;
+
+        btn.prop("disabled", true);
 
         $.ajax({
             url: "/board/like",
             type: "POST",
             data: {
-                b_no: b_no
+                b_no: btn.data("no")
             }
         }).done(function (count) {
 
+            // 좋아요 숫자 변경
             $("#likeCount").text(count);
 
-            // 하트 이미지 가져오기
-            let heart = $("#heartIcon");
+            // 현재 좋아요 상태 확인
+            let isLiked = btn.attr("data-liked") === "1";
 
-            if (heart.attr("src").includes("heart_filled")) {
-                heart.attr("src", "/img/board/heart_empty.jpg");
+            if (isLiked) {
+                // 좋아요 취소
+                btn.attr("data-liked", "0");
+                $("#heartIcon").attr("src", btn.data("empty"));
+
             } else {
-                heart.attr("src", "/img/board/heart_filled.jpg");
+                // 좋아요 등록
+                btn.attr("data-liked", "1");
+                $("#heartIcon").attr("src", btn.data("filled"));
             }
+
+        }).fail(function (xhr) {
+
+            if (xhr.status === 401) {
+                alert("로그인이 필요합니다.");
+            } else {
+                alert("좋아요 처리에 실패했습니다.");
+            }
+
+        }).always(function () {
+            btn.prop("disabled", false);
         });
+
     });
 
 });

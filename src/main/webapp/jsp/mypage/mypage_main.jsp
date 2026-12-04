@@ -23,12 +23,11 @@
         <div class="profile-name">
             ${sessionScope.loginUser.u_name}
         </div>
+        <div class="profile-btn" onclick="location.href='/mypage/edit'">내 정보 수정</div>
+
     </div>
 
     <div class="button-container">
-        <div>내 좋아요 내역</div>
-        <div onclick="location.href='/mypage/schedule/scrap'">내 스크랩 내역</div>
-        <div onclick="location.href='/mypage/edit'">내 정보 수정</div>
     </div>
     <!-- 내 활동 -->
     <div class="menu-section">
@@ -46,6 +45,14 @@
 
         <div class="menu-list">
             <div class="menu-subtitle" onclick="location.href='${pageContext.request.contextPath}/mypage/schedule'">내가 만든 일정</div>
+        </div>
+
+        <div class="menu-list">
+            <div class="menu-subtitle" onclick="location.href='${pageContext.request.contextPath}/mypage/like'">내 좋아요 내역</div>
+        </div>
+
+        <div class="menu-list">
+            <div class="menu-subtitle" onclick="location.href='/mypage/schedule/scrap'">내 스크랩 내역</div>
         </div>
     </div>
 

@@ -3,6 +3,7 @@
 <html>
 <head>
     <title>Title</title>
+    <link rel="stylesheet" href="/css/search.css">
 </head>
 <body>
     <div class="search-flex-wrapper" style="display: flex;">

@@ -315,6 +315,28 @@
         select count(*) from Travel_like where t_l_t_no = #{t_no}
     </select>
 
+    <!-- 스케쥴 image -->
+    <update id="updateTravelImage">
+        update travel
+        set t_img = #{savedName}
+        where t_no = #{t_no}
+    </update>
+
+    <select id="getTravelImage" resultType="java.lang.String">
+        select t_img
+        from travel
+        where t_no = #{t_no}
+    </select>
+
+    <!-- 임시 -->
+    <select id="getRandomSmallArea" resultType="com.ta.travel_agent.info.InfoSADTO">
+        select sa_no, SA_JP_NAME, SA_NAME, BA_R_NO as SA_BA_NO
+        from (select sa_no, SA_JP_NAME, SA_NAME, BA_R_NO
+        from SMALL_AREA, BIG_AREA
+        Where SA_BA_NO = BA_NO)
+        where rownum &lt;=6
+    </select>
+
 </mapper>
 
 
