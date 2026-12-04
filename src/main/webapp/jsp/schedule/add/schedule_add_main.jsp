@@ -20,6 +20,10 @@
     </button>
 </div>
 
+<div id="schedule-img-wrapper"></div>
+
+<div id="schedule-upload-wrapper"></div>
+
 <div style="display: flex; flex-direction: row; width: 100%; margin-top : 20px">
     <div style="display:flex; flex-direction: column; align-items:center; gap:16px;min-width: 50%;"
          id="all-spot-list">
@@ -95,7 +99,8 @@
         <div class="route-modal-header">
             <h2 id="route-modal-title">이동 경로 정보 등록</h2>
             <button type="button" class="modal-close"
-                    onclick="closeRouteModal()">×</button>
+                    onclick="closeRouteModal()">×
+            </button>
         </div>
 
         <!-- 출발지 / 도착지 -->
@@ -155,7 +160,8 @@
 
         <div class="route-modal-footer">
             <button type="button" class="cancel-btn"
-                    onclick="closeRouteModal()">취소</button>
+                    onclick="closeRouteModal()">취소
+            </button>
 
             <button type="submit" class="save-btn">등록</button>
         </div>
@@ -168,4 +174,5 @@
 <script src="/js/schedule/schedule_get_spots.js"></script>
 <script src="/js/schedule/schedule_add_main.js"></script>
 <script src="/js/schedule/schedule_add_main_route_modal.js"></script>
+<script src="/js/schedule/schedule_img_file.js"></script>
 </html>
