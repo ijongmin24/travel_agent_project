@@ -15,7 +15,7 @@
                 <c:when test="${not empty myBoards}">
                     <c:forEach var="board" items="${myBoards}">
                         <div class="activity-item"
-                             onclick="location.href='${pageContext.request.contextPath}/board/detail?b_no=${board.b_no}'">
+                             onclick="location.href='/board/detail?b_no=${board.b_no}'">
 
                             <div class="activity-title">
                                     ${board.b_title}

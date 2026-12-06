@@ -15,7 +15,7 @@
             <c:when test="${not empty myComments}">
                 <c:forEach var="comment" items="${myComments}">
                     <div class="activity-item"
-                         onclick="location.href='${pageContext.request.contextPath}/board/detail?b_no=${comment.c_b_no}'">
+                         onclick="location.href='/board/detail?b_no=${comment.c_b_no}'">
 
                         <div class="activity-title">
                                 ${comment.b_title}

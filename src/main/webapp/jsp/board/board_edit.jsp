@@ -11,7 +11,7 @@
 <body>
 <c:forEach items="${boards}" var="b">
 
-    <form action="${pageContext.request.contextPath}/board/edit" method="post">
+    <form action="/board/edit" method="post">
 
         <div class="container">
 

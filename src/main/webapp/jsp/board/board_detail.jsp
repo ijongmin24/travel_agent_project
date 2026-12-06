@@ -17,13 +17,13 @@
         <div>${b.b_title}
             <c:if test="${sessionScope.loginUser.u_id eq b.b_u_id}">
                 <button type="button"
-                        onclick="location.href='${pageContext.request.contextPath}/board/edit?b_no=${b.b_no}'">
+                        onclick="location.href='/board/edit?b_no=${b.b_no}'">
                     수정
                 </button>
 
                 <button type="button"
                         onclick="if(confirm('정말 삭제하시겠습니까?')) {
-                                location.href='${pageContext.request.contextPath}/board/delete?b_no=${b.b_no}';
+                                location.href='/board/delete?b_no=${b.b_no}';
                                 }">
                     삭제
                 </button>
@@ -35,7 +35,7 @@
         <%-- 이미지 출력 --%>
         <div class="board_images">
             <c:forEach items="${images}" var="img">
-                <img src="${pageContext.request.contextPath}${img.i_url}" alt="게시글이미지">
+                <img src="${img.i_url}" alt="게시글이미지">
             </c:forEach>
         </div>
     </div>
@@ -45,11 +45,11 @@
                     id="likeBtn"
                     data-no="${b.b_no}"
                     data-liked="${isLiked}"
-                    data-empty="${pageContext.request.contextPath}/img/board/heart_empty.jpg"
-                    data-filled="${pageContext.request.contextPath}/img/board/heart_filled.jpg">
+                    data-empty="/img/board/heart_empty.jpg"
+                    data-filled="/img/board/heart_filled.jpg">
 
                 <img id="heartIcon"
-                     src="${pageContext.request.contextPath}/img/board/${isLiked == 1 ? 'heart_filled.jpg' : 'heart_empty.jpg'}"
+                     src="/img/board/${isLiked == 1 ? 'heart_filled.jpg' : 'heart_empty.jpg'}"
                      alt="좋아요"
                      width="22">
 
@@ -71,7 +71,7 @@
 
     <div class="comment">
         <div id="commentList"
-             data-delete-url="${pageContext.request.contextPath}/board/comment/delete">
+             data-delete-url="/board/comment/delete">
             <c:forEach items="${comments}" var="com">
 
                 <div class="comment_item">
