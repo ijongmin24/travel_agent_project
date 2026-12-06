@@ -14,6 +14,7 @@
           href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css">
     <!-- JS 연결 -->
     <script src="/js/info/info_event.js" defer></script>
+
 </head>
 <body>
 

@@ -12,6 +12,7 @@
     <!-- Slick 테마 CSS -->
     <link rel="stylesheet"
           href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css">
+
 </head>
 <body>
 
@@ -34,6 +35,7 @@
             <div class="area-name">${sa.sa_name}</div>
             <div class="area-description">${sa.sa_info}</div>
         </div>
+
     </div>
 </c:forEach>
 

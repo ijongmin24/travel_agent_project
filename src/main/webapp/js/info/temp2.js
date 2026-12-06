@@ -10,15 +10,18 @@ document.querySelectorAll(".sa_names").forEach((element) => {
 })
 
 const resWrap = document.querySelector(".restaurant-wrap");
-function renderRes(data){
+
+function renderRes(data) {
     let content = "";
     data.forEach((e) => {
-       content += `<img src=${e.logo_image} >`;
-       content += `${e.name}`;
-       content += `${e.address}`;
-       content += `${e.budget}`;
-       content += `${e.access}`;
+        content += `<div><img src="${e.logo_image}">
+           ${e.name}
+           ${e.address}
+           ${e.budget}
+           ${e.access}
+    </div>`
     })
     resWrap.innerHTML = content;
+
 
 }
