@@ -21,6 +21,7 @@ public class BoardDTO {
     private int b_region_no;
     private int b_cg_no;
 
+    private String u_name;
 
 
 }
