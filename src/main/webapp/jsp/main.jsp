@@ -31,7 +31,7 @@
         <form action="/schedule/list/others">
             <label for="region">지역</label>
             <select name="r_no" id="region">
-                <option value="all" selected>-- 지역 선택 --</option>
+                <option value="" selected disabled>-- 지역 선택 --</option>
                 <c:forEach items="${regions}" var="r">
                     <option value="${r.r_no}">${r.r_name}</option>
                 </c:forEach>
