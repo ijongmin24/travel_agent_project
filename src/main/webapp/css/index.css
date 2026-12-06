@@ -288,6 +288,37 @@ body > div:nth-of-type(2) > button:hover {
     border-radius: 8px;
 }
 
+/* 슬라이더 banner */
+.recommend-slider-wrapper{
+    position: relative;
+    width: 100%;
+
+    .recommend-slider {
+        width: 90%;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .custom-next,
+    .custom-prev{
+        position: absolute;
+        top : 50%;
+        border: none;
+        font-size: 30px;
+        cursor: pointer;
+    }
+
+    .custom-prev{
+        left: 0;
+    }
+    .custom-next{
+        right: 0;
+    }
+}
+
 /* 반응형 */
 @media (max-width: 768px) {
     .banner-slider-wrapper {

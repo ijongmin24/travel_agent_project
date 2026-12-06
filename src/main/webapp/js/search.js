@@ -10,3 +10,11 @@ function handleSearchDropDown(){
         listDom.style.display = 'block';
     }
 }
+
+$(() => {
+    $("#search-button").on("click", (e) => {
+        let keyword = $("#keyword-input").val();
+
+        location.href = `/schedule/list/others?keyword=${keyword}`;
+    })
+})

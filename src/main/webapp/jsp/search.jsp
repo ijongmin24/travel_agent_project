@@ -19,8 +19,8 @@
                 <div>고객센터</div>
             </div>
         </div>
-        <input name="search-keyword">
-        <button>검색</button>
+        <input id="keyword-input" name="search-keyword">
+        <button id="search-button">검색</button>
     </div>
 </body>
 <script src="/js/search.js"></script>

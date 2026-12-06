@@ -15,14 +15,14 @@
 <div style="display : flex; justify-content : end; gap : 16px">
     <button id="like-button">
         <img id="heartIcon"
-             src="${pageContext.request.contextPath}/img/board/heart_empty.jpg"
+             src="/img/board/heart_empty.jpg"
              alt="좋아요"
              width="22">
         좋아요 <span id="like-count">0</span>
     </button>
     <button id="scrap-button">
         <img id="scrapIcon"
-             src="${pageContext.request.contextPath}/img/board/heart_empty.jpg"
+             src="/img/board/heart_empty.jpg"
              alt="좋아요"
              width="22">
         스크랩 <span id="scrap-count">0</span>

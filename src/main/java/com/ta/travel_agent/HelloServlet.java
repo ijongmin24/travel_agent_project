@@ -12,6 +12,8 @@ public class HelloServlet extends HttpServlet {
 
     public void doGet(HttpServletRequest request, HttpServletResponse response) throws IOException, ServletException {
         ScheduleDAO.getTop3TravelByLike(request);
+        ScheduleDAO.getRandomSA(request);
+        ScheduleDAO.getRegion(request);
 
         request.setAttribute("content", "/jsp/main.jsp");
 

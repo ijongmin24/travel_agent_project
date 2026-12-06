@@ -44,15 +44,27 @@
     </c:forEach>
 </div>
 
-<h1><span>모몽가</span> 님을 위한 추천</h1>
+<h1>
+    <c:choose>
+        <c:when test="${not empty sessionScope.loginUser.u_name}">
+            <span>${sessionScope.loginUser.u_name}</span>
+        </c:when>
+        <c:otherwise>
+            <span>모몽가</span>
+        </c:otherwise>
+    </c:choose>
+    님을 위한 일정 추천
+</h1>
 
 <div class="recommend-slider-wrapper">
     <button type="button" class="custom-prev" id="slide2-prev">❮</button>
     <div class="recommend-slider">
-        <c:forEach items="${randomSA6}" var="sa">
-            <div onclick="location.href='/info/area?r_no='+${sa.sa_ba_no}">
-                <h1>${sa.sa_name}</h1>
-                <div class="area-eng-name">${sa.sa_jp_name}</div>
+        <c:forEach items="${randomSchedule6}" var="t">
+            <div onclick="location.href='/schedule/detail?t_no='+${t.t_no}">
+                <h1>${t.t_title}</h1>
+                <div class="schedule-img">
+                    <img src="/upload/schedule/${t.t_img}">
+                </div>
             </div>
         </c:forEach>
     </div>
