@@ -20,6 +20,7 @@
 
 <%-- Main slider --%>
 <div class="single-item">
+<%--    <h1>현재 진행중인 이벤트 배너</h1>--%>
     <button class="prev-btn">❮</button>
 
     <div class="slider eventslider">
@@ -73,7 +74,7 @@
             <div class="info-mini-boards">
             제목: ${b.b_title}
             날짜: ${b.b_created_date}
-            유저: ${b.b_u_id}
+            유저: ${b.u_name}
             </div>
         </c:forEach>
     </div>
