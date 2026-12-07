@@ -14,6 +14,14 @@ import java.io.IOException;
 public class MyPageCommentC extends HttpServlet {
 
     public void doGet(HttpServletRequest req, HttpServletResponse res) throws IOException, ServletException {
+        //       페이징
+        String p = req.getParameter("p");
+
+        int pageNum = 1;
+
+        if (p != null && !p.isEmpty()) {
+            pageNum = Integer.parseInt(p);
+        }
 
         // 로그인 사용자 정보 가져오기
         UserDTO loginUser = UserDAO.getUserInfo(req);
@@ -23,8 +31,10 @@ public class MyPageCommentC extends HttpServlet {
             return;
         }
         // 내가 쓴 댓글 조회
-        req.setAttribute("myComments",
+        req.setAttribute("comments",
                 UserDAO.getMyComments(loginUser.getU_id()));
+
+        UserDAO.commentPaging(pageNum, req);
 
         req.setAttribute("content", "/jsp/mypage/mypage_comment.jsp");
 

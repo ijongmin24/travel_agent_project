@@ -31,14 +31,22 @@
         </div>
         <div>${b.cg_name}</div>
         <div>${b.r_name}</div>
-        <div class="board_content">${b.b_content}</div>
-        <%-- 이미지 출력 --%>
-        <div class="board_images">
-            <c:forEach items="${images}" var="img">
-                <img src="${img.i_url}" alt="게시글이미지">
+            <%-- 본문 텍스트 및 이미지 출력 --%>
+        <div class="board_content">
+            <c:forEach items="${contents}" var="item">
+                <c:choose>
+                    <c:when test="${item.BC_TYPE eq 'TEXT'}">
+                        <span class="content_text"><c:out value="${item.BC_CONTENT}"/></span>
+                    </c:when>
+
+                    <c:when test="${item.BC_TYPE eq 'IMAGE'}">
+                        <img class="content_image"
+                             src="${pageContext.request.contextPath}${item.BC_CONTENT}"
+                             alt="게시글 이미지">
+                    </c:when>
+                </c:choose>
             </c:forEach>
         </div>
-    </div>
 
         <div class="board-actions">
             <button type="button"

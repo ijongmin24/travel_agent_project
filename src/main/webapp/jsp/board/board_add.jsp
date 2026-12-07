@@ -65,39 +65,45 @@
 
             </div>
 
-            <!-- 이미지 업로드 -->
+            <!-- 본문 편집기 -->
             <div class="write-section">
-                <label>이미지 첨부</label>
+                <label>본문</label>
 
-                <div class="file-upload-box">
-
-                    <!-- ★ 수정: 기본 파일 선택 버튼 대신 디자인 버튼 -->
-                    <label for="b_file" class="upload-label">
-                        <span class="upload-icon">+</span>
-                        <strong>여행 사진을 추가해 보세요</strong>
-                        <span>클릭하여 이미지를 선택하세요.</span>
-                        <small>JPG, PNG 등 이미지 파일</small>
-                    </label>
-
-                    <!-- 기존 ID 유지 -->
-                    <input type="file" id="b_file" multiple accept="image/*">
-
-                    <!-- 기존 미리보기 -->
-                    <div id="preview"></div>
-
-                    <!-- 기존 서버 전송용 input -->
-                    <input type="file" name="b_file" id="uploadFiles" multiple hidden>
-
+                <!-- 글과 사진을 함께 작성하는 영역 -->
+                <div id="editor"
+                     class="content-editor"
+                     contenteditable="true"
+                     data-placeholder="여행 경험이나 정보를 자유롭게 작성해 주세요.">
                 </div>
-            </div>
-            <!-- 본문 -->
-            <div class="write-section">
-                <label for="b_content">본문</label>
 
-                <!-- ★ 수정: 안내 문구 및 높이 개선 -->
-                <textarea name="b_content"
-                          id="b_content"
-                          placeholder="여행 경험이나 정보를 자유롭게 작성해 주세요."></textarea>
+                <!-- 사진 삽입 버튼 -->
+                <div class="editor-buttons">
+                    <button type="button" id="addImageBtn">
+                        + 사진 삽입
+                    </button>
+                </div>
+
+                <!-- 서버 전송용 데이터 -->
+                <input type="hidden"
+                       name="contentData"
+                       id="contentData">
+
+                <input type="hidden"
+                       name="b_content"
+                       id="b_content">
+
+                <!-- 이미지 선택 -->
+                <input type="file"
+                       id="blockFile"
+                       accept="image/*"
+                       hidden>
+
+                <!-- 서버로 전송할 이미지 -->
+                <input type="file"
+                       name="b_file"
+                       id="uploadFiles"
+                       multiple
+                       hidden>
             </div>
 
             <!-- ★ 수정: 버튼 영역 분리 -->
