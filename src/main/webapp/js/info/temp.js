@@ -16,7 +16,7 @@ document.querySelectorAll(".area-eng-name").forEach(el => {
     fetch(`https://commons.wikimedia.org/w/api.php?${params}`)
         .then(response => response.json())
         .then(data => {
-
+            console.log('도시 위키 내용 로드 ---')
             const pages = data.query?.pages;
 
             if (!pages) {

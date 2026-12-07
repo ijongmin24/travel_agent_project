@@ -2525,4 +2525,9 @@ INSERT INTO EVENT VALUES (EVENT_SEQ.NEXTVAL, 48, 500, 'NULL', '치넨 하리 축
 
 
 
-select * from EVENT;
+select count(*) from EVENT;
+
+
+
+
+select e.*, sa.sa_jp_name from event e, small_area sa where e.E_SA_NO = sa.SA_NO;

@@ -16,5 +16,7 @@ private String e_name;
 private String e_place;
 private String e_date;
 private String e_info;
+private String e_name_jp;
+private String e_name_en;
 
 }
