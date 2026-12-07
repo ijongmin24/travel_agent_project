@@ -24,7 +24,7 @@
 }
 
 /* 게시글 제목 */
-.wrap div:first-child {
+.wrap > div:first-child {
     font-size: 25px;
     font-weight: 700;
     color: #222;
@@ -34,8 +34,8 @@
 }
 
 /* 주제 및 지역 */
-.wrap div:nth-child(2),
-.wrap div:nth-child(3) {
+.wrap > div:nth-child(2),
+.wrap > div:nth-child(3) {
     display: inline-block;
     padding: 6px 12px;
     margin-right: 7px;
@@ -46,16 +46,6 @@
     font-size: 13px;
 }
 
-/* 게시글 내용 */
-.wrap div:nth-child(4) {
-    min-height: 250px;
-    padding: 20px 0;
-    color: #444;
-    font-size: 15px;
-    line-height: 1.8;
-    white-space: pre-wrap;
-    overflow-wrap: break-word;
-}
 
 /* =========================
    댓글 전체 영역
@@ -389,9 +379,12 @@
 
 /* 게시글 내용 */
 .board_content {
-    white-space: pre-wrap;
-    overflow-wrap: break-word;
-    margin: 15px 0;
+    width: 100%;
+    margin-top: 25px;
+    font-size: 16px;
+    line-height: 1.9;
+    color: #333;
+    word-break: break-word;
 }
 
 /* 이미지 전체 영역 */
@@ -416,18 +409,13 @@
    수정 / 삭제 버튼
 ========================= */
 
-.wrap button,
-.comment_content button {
-    display: flex;
-    justify-content: flex-end;
-    gap: 8px;
-    margin-top: 12px;
-}
+
 
     /* 게시글 수정 / 삭제 버튼 오른쪽 정렬 */
     .wrap > div:first-child button {
         float: right;
         margin-left: 8px;
+        margin-top: 0;
     }
 
     /*답글 버튼*/
@@ -510,4 +498,30 @@
     background-color: #ffe5e5;
     border-color: #ff4d4d;
     color: #e60023;
+}
+/* 게시글 본문 */
+.board_content {
+    width: 100%;
+    min-height: 0;
+    margin-top: 25px;
+    padding: 0;
+    color: #333;
+    font-size: 16px;
+    line-height: 1.8;
+    word-break: break-word;
+    white-space: normal;
+}
+
+/* 본문 텍스트 */
+.content_text {
+    white-space: pre-wrap;
+}
+
+/* 본문 이미지 */
+.content_image {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 10px 0;
+    border-radius: 8px;
 }

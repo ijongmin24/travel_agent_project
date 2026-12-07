@@ -21,10 +21,12 @@ public class BoardUpdateC extends HttpServlet {
     public void doPost(HttpServletRequest request, HttpServletResponse response) throws IOException, ServletException {
         request.setCharacterEncoding("UTF-8");
 
-        BoardDAO.editBoard(request);
-
         int b_no = BoardDAO.editBoard(request);
 
-        response.sendRedirect("/board/detail?b_no=" + b_no);
+        if (b_no > 0) {
+            response.sendRedirect("/board/detail?b_no=" + b_no);
+        } else {
+            response.sendRedirect("/board");
+        }
     }
 }

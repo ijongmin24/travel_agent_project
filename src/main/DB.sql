@@ -11,7 +11,8 @@ create table users
 
 create sequence users_seq;
 
-select * from users;
+select *
+from users;
 
 -- 지역
 create table region
@@ -121,7 +122,8 @@ drop table BOARD_SCRAP;
 
 drop sequence BOARD_SCRAP_SEQ;
 
-select * from board_scrap;
+select *
+from board_scrap;
 
 -- 스팟
 create table spot
@@ -406,9 +408,11 @@ select *
 from board_like;
 
 -- board에 check 제약 조건 추가
-Alter table Board add constraint check_status check ( B_STATUS in ('Y', 'N') );
+Alter table Board
+    add constraint check_status check ( B_STATUS in ('Y', 'N') );
 -- comments에 check 제약 조건 추가
-Alter table comments add constraint check_comment_status check ( c_status in ('Y', 'N') );
+Alter table comments
+    add constraint check_comment_status check ( c_status in ('Y', 'N') );
 select *
 from BOARD_SCRAP;
 
@@ -419,21 +423,24 @@ values (comments_seq.nextval,
         sysdate, 'N', 21, null,
         'bo');
 
-select * from COMMENTS;
+select *
+from COMMENTS;
 
-SELECT * from board;
+SELECT *
+from board;
 
-SELECT
-    c_no,
-    c_content,
-    c_b_no,
-    c_parent_comment,
-    c_u_id
-FROM comments, board
+SELECT c_no,
+       c_content,
+       c_b_no,
+       c_parent_comment,
+       c_u_id
+FROM comments,
+     board
 WHERE c_b_no = b_no
 ORDER BY c_no;
 
-select * from image;
+select *
+from image;
 
 
 update comments
@@ -453,7 +460,25 @@ SELECT sequence_name
 FROM user_sequences
 WHERE sequence_name LIKE '%LIKE%';
 
-select * from BOARD_SCRAP;
+select *
+from BOARD_SCRAP;
 
-select * from EVENT;
+select *
+from EVENT;
 
+-- 게시글 본문 테이블
+CREATE TABLE BOARD_CONTENT
+(
+    BC_NO       NUMBER PRIMARY KEY,
+    BC_B_NO     NUMBER       NOT NULL,
+    BC_TYPE     VARCHAR2(10) NOT NULL,
+    BC_CONTENT  CLOB,
+    BC_SEQUENCE NUMBER       NOT NULL
+);
+
+CREATE SEQUENCE BOARD_CONTENT_SEQ
+    START WITH 1
+    INCREMENT BY 1
+    NOCACHE;
+
+select * from BOARD_CONTENT;

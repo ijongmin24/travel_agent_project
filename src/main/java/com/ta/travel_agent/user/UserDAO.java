@@ -12,10 +12,7 @@ import javax.servlet.http.HttpServletResponse;
 import javax.servlet.http.HttpSession;
 import java.io.File;
 import java.io.IOException;
-import java.util.HashMap;
-import java.util.List;
-import java.util.Map;
-import java.util.UUID;
+import java.util.*;
 
 public class UserDAO {
 
@@ -366,5 +363,80 @@ public class UserDAO {
             }
         }
 
+    }
+
+    public static void paging(int pageNum, HttpServletRequest request) {
+
+        List<BoardDTO> boards = (List<BoardDTO>) request.getAttribute("boards");
+
+        List<CommentsDTO> comments = (List<CommentsDTO>) request.getAttribute("comments");
+        request.setAttribute("currentPage", pageNum);
+
+        int total = boards.size();
+        int cnt = 8;
+
+        int totalPage = (int) Math.ceil((double) total / cnt);
+
+        if (totalPage == 0) {
+            totalPage = 1;
+        }
+
+        if (pageNum > totalPage) {
+            pageNum = totalPage;
+        }
+
+        if (pageNum < 1) {
+            pageNum = 1;
+        }
+
+        int start = (pageNum - 1) * cnt;
+        int end = Math.min(start + cnt, total);
+
+        ArrayList<BoardDTO> items = new ArrayList<>();
+
+        for (int i = start; i < end; i++) {
+            items.add(boards.get(i));
+        }
+
+        request.setAttribute("currentPage", pageNum);
+        request.setAttribute("totalPage", totalPage);
+        request.setAttribute("boards", items);
+    }
+
+    public static void commentPaging(int pageNum, HttpServletRequest request) {
+
+
+        List<CommentsDTO> comments = (List<CommentsDTO>) request.getAttribute("comments");
+        request.setAttribute("currentPage", pageNum);
+
+        int total = comments.size();
+        int cnt = 8;
+
+        int totalPage = (int) Math.ceil((double) total / cnt);
+
+        if (totalPage == 0) {
+            totalPage = 1;
+        }
+
+        if (pageNum > totalPage) {
+            pageNum = totalPage;
+        }
+
+        if (pageNum < 1) {
+            pageNum = 1;
+        }
+
+        int start = (pageNum - 1) * cnt;
+        int end = Math.min(start + cnt, total);
+
+        ArrayList<CommentsDTO> items = new ArrayList<>();
+
+        for (int i = start; i < end; i++) {
+            items.add(comments.get(i));
+        }
+
+        request.setAttribute("currentPage", pageNum);
+        request.setAttribute("totalPage", totalPage);
+        request.setAttribute("comments", items);
     }
 }

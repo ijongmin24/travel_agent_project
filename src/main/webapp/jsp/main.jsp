@@ -14,6 +14,7 @@
         <jsp:include page="/jsp/search.jsp"></jsp:include>
     </div>
 
+
     <div class="banner-slider-wrapper">
         <button type="button" class="custom-prev" id="slide1-prev">❮</button>
         <div class="banner-slider">
@@ -58,6 +59,10 @@
         </form>
     </div>
 
+    <div>
+        <h4>- 추천 일정</h4>
+    </div>
+
     <div class="schedule">
         <c:forEach items="${top3}" var="s">
             <div class="schedule-item" onclick="location.href = '/schedule/detail?t_no='+${s.t_no}">
@@ -70,13 +75,13 @@
     </div>
 
     <div>
-        <h4>관광지 추천</h4>
+        <h4>- 관광지 추천</h4>
 
         <div class="recommend-slider-wrapper">
             <button type="button" class="custom-prev" id="slide2-prev">❮</button>
             <div class="recommend-slider">
                 <c:forEach items="${randomSA6}" var="sa">
-                    <div onclick="location.href='/info/area?r_no='+${sa.sa_ba_no}">
+                    <div onclick="location.href='/info/area?r_no=+${sa.sa_ba_no}'">
                         <h1>${sa.sa_name}</h1>
                         <div class="area-eng-name">${sa.sa_jp_name}</div>
                     </div>

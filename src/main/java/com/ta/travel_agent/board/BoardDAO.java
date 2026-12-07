@@ -2,6 +2,9 @@ package com.ta.travel_agent.board;
 
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
+import com.google.gson.Gson;
+import com.google.gson.reflect.TypeToken;
+import java.lang.reflect.Type;
 import com.oreilly.servlet.multipart.*;
 import com.ta.travel_agent.MyBatis;
 import org.apache.ibatis.session.SqlSession;
@@ -68,70 +71,86 @@ public class BoardDAO {
             request.setCharacterEncoding("UTF-8");
 
             String saveRealPath = request.getServletContext().getRealPath("img/uploadImg");
+
             if (saveRealPath == null) {
-                System.out.println("이미지 저장 경로를 찾을 수 없습니다.");
+                throw new Exception("이미지 저장 경로를 찾을 수 없습니다.");
             }
+
             File saveDir = new File(saveRealPath);
+
             if (!saveDir.exists() && !saveDir.mkdirs()) {
                 throw new Exception("이미지 저장 폴더 생성 실패");
             }
 
             Map<String, String> params = new HashMap<>();
 
-            List<BoardImgDTO> images = new ArrayList<>();
+            // 업로드된 이미지 경로 목록
+            List<String> imagePaths = new ArrayList<>();
 
-            MultipartParser mr = new MultipartParser(request,
+            // 본문 JSON
+            String contentJson = null;
+
+            MultipartParser mr = new MultipartParser(
+                    request,
                     30 * 1024 * 1024,
                     true,
                     true,
-                    "utf-8");
+                    "utf-8"
+            );
 
             Part part;
 
-            int sequence = 1;
-
             while ((part = mr.readNextPart()) != null) {
-                if (part.isParam()) {
 
-                    ParamPart param =  (ParamPart) part;
+                if (part.isParam()) {
+                    ParamPart param = (ParamPart) part;
 
                     params.put(
                             param.getName(),
                             param.getStringValue()
                     );
-                } else if (part.isFile()) {
 
+                } else if (part.isFile()) {
                     FilePart filePart = (FilePart) part;
 
                     if (!"b_file".equals(part.getName())) {
                         continue;
                     }
+
                     if (filePart.getFileName() == null) {
                         continue;
                     }
+
                     String contentType = filePart.getContentType();
 
                     if (contentType == null || !contentType.startsWith("image/")) {
-                        throw new Exception("이미지 파일만 업로드 할 수 있습니다.");
+                        throw new Exception("이미지 파일만 업로드할 수 있습니다.");
                     }
-                    filePart.setRenamePolicy(
-                            new DefaultFileRenamePolicy()
-                    );
+
+                    filePart.setRenamePolicy(new DefaultFileRenamePolicy());
                     filePart.writeTo(saveDir);
 
                     String fileName = filePart.getFileName();
 
                     savedFiles.add(new File(saveDir, fileName));
 
-                    BoardImgDTO img = new BoardImgDTO();
-
-                    img.setI_url("/img/uploadImg/" + fileName);
-                    img.setI_sequence(sequence++);
-
-                    images.add(img);
+                    imagePaths.add("/img/uploadImg/" + fileName);
                 }
             }
 
+            // MultipartParser가 읽은 파라미터 확인
+            System.out.println("===== 전송된 파라미터 확인 =====");
+
+            for (String key : params.keySet()) {
+                System.out.println(key + " = " + params.get(key));
+            }
+
+            contentJson = params.get("contentData");
+
+            System.out.println("===== contentData 확인 =====");
+            System.out.println("contentJson = " + contentJson);
+
+            // 게시글 번호
             int b_no = ss.selectOne("jmqqq.getBoardNo");
 
             params.put("b_no", String.valueOf(b_no));
@@ -141,31 +160,99 @@ public class BoardDAO {
             UserDTO user = UserDAO.getUserInfo(request);
 
             if (user == null) {
-                throw new Exception("로그인이 필요합니다");
+                throw new Exception("로그인이 필요합니다.");
             }
-            params.put("b_u_id", user.getU_id());
 
+            params.put("b_u_id", user.getU_id());
             params.put("b_region_no", params.get("b_region"));
             params.put("b_cg_no", params.get("b_category"));
 
+            if (contentJson == null || contentJson.trim().isEmpty()) {
+                throw new Exception("본문 데이터가 없습니다.");
+            }
+
+// JSON 파싱
+            Gson gson = new Gson();
+
+            Type listType = new TypeToken<List<Map<String, Object>>>() {}.getType();
+
+            List<Map<String, Object>> contentList =
+                    gson.fromJson(contentJson, listType);
+
+// 기존 BOARD 테이블의 B_CONTENT에 넣을 텍스트 추출
+            StringBuilder bContent = new StringBuilder();
+
+            for (Map<String, Object> content : contentList) {
+                if ("TEXT".equals(content.get("type"))) {
+                    String text = (String) content.get("content");
+
+                    if (text != null) {
+                        bContent.append(text).append("\n");
+                    }
+                }
+            }
+
+            params.put("b_content", bContent.toString());
+
+            // 게시글 등록
             int result = ss.insert("jmqqq.addBoard", params);
 
-            if (result == 1) {
-                for (BoardImgDTO img : images) {
-                    img.setI_b_no(b_no);
-
-                    ss.insert("jmqqq.addImage", img);
-                }
-
-                ss.commit();
-
-                System.out.println("게시글 등록 성공");
-                System.out.println("이미지 개수 : " + images.size());
-
-                return b_no;
-            } else {
+            if (result != 1) {
                 throw new Exception("게시글 등록 실패");
             }
+
+            // 기존 image 테이블에도 이미지 저장
+            for (int i = 0; i < imagePaths.size(); i++) {
+                BoardImgDTO img = new BoardImgDTO();
+
+                img.setI_b_no(b_no);
+                img.setI_url(imagePaths.get(i));
+                img.setI_sequence(i + 1);
+
+                ss.insert("jmqqq.addImage", img);
+            }
+
+            int sequence = 1;
+
+            // 본문 TEXT / IMAGE 순서대로 저장
+            for (Map<String, Object> content : contentList) {
+
+                String type = (String) content.get("type");
+
+                Map<String, Object> data = new HashMap<>();
+
+                data.put("bc_b_no", b_no);
+                data.put("bc_type", type);
+                data.put("bc_sequence", sequence++);
+
+                if ("TEXT".equals(type)) {
+
+                    data.put("bc_content", content.get("content"));
+
+                } else if ("IMAGE".equals(type)) {
+
+                    int fileIndex = ((Number) content.get("fileIndex")).intValue();
+
+                    if (fileIndex < 0 || fileIndex >= imagePaths.size()) {
+                        throw new Exception("잘못된 이미지 번호입니다.");
+                    }
+
+                    data.put("bc_content", imagePaths.get(fileIndex));
+
+                } else {
+                    throw new Exception("잘못된 본문 유형입니다.");
+                }
+
+                ss.insert("jmqqq.addBoardContent", data);
+            }
+
+            ss.commit();
+
+            System.out.println("게시글 등록 성공");
+            System.out.println("이미지 개수 : " + imagePaths.size());
+
+            return b_no;
+
         } catch (Exception e) {
             e.printStackTrace();
 
@@ -178,11 +265,13 @@ public class BoardDAO {
                     file.delete();
                 }
             }
+
         } finally {
             if (ss != null) {
-            ss.close();
+                ss.close();
             }
         }
+
         return 0;
     }
 
@@ -232,8 +321,13 @@ public class BoardDAO {
 
             List<BoardImgDTO> images = ss.selectList("jmqqq.getImages", b_no);
 
-
             request.setAttribute("images",images);
+
+            // 본문 텍스트 및 이미지 순서 조회
+            List<Map<String, Object>> contents =
+                    ss.selectList("jmqqq.getBoardContent", b_no);
+
+            request.setAttribute("contents", contents);
 
             List<CommentsDTO> comments = ss.selectList("jmqqq.selectComment", b_no);
 
@@ -424,36 +518,242 @@ public class BoardDAO {
 
     public static int editBoard(HttpServletRequest request) {
         SqlSession ss = null;
-        int b_no = Integer.parseInt(request.getParameter("b_no"));
+        List<File> savedFiles = new ArrayList<>();
 
         try {
+            request.setCharacterEncoding("UTF-8");
+
+            // 파일 저장 경로
+            String uploadPath = request.getServletContext()
+                    .getRealPath("img/uploadImg");
+
+            File saveDir = new File(uploadPath);
+
+            if (!saveDir.exists()) {
+                saveDir.mkdirs();
+            }
+
+            // multipart 데이터 읽기
+            MultipartParser mr = new MultipartParser(
+                    request, 30 * 1024 * 1024,
+                    true, true, "utf-8"
+            );
+
+            Map<String, String> params = new HashMap<>();
+            List<String> imagePaths = new ArrayList<>();
+
+            Part part;
+
+            while ((part = mr.readNextPart()) != null) {
+
+                if (part.isParam()) {
+                    ParamPart param = (ParamPart) part;
+                    params.put(param.getName(), param.getStringValue());
+
+                } else if (part.isFile()) {
+                    FilePart filePart = (FilePart) part;
+
+                    if ("b_file".equals(filePart.getName())) {
+
+                        String fileName = filePart.getFileName();
+
+                        if (fileName == null || fileName.trim().isEmpty()) {
+                            continue;
+                        }
+
+                        String contentType = filePart.getContentType();
+
+                        if (contentType == null ||
+                                !contentType.startsWith("image/")) {
+                            throw new Exception("이미지 파일만 업로드할 수 있습니다.");
+                        }
+
+                        filePart.setRenamePolicy(new DefaultFileRenamePolicy());
+
+                        fileName = filePart.getFileName();
+
+                        File savedFile = new File(saveDir, fileName);
+                        filePart.writeTo(savedFile);
+
+                        savedFiles.add(savedFile);
+
+                        imagePaths.add("/img/uploadImg/" + fileName);
+                    }
+                }
+            }
+
+            // 필수값 검사
+            String bNo = params.get("b_no");
+            String regionNo = params.get("b_region_no");
+            String categoryNo = params.get("b_cg_no");
+            String contentJson = params.get("contentData");
+
+            if (bNo == null || bNo.trim().isEmpty()
+                    || regionNo == null || regionNo.trim().isEmpty()
+                    || categoryNo == null || categoryNo.trim().isEmpty()
+                    || contentJson == null || contentJson.trim().isEmpty()) {
+                throw new Exception("게시글 수정에 필요한 데이터가 없습니다.");
+            }
+
+            int b_no = Integer.parseInt(bNo);
+
             ss = MyBatis.connect();
 
-//            List<BoardDTO> boards = new ArrayList<>();
+            // 기존 본문 조회
+            List<Map<String, Object>> oldContents =
+                    ss.selectList("jmqqq.getBoardContent", b_no);
 
+            // 기존 이미지 경로 수집
+            Set<String> oldImagePaths = new HashSet<>();
+
+            for (Map<String, Object> old : oldContents) {
+
+                String type = String.valueOf(old.get("BC_TYPE"));
+
+                if ("IMAGE".equals(type)) {
+                    oldImagePaths.add(String.valueOf(old.get("BC_CONTENT")));
+                }
+            }
+
+            // 수정된 본문 JSON 파싱
+            Gson gson = new Gson();
+
+            Type listType = new TypeToken<List<Map<String, Object>>>() {}.getType();
+
+            List<Map<String, Object>> contentList =
+                    gson.fromJson(contentJson, listType);
+
+            if (contentList == null) {
+                throw new Exception("본문 데이터가 올바르지 않습니다.");
+            }
+
+            // 게시글의 기존 b_content 생성
+            StringBuilder bContent = new StringBuilder();
+
+            for (Map<String, Object> content : contentList) {
+
+                String type = (String) content.get("type");
+
+                if ("TEXT".equals(type)) {
+                    String text = (String) content.get("content");
+
+                    if (text != null) {
+                        bContent.append(text).append("\n");
+                    }
+
+                } else if (!"IMAGE".equals(type)) {
+                    throw new Exception("잘못된 본문 형식입니다.");
+                }
+            }
+
+            // 게시글 기본 정보 수정
             BoardDTO boards = new BoardDTO();
 
-            boards.setB_no(Integer.parseInt(request.getParameter("b_no")));
-            boards.setB_title(request.getParameter("b_title"));
-            boards.setB_content(request.getParameter("b_content"));
-            boards.setB_region_no(Integer.parseInt(request.getParameter("b_region_no")));
-            boards.setB_cg_no(Integer.parseInt(request.getParameter("b_cg_no")));
+            boards.setB_no(b_no);
+            boards.setB_title(params.get("b_title"));
+            boards.setB_content(bContent.toString());
+            boards.setB_region_no(Integer.parseInt(regionNo));
+            boards.setB_cg_no(Integer.parseInt(categoryNo));
 
             int result = ss.update("jmqqq.editBoard", boards);
 
-            if (result == 1) {
-                ss.commit();
-                return b_no;
-            } else  {
-                ss.rollback();
-                return 0;
+            if (result != 1) {
+                throw new Exception("게시글 수정에 실패했습니다.");
             }
+
+            // 기존 본문 및 이미지 DB 정보 삭제
+            Map<String, Object> deleteParam = new HashMap<>();
+            deleteParam.put("b_no", b_no);
+
+            ss.delete("jmqqq.deleteBoardContent", deleteParam);
+            ss.delete("jmqqq.deleteImages", deleteParam);
+
+            // 수정된 본문과 이미지 다시 저장
+            int sequence = 1;
+            int imageSequence = 1;
+
+            for (Map<String, Object> content : contentList) {
+
+                String type = (String) content.get("type");
+                String imagePath = null;
+
+                Map<String, Object> data = new HashMap<>();
+
+                data.put("bc_b_no", b_no);
+                data.put("bc_type", type);
+                data.put("bc_sequence", sequence++);
+
+                if ("TEXT".equals(type)) {
+
+                    data.put("bc_content", content.get("content"));
+
+                } else if ("IMAGE".equals(type)) {
+
+                    // 기존 이미지인 경우
+                    if (content.get("content") != null) {
+
+                        imagePath = (String) content.get("content");
+
+                        // 해당 게시글에 원래 존재하던 이미지인지 검사
+                        if (!oldImagePaths.contains(imagePath)) {
+                            throw new Exception("잘못된 이미지 경로입니다.");
+                        }
+
+                    } else {
+                        // 새 이미지인 경우
+                        Object fileIndexObj = content.get("fileIndex");
+
+                        if (!(fileIndexObj instanceof Number)) {
+                            throw new Exception("이미지 파일 정보가 올바르지 않습니다.");
+                        }
+
+                        int fileIndex = ((Number) fileIndexObj).intValue();
+
+                        if (fileIndex < 0 || fileIndex >= imagePaths.size()) {
+                            throw new Exception("이미지 파일을 찾을 수 없습니다.");
+                        }
+
+                        imagePath = imagePaths.get(fileIndex);
+                    }
+
+                    data.put("bc_content", imagePath);
+
+                    // IMAGE 테이블에도 이미지 정보 저장
+                    BoardImgDTO img = new BoardImgDTO();
+
+                    img.setI_b_no(b_no);
+                    img.setI_url(imagePath);
+                    img.setI_sequence(imageSequence++);
+
+                    ss.insert("jmqqq.addImage", img);
+
+                } else {
+                    throw new Exception("잘못된 본문 형식입니다.");
+                }
+
+                ss.insert("jmqqq.addBoardContent", data);
+            }
+
+            ss.commit();
+
+            return b_no;
+
         } catch (Exception e) {
             e.printStackTrace();
+
             if (ss != null) {
                 ss.rollback();
             }
+
+            // 새로 업로드한 파일만 삭제
+            for (File file : savedFiles) {
+                if (file.exists()) {
+                    file.delete();
+                }
+            }
+
             return 0;
+
         } finally {
             if (ss != null) {
                 ss.close();

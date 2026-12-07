@@ -130,11 +130,43 @@
         #{i_url}, #{i_sequence})
     </insert>
 
+    <!-- 본문 내용 저장 (텍스트 및 이미지) -->
+    <insert id="addBoardContent" parameterType="map">
+        INSERT INTO BOARD_CONTENT
+        (BC_NO, BC_B_NO, BC_TYPE, BC_CONTENT, BC_SEQUENCE)
+        VALUES
+        (BOARD_CONTENT_SEQ.NEXTVAL,
+        #{bc_b_no},
+        #{bc_type},
+        #{bc_content, jdbcType=CLOB},
+        #{bc_sequence})
+    </insert>
+
     <select id="getImages" resultType="com.ta.travel_agent.board.BoardImgDTO">
         SELECT *
         FROM image
         WHERE i_b_no = #{b_no}
         ORDER BY i_sequence
+    </select>
+
+    <resultMap id="boardContentResultMap" type="java.util.HashMap">
+        <result property="BC_TYPE" column="BC_TYPE"/>
+        <result property="BC_CONTENT"
+                column="BC_CONTENT"
+                javaType="java.lang.String"
+                jdbcType="CLOB"/>
+        <result property="BC_SEQUENCE" column="BC_SEQUENCE"/>
+    </resultMap>
+
+    <!-- 게시글 본문 순서 조회 -->
+    <select id="getBoardContent" resultMap="boardContentResultMap">
+        SELECT
+        BC_TYPE,
+        BC_CONTENT,
+        BC_SEQUENCE
+        FROM BOARD_CONTENT
+        WHERE BC_B_NO = #{b_no}
+        ORDER BY BC_SEQUENCE
     </select>
 
 <!--    게시글 삭제 -->
@@ -177,6 +209,18 @@
         WHERE b_no = #{b_no}
         AND b_status = 'Y'
     </select>
+
+    <!-- 게시글 본문 블록 전체 삭제 -->
+    <delete id="deleteBoardContent">
+        DELETE FROM BOARD_CONTENT
+        WHERE BC_B_NO = #{b_no}
+    </delete>
+
+    <!-- 게시글 이미지 목록 전체 삭제 -->
+    <delete id="deleteImages">
+        DELETE FROM IMAGE
+        WHERE I_B_NO = #{b_no}
+    </delete>
 
     <!-- 댓글 수정 -->
     <update id="editComment">
