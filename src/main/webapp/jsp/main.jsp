@@ -25,65 +25,55 @@
         </div>
         <button type="button" class="custom-next" id="slide1-next">❯</button>
     </div>
-    <div>
-        <h4>- 내 조건에 맞는 여행지는 어디일까?</h4>
-    </div>
-    <div class="search-filter">
-        <form action="/schedule/list/others">
-            <label for="region">지역</label>
-            <select name="r_no" id="region">
-                <option value="" selected disabled>-- 지역 선택 --</option>
-                <c:forEach items="${regions}" var="r">
-                    <option value="${r.r_no}">${r.r_name}</option>
-                </c:forEach>
-            </select>
 
-            <%--    <select name="" id="">--%>
-            <%--        <option value=""></option>--%>
-            <%--    </select>--%>
-            <%--    <input type="text">--%>
+    <div class="wanted-region-wrapper">
+        <h4>내가 가고 싶은 지역은?</h4>
 
-            <%--    <select name="" id="">--%>
-            <%--        <option value=""></option>--%>
-            <%--    </select>--%>
-            <%--    <input type="text">--%>
+        <div class="search-filter">
+            <form action="/info/main">
+                <label for="region">지역</label>
+                <select name="r_no" id="region">
+                    <option value="" selected disabled>-- 지역 선택 --</option>
+                    <c:forEach items="${regions}" var="r">
+                        <option value="${r.r_no}">${r.r_name}</option>
+                    </c:forEach>
+                </select>
 
-            <%--    <select name="" id="">--%>
-            <%--        <option value=""></option>--%>
-            <%--    </select>--%>
-            <%--    <input type="text">--%>
-
-            <button>
-                검색
-            </button>
-        </form>
+                <button>
+                    이동
+                </button>
+            </form>
+        </div>
     </div>
 
-    <div>
+    <div class="recommend-schedule-wrapper">
         <h4>- 추천 일정</h4>
-    </div>
 
-    <div class="schedule">
-        <c:forEach items="${top3}" var="s">
-            <div class="schedule-item" onclick="location.href = '/schedule/detail?t_no='+${s.t_no}">
-                <div class="schedule-img">
-                    <img src="/upload/schedule/${s.t_img}">
+        <div class="schedule">
+            <c:forEach items="${top3}" var="s">
+                <div class="schedule-item" onclick="location.href = '/schedule/detail?t_no='+${s.t_no}">
+                    <div class="schedule-img">
+                        <img src="/upload/schedule/${s.t_img}">
+                    </div>
+                    <h3>${s.t_title}</h3>
                 </div>
-                <h3>${s.t_title}</h3>
-            </div>
-        </c:forEach>
+            </c:forEach>
+        </div>
     </div>
 
-    <div>
+    <div class="recommend-tour-spot-wrapper">
         <h4>- 관광지 추천</h4>
 
         <div class="recommend-slider-wrapper">
             <button type="button" class="custom-prev" id="slide2-prev">❮</button>
             <div class="recommend-slider">
                 <c:forEach items="${randomSA6}" var="sa">
-                    <div onclick="location.href='/info/area?r_no=+${sa.sa_ba_no}'">
+                    <div onclick="location.href='/info/area?r_no='+${sa.sa_ba_no}">
                         <h1>${sa.sa_name}</h1>
-                        <div class="area-eng-name">${sa.sa_jp_name}</div>
+                        <div class="area-eng-name">
+                            ${sa.sa_jp_name}
+<%--                            <img src='${imageUrl}'>--%>
+                        </div>
                     </div>
                 </c:forEach>
             </div>
@@ -92,6 +82,6 @@
     </div>
 </div>
 </body>
-<script src="/js/schedule/schedule_main.js"></script>
 <script src="/js/info/temp.js"></script>
+<script src="/js/schedule/schedule_main.js"></script>
 </html>
