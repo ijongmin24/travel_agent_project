@@ -14,7 +14,7 @@
     <h1 style="text-align: center">게시판</h1>
     <div class="content">
         <div class="flex-box" style="display: flex; gap: 16px;">
-            <button onclick="location.href='/board/add'">글쓰기</button>
+            <button type="button" onclick="checkLogin()">글쓰기</button>
             <div class="drop_down">
                 <select name="place" id="place">
                     <option value="">전체</option>
@@ -95,6 +95,18 @@
     </div>
 
 </div>
+<script>
+    function checkLogin() {
+        const isLogin = ${sessionScope.loginUser != null};
 
+        if (!isLogin) {
+            alert("로그인 후 이용해주세요.")
+            location.href = '/login';
+            return;
+        }
+
+        location.href = '/board/add';
+    }
+</script>
 </body>
 </html>
