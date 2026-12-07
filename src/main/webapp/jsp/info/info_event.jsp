@@ -29,8 +29,8 @@
 <%-- 이벤트/축제 정보 --%>
 <%-- 클릭할 소도시명 --%>
 <c:forEach items="${viewEvent}" var="sa" varStatus="status">
-    <div class="sa_names"
-         onclick="clickSA('products-${status.index}')">
+    <div class="sa_names" data-jp-name="${sa.sa_jp_name}"
+         onclick="clickSA('products-${status.index}','${sa.sa_jp_name}')">
             ${sa.sa_name}
     </div>
 
@@ -39,14 +39,14 @@
 
 
         <c:forEach items="${sa.events}" var="e">
-            <div class="area-info">
+            <div class="area-info" data-fes="${e.e_name_jp}" data-fes-en="${e.e_name_en}">
                     <%-- 이벤트/축제 사진 --%>
                 <div class="area-img">
-                    <img src="${e.e_img}">
+                    <img class="festival-img">
                 </div>
                     <%-- 이벤트/축제 이름 + 설명 --%>
                 <div class="area-details">
-                    <div class="area-name">${e.e_name}</div>
+                    <div class="area-name">${e.e_name} (${e.e_name_jp})</div>
                     <div class="res-description">
                         <div>${e.e_info}</div>
                         <div>장소: ${e.e_place}</div>

@@ -29,7 +29,7 @@
 <c:forEach items="${viewSA}" var="sa">
 
     <%-- 클릭할 소도시명 --%>
-    <div class="sa_names">
+    <div class="sa_names" data-jp-name="${sa.sa_jp_name}>
             ${sa.sa_name}
     </div>
 
