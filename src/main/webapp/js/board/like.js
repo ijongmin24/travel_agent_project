@@ -37,7 +37,7 @@ $(function () {
         }).fail(function (xhr) {
 
             if (xhr.status === 401) {
-                alert("로그인이 필요합니다.");
+                alert("로그인 후 이용해주세요");
             } else {
                 alert("좋아요 처리에 실패했습니다.");
             }

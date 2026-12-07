@@ -11,11 +11,11 @@
         <div class="profile-image">
             <c:choose>
                 <c:when test="${not empty sessionScope.loginUser.u_img}">
-                    <img src="${pageContext.request.contextPath}/img/uploadImg/${sessionScope.loginUser.u_img}"
+                    <img src="/img/uploadImg/${sessionScope.loginUser.u_img}"
                          alt="프로필 사진">
                 </c:when>
                 <c:otherwise>
-                    <img src="${pageContext.request.contextPath}/img/uploadImg/default.png"
+                    <img src="/img/uploadImg/default.png"
                          alt="기본 프로필 사진">
                 </c:otherwise>
             </c:choose>
@@ -35,20 +35,20 @@
 
         <!-- 내 게시물 -->
         <div class="menu-list">
-            <div class="menu-subtitle" onclick="location.href='${pageContext.request.contextPath}/mypage/content'">내 게시물</div>
+            <div class="menu-subtitle" onclick="location.href='/mypage/content'">내 게시물</div>
         </div>
 
         <!-- 내가 쓴 댓글 -->
         <div class="menu-list">
-            <div class="menu-subtitle" onclick="location.href='${pageContext.request.contextPath}/mypage/comment'">내가 쓴 댓글</div>
+            <div class="menu-subtitle" onclick="location.href='/mypage/comment'">내가 쓴 댓글</div>
         </div>
 
         <div class="menu-list">
-            <div class="menu-subtitle" onclick="location.href='${pageContext.request.contextPath}/mypage/schedule'">내가 만든 일정</div>
+            <div class="menu-subtitle" onclick="location.href='/mypage/schedule'">내가 만든 일정</div>
         </div>
 
         <div class="menu-list">
-            <div class="menu-subtitle" onclick="location.href='${pageContext.request.contextPath}/mypage/like'">내 좋아요 내역</div>
+            <div class="menu-subtitle" onclick="location.href='/mypage/like'">내 좋아요 내역</div>
         </div>
 
         <div class="menu-list">

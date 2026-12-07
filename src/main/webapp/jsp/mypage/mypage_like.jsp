@@ -13,10 +13,10 @@
             <div class="menu-subtitle"><h1 style="text-align: center">내 좋아요 내역</h1></div>
 
             <c:choose>
-                <c:when test="${not empty myLikes}">
-                    <c:forEach var="board" items="${myLikes}">
+                <c:when test="${not empty boards}">
+                    <c:forEach var="board" items="${boards}">
                         <div class="activity-item"
-                             onclick="location.href='${pageContext.request.contextPath}/board/detail?b_no=${board.b_no}'">
+                             onclick="location.href='/board/detail?b_no=${board.b_no}'">
 
                             <div class="activity-title">
                                     ${board.b_title}
@@ -37,6 +37,34 @@
                 </c:otherwise>
             </c:choose>
         </div>
+
+    <div class="page">
+        <c:choose>
+            <c:when test="${currentPage != 1}">
+                <button class="board-btn pn" type="button" onclick=
+                        "location.href='/mypage/like?p=${currentPage-1}'">이전</button>
+            </c:when>
+            <c:otherwise>
+                <button class="board-btn pn shake" type="button" disabled>이전</button>
+            </c:otherwise>
+        </c:choose>
+        <c:choose>
+            <c:when test="${currentPage != totalPage}">
+                <button class="board-btn pn" type="button" onclick=
+                        "location.href='/mypage/like?p=${currentPage + 1}'">다음</button>
+            </c:when>
+            <c:otherwise>
+                <button class="board-btn pn shake" type="button" disabled>다음</button>
+            </c:otherwise>
+        </c:choose>
+    </div>
+    <div class="pageNum">
+        <a href="/mypage/like?p=1"> 처음 </a>
+        <c:forEach begin="1" end="${totalPage}" var="i">
+            <a href="/mypage/like?p=${i}">${i}</a>
+        </c:forEach>
+        <a href="/mypage/like?p=${totalPage}"> 마지막 </a>
+    </div>
 </div>
 </body>
 </html>

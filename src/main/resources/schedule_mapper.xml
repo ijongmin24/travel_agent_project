@@ -67,11 +67,20 @@
     </select>
 
     <select id="getOthersTravel" resultType="com.ta.travel_agent.schedule.TravelDTO">
-        select *
-        from travel, region
-        where t_r_no = r_no
+        select distinct t_no, R_NAME, t_title, t_img, t_start_date, t_end_date, t_created_date, t_updated_date
+        from TRAVEL, Schedule, schedule_place, spot, region
+        where S_T_NO = t_no
+        and S_p_s_no = s_no
+        and S_P_SPOT_NO = SPOT_NO
+        and r_no = T_R_NO
         <if test="id != null and id != ''">
             AND t_u_id != #{id}
+        </if>
+        <if test="r_no != null and r_no != ''">
+            AND r_no = #{r_no}
+        </if>
+        <if test="keyword != null and keyword != ''">
+            and (spot_name like '%'||#{keyword}||'%' OR t_title like '%'||#{keyword}||'%')
         </if>
         order by t_updated_date desc
     </select>
@@ -334,6 +343,23 @@
         from (select sa_no, SA_JP_NAME, SA_NAME, BA_R_NO
         from SMALL_AREA, BIG_AREA
         Where SA_BA_NO = BA_NO)
+        where rownum &lt;=6
+    </select>
+
+    <select id="searchKeywordSchedule" resultType="com.ta.travel_agent.schedule.TravelDTO">
+        select distinct t_no, R_NAME, t_title, t_img
+        from TRAVEL, Schedule, schedule_place, spot, region
+        where S_T_NO = t_no
+        and S_p_s_no = s_no
+        and S_P_SPOT_NO = SPOT_NO
+        and r_no = T_R_NO
+        and (spot_name like '%'||#{keyword}||'%' OR t_title like '%'||#{keyword}||'%')
+    </select>
+
+    <select id="getRandomSchedule" resultType="com.ta.travel_agent.schedule.TravelDTO">
+        select *
+        from (select *
+        from Travel)
         where rownum &lt;=6
     </select>
 

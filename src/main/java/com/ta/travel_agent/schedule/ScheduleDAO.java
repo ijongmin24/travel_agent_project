@@ -116,13 +116,22 @@ public class ScheduleDAO {
         try {
             ss = MyBatis.connect();
 
+            Map<String, String> params = new HashMap<>();
+
             UserDTO user = UserDAO.getUserInfo(req);
             String id = null;
             if( user != null ) {
                 id = user.getU_id();
+                params.put("id", id);
+            }
+            if( req.getParameter("r_no") != null ){
+                params.put("r_no", req.getParameter("r_no"));
+            }
+            if( req.getParameter("keyword") != null ){
+                params.put("keyword", req.getParameter("keyword"));
             }
 
-            List<TravelDTO> travels = ss.selectList("bo.getOthersTravel", id);
+            List<TravelDTO> travels = ss.selectList("bo.getOthersTravel", params);
             req.setAttribute("travels", travels);
 
         } catch (Exception e) {
@@ -480,6 +489,22 @@ public class ScheduleDAO {
 
             List<TravelDTO> travels = ss.selectList("bo.getTop3TravelByLike");
             req.setAttribute("top3", travels);
+
+        } catch (Exception e) {
+            e.printStackTrace();
+        } finally {
+            ss.close();
+        }
+    }
+
+    public static void getRandomSchedule(HttpServletRequest req) {
+        SqlSession ss = null;
+
+        try {
+            ss = MyBatis.connect();
+
+            List<TravelDTO> randomSchedules = ss.selectList("bo.getRandomSchedule");
+            req.setAttribute("randomSchedule6", randomSchedules);
 
         } catch (Exception e) {
             e.printStackTrace();

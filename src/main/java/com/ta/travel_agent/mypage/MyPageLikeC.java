@@ -14,6 +14,15 @@ import java.io.IOException;
 public class MyPageLikeC extends HttpServlet {
 
     public void doGet(HttpServletRequest req, HttpServletResponse res) throws IOException, ServletException {
+        //       페이징
+        String p = req.getParameter("p");
+
+        int pageNum = 1;
+
+        if (p != null && !p.isEmpty()) {
+            pageNum = Integer.parseInt(p);
+        }
+
 
         // 로그인 사용자 정보 가져오기
         UserDTO loginUser = UserDAO.getUserInfo(req);
@@ -24,10 +33,11 @@ public class MyPageLikeC extends HttpServlet {
         }
 
         // 내가 쓴 게시글 조회
-        req.setAttribute("myLikes",
+        req.setAttribute("boards",
                 UserDAO.getMyLikes(loginUser.getU_id()));
 
-
+        // 페이징 처리
+        UserDAO.paging(pageNum, req);
 
         req.setAttribute("content", "/jsp/mypage/mypage_like.jsp");
 

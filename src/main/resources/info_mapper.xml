@@ -5,7 +5,22 @@
 <mapper namespace="gyu">
     <!--  관광지 메인화면 게시판  -->
     <select id="viewHotBoard" resultType="com.ta.travel_agent.info.BoardDTO">
-        select * from board         <!--    수정할것 : 조회수 + 좋아요가 많은 게시물    -->
+        select *
+        from (select board.b_no, users.u_name, r_name, b_title, NVL(b_like, 0) as b_like, b_view, B_CREATED_DATE
+        from board, region, users,
+        (select b_no, count(*) as b_like
+        From BOARD,
+        Board_like
+        where b_no = B_L_B_NO
+        group by b_no) board_like
+        where B_REGION_NO = r_no
+        and board.b_u_id = users.u_id
+        and board.b_no = board_like.B_NO(+)
+        and board.b_status = 'Y'
+        ORDER BY b_view+b_like DESC, b_created_date DESC
+        )
+        where rownum &lt;=10
+        <!--    수정할것 : 조회수 + 좋아요가 많은 게시물    -->
     </select>
     <!--  관광지 특산품 페이지  -->
     <select id="viewProducts" resultType="com.ta.travel_agent.info.InfoProductDTO">
