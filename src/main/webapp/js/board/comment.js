@@ -86,7 +86,7 @@ $(function () {
             // 열려 있는 모든 답글 입력창 제거
             $(".reply_write").remove();
         }).fail(function () {
-            alert("로그인 후 이용해주세요.");
+            alert("로그인 후 이용해주세요");
         });
 
     });
