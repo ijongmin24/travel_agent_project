@@ -1,0 +1,244 @@
+
+/* =========================
+   POLICY / SERVICE COMMON
+========================= */
+
+.policy-container {
+    max-width: 1100px;
+    margin: 60px auto 80px;
+    padding: 0 30px;
+    color: #333;
+    box-sizing: border-box;
+}
+
+/* 상단 영역 */
+
+.policy-header {
+    padding: 45px 0;
+    border-bottom: 1px solid #e5e5e5;
+    margin-bottom: 45px;
+}
+
+.policy-hero {
+    background: #202B35;
+    color: white;
+    padding: 65px 55px;
+    border-radius: 12px;
+    margin-bottom: 55px;
+}
+
+.policy-label {
+    display: inline-block;
+    color: #8499AA;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.policy-header h1,
+.policy-hero h1 {
+    font-size: 34px;
+    font-weight: 800;
+    margin: 0 0 18px;
+}
+
+.policy-header > p {
+    color: #777;
+    font-size: 15px;
+    margin: 0;
+}
+
+.policy-hero h1 {
+    color: white;
+}
+
+.policy-hero p {
+    color: #D4DCE2;
+    font-size: 16px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+.policy-date {
+    display: block;
+    color: #999;
+    font-size: 12px;
+    margin-top: 22px;
+}
+
+/* 본문 */
+
+.policy-section {
+    margin-bottom: 42px;
+}
+
+.policy-section h2 {
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0 0 20px;
+    padding-left: 13px;
+    border-left: 4px solid #34495e;
+}
+
+.policy-section p {
+    font-size: 14px;
+    line-height: 1.9;
+    color: #666;
+    margin: 10px 0;
+}
+
+.policy-section ul {
+    padding-left: 22px;
+    margin: 15px 0;
+}
+
+.policy-section li {
+    font-size: 14px;
+    color: #666;
+    line-height: 2;
+}
+
+/* 서비스 카드 */
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.service-card {
+    padding: 30px;
+    border: 1px solid #e8e8e8;
+    border-radius: 10px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.service-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+.service-icon {
+    font-size: 13px;
+    font-weight: 800;
+    color: #8195a5;
+    margin-bottom: 18px;
+}
+
+.service-card h3 {
+    font-size: 18px;
+    margin: 0 0 12px;
+}
+
+.service-card p {
+    font-size: 13px;
+    line-height: 1.8;
+    color: #777;
+    margin: 0;
+}
+
+.service-message {
+    background: #F4F6F8;
+    padding: 35px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.service-message h2 {
+    border: none;
+    padding: 0;
+    font-size: 24px;
+}
+
+.service-message p {
+    line-height: 2;
+}
+
+/* 개인정보 테이블 */
+
+.policy-table-wrap {
+    overflow-x: auto;
+}
+
+.policy-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    text-align: center;
+}
+
+.policy-table th {
+    background: #F1F3F5;
+    padding: 16px 10px;
+    border: 1px solid #e5e5e5;
+    font-weight: 700;
+}
+
+.policy-table td {
+    padding: 16px 10px;
+    border: 1px solid #e5e5e5;
+    color: #666;
+}
+
+.policy-small {
+    font-size: 12px !important;
+    color: #999 !important;
+}
+
+/* 담당자 정보 */
+
+.privacy-contact {
+    background: #F6F7F8;
+    padding: 20px 25px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.privacy-contact p {
+    margin: 8px 0;
+}
+
+/* 안내 */
+
+.policy-notice {
+    background: #F1F3F5;
+    padding: 22px;
+    border-radius: 8px;
+    text-align: center;
+    color: #666;
+    font-size: 13px;
+    margin-top: 50px;
+}
+
+/* 반응형 */
+
+@media (max-width: 768px) {
+
+    .policy-container {
+        padding: 0 20px;
+        margin-top: 35px;
+    }
+
+    .policy-header h1,
+    .policy-hero h1 {
+        font-size: 27px;
+    }
+
+    .policy-hero {
+        padding: 40px 25px;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .policy-section h2 {
+        font-size: 18px;
+    }
+
+    .policy-table {
+        min-width: 550px;
+    }
+}
