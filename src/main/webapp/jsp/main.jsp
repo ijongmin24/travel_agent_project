@@ -27,7 +27,7 @@
     </div>
 
     <div class="wanted-region-wrapper">
-        <h4>내가 가고 싶은 지역은?</h4>
+        <h4>- 내가 가고 싶은 지역은?</h4>
 
         <div class="search-filter">
             <form action="/info/main">

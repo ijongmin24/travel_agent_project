@@ -3,6 +3,7 @@
 <html>
 <head>
     <link rel="stylesheet" href="/css/index.css">
+
 </head>
 <body>
 
@@ -28,8 +29,9 @@
     <jsp:include page="${content}"></jsp:include>
 </div>
 
-
-
+<div class="footer">
+    <jsp:include page="/jsp/footer.jsp"/>
+</div>
 
 </body>
 </html>
