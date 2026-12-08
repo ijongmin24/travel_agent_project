@@ -1,3 +1,5 @@
+// 소도시 사진 가져오기
+
 document.querySelectorAll(".area-eng-name").forEach(el => {
     const cityName = el.innerText;
     const params = new URLSearchParams({

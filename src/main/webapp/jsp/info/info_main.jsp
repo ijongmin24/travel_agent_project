@@ -71,7 +71,8 @@
     <div class="info-mini-board">
         <h1 id="infoBoard-title">현재 <span style="font-size:35px; color:red;">HOT</span>한 커뮤니케이션 💬</h1>
         <c:forEach items="${boards}" var="b">
-            <div class="info-mini-boards">
+        <a href="board/detail?b_no=${b.b_no}" class="info-mini-link">
+        <div class="info-mini-link">
             제목: ${b.b_title}
             날짜: ${b.b_created_date}
             유저: ${b.u_name}
