@@ -39,7 +39,7 @@
             </div>
             <h3>${t.t_title}</h3>
             <div>${t.r_name}</div>
-            <div>${t.t_like}</div>
+            <div>${t.t_like} likes</div>
         </div>
     </c:forEach>
 </div>
