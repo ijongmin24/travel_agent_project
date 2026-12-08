@@ -10,13 +10,11 @@
         <div class="search-dropdown">
             <button class="search-menu" type="button" onclick="handleSearchDropDown()" aria-controls="search-dropdown-list" aria-label="검색 메뉴"><span aria-hidden="true"></span></button>
             <div class="search-dropdown-list" id="search-dropdown-list" style="display: none; position: absolute; background-color: white; z-index: 999">
-                <div>주요 소도시 정보</div>
-                <div>특산품 구매</div>
-                <div>일정 짜는 법 가이드</div>
-                <div>게시판 사용법</div>
-                <div>공지사항</div>
-                <div>자주 묻는 질문</div>
-                <div>고객센터</div>
+                <div onclick="location.href='/service'">서비스 소개</div>
+                <div onclick="location.href='/terms'">이용 약관</div>
+                <div onclick="location.href='/privacy'">개인정보 처리 방침</div>
+                <div onclick="location.href='/info'">관광지 정보</div>
+                <div onclick="location.href='/board'">여행 게시판</div>
             </div>
         </div>
         <input id="keyword-input" aria-label="여행 일정 검색" placeholder="여행 일정 검색" name="search-keyword">

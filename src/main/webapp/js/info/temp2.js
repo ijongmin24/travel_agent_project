@@ -17,7 +17,7 @@ function renderRes(data) {
         content += `<div><img src="${e.logo_image}">
            ${e.name}
            ${e.address}
-           ${e.budget}
+           ${e.budget.name}
            ${e.access}
     </div>`
     })

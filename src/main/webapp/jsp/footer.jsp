@@ -3,7 +3,7 @@
 <html>
 <head>
     <title>Title</title>
-    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="/css/footer.css">
 </head>
 <body>
 <footer class="footer">
@@ -21,20 +21,20 @@
 
             <div class="footer-menu-group">
                 <h3>여행하기</h3>
-                <a href="${pageContext.request.contextPath}/schedule">여행 일정</a>
-                <a href="${pageContext.request.contextPath}/info">관광지 정보</a>
+                <a href="/schedule">여행 일정</a>
+                <a href="/info">관광지 정보</a>
             </div>
 
             <div class="footer-menu-group">
                 <h3>커뮤니티</h3>
-                <a href="${pageContext.request.contextPath}/board">여행 게시판</a>
+                <a href="/board">여행 게시판</a>
             </div>
 
             <div class="footer-menu-group">
                 <h3>서비스</h3>
-                <a href="${pageContext.request.contextPath}/service">서비스 소개</a>
-                <a href="${pageContext.request.contextPath}/terms">이용약관</a>
-                <a href="${pageContext.request.contextPath}/privacy">개인정보 처리방침</a>
+                <a href="/service">서비스 소개</a>
+                <a href="/terms">이용약관</a>
+                <a href="/privacy">개인정보 처리방침</a>
             </div>
 
         </div>

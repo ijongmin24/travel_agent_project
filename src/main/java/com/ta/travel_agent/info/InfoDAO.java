@@ -174,8 +174,38 @@ public class InfoDAO {
 
     }
 
-    
 
+    public static void getProduct3(HttpServletRequest request) {
+        SqlSession ss = null;
+        try {
+            ss = MyBatis.connect();
+            List<InfoProductDTO> products = ss.selectList("gyu.getProduct3");
+
+            request.setAttribute("products", products);
+        } catch (Exception e) {
+            e.printStackTrace();
+        } finally {
+            if (ss != null) {
+                ss.close();
+            }
+        }
+    }
+
+    public static void getRandomSA(HttpServletRequest request) {
+        SqlSession ss = null;
+
+        try {
+            ss = MyBatis.connect();
+
+            List<InfoSADTO> randomSAs = ss.selectList("bo.getRandomSmallArea");
+            request.setAttribute("randomSA6", randomSAs);
+
+        } catch (Exception e) {
+            e.printStackTrace();
+        } finally {
+            ss.close();
+        }
+    }
 }
 
 
