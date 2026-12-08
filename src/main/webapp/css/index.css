@@ -10,7 +10,7 @@ body.travel-app {
     word-break: keep-all;
     overflow-wrap: anywhere;
 }
-button, input, select, textarea { font: inherit; }
+/*button, input, select, textarea { font: inherit; }*/
 button, [onclick] { cursor: pointer; }
 a { color: var(--indigo); text-underline-offset: .2em; }
 ::selection { background: #cadfdf; color: var(--ink); }
