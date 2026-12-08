@@ -1,3 +1,5 @@
+@import url("../tokens.css");
+
 
 /* ==============================
    Common
@@ -943,3 +945,24 @@ button {
     object-fit: cover;
     display: block;
 }
+
+.itinerary-layout { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: clamp(12px,2vw,32px); margin-top: 24px; align-items: start; }
+.itinerary-layout #all-spot-list { width: 100%; min-height: 240px; height: min(76vh,900px); background: var(--mist); }
+.itinerary-layout .map-wrapper { width: 100%; min-width: 0; max-width: none; background: white; }
+.itinerary-layout .map-wrapper > div { max-width: 100%; width: 100%; }
+.itinerary-layout .itinerary-map { width: 100%; height: clamp(220px,30vw,400px); background: var(--mist); }
+.itinerary-layout .route-container, .itinerary-layout .route-card { border-radius: 5px; border-color: var(--rule); box-shadow: none; }
+.itinerary-layout .spot-item.active { outline: 2px solid var(--indigo); }
+.itinerary-layout .map-wrapper :is(input,textarea) { max-width: 100%; }
+@media (max-width: 760px) {
+    .itinerary-layout { grid-template-columns: minmax(0,1fr); }
+    .itinerary-layout #all-spot-list { height: auto; max-height: 70vh; }
+    .itinerary-layout .route-container { min-width: 0; }
+}
+.itinerary-layout .spend-container { position: static; width: 100%; flex-direction: row; flex-wrap: wrap; align-items: baseline; border: 0; border-radius: 0; background: var(--mist); box-shadow: none; }
+#schedule-img-wrapper:empty { height: 0; }
+.itinerary-layout #all-spot-list:empty { min-height: 0; height: auto; padding: 0; }
+
+.itinerary-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; margin-bottom: 16px; }
+.itinerary-actions button { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 42px; padding: 8px 12px; border: 1px solid var(--rule); background: white; color: var(--ink); border-radius: 3px; font-size: 14px; }
+.itinerary-actions button:last-child { background: var(--indigo); color: white; }

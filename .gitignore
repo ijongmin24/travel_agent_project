@@ -42,3 +42,6 @@ build/
 src/main/resources/db.properties
 .idea/
 src/main/webapp/js/config.js
+AGENTS.md
+.playwright-mcp
+ui-review

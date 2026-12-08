@@ -1,3 +1,5 @@
+@import url("tokens.css");
+
 
 /* =========================
    전체 레이아웃
@@ -525,3 +527,9 @@
     margin: 10px 0;
     border-radius: 8px;
 }
+
+.travel-content .container { max-width: 860px; padding: 0; }
+.travel-content .wrap { padding: clamp(22px,5vw,64px); border: 0; border-radius: 4px; }
+.wrap > div:first-child { font: 600 clamp(28px,4vw,44px)/1.35 var(--display); color: var(--ink); }
+.wrap .board_content { line-height: 1.85; }
+.comment_item, .reply_item { overflow-wrap: anywhere; }
