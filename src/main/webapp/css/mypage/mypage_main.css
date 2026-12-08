@@ -213,7 +213,90 @@
 .mypage-wrapper .menu-section .menu-subtitle { margin: 0; padding: 16px 4px; background: transparent; border-block-end: 1px solid var(--rule); border-radius: 0; }
 .mypage-wrapper .activity-item { padding-block: 16px; background: white; }
 .mypage-wrapper .activity-date, .mypage-wrapper .empty-message { color: var(--muted); }
+
+/* 내 활동 목록의 페이지 이동 */
+.mypage-wrapper > .page,
+.mypage-wrapper > .pageNum {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    width: min(100%, 960px);
+    margin-inline: auto;
+}
+
+.mypage-wrapper > .page {
+    margin-top: 28px;
+    margin-bottom: 8px;
+}
+
+.mypage-wrapper > .pageNum {
+    margin-top: 8px;
+    margin-bottom: 32px;
+}
+
+.mypage-wrapper > .page .board-btn,
+.mypage-wrapper > .pageNum a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 38px;
+    min-height: 38px;
+    padding: 7px 12px;
+    border: 1px solid var(--rule);
+    border-radius: 3px;
+    background: #fff;
+    color: var(--ink);
+    font-size: 14px;
+    line-height: 1;
+    text-decoration: none;
+    transition: background-color .18s ease, border-color .18s ease, color .18s ease, transform .18s ease;
+}
+
+.mypage-wrapper > .page .board-btn:not(:disabled):hover,
+.mypage-wrapper > .pageNum a:hover {
+    border-color: var(--indigo);
+    background: var(--mist);
+    color: var(--indigo);
+    transform: translateY(-1px);
+}
+
+.mypage-wrapper > .page .board-btn:disabled {
+    border-color: #e1e7e5;
+    background: #edf1f0;
+    color: #9aa9a8;
+    cursor: default;
+}
+
+.mypage-wrapper > .pageNum a:first-child,
+.mypage-wrapper > .pageNum a:last-child {
+    min-width: 58px;
+    color: var(--muted);
+}
+
+.mypage-wrapper > .pageNum a:focus-visible,
+.mypage-wrapper > .page .board-btn:focus-visible {
+    outline: 3px solid #387590;
+    outline-offset: 3px;
+}
+
 @media (max-width: 600px) {
     .mypage-wrapper .menu-section { grid-template-columns: 1fr; }
     .mypage-wrapper .profile-container { flex-wrap: wrap; gap: 10px; }
+
+    .mypage-wrapper > .page {
+        margin-top: 22px;
+    }
+
+    .mypage-wrapper > .pageNum {
+        margin-bottom: 24px;
+    }
+
+    .mypage-wrapper > .page .board-btn,
+    .mypage-wrapper > .pageNum a {
+        min-width: 36px;
+        min-height: 36px;
+        padding-inline: 10px;
+    }
 }
