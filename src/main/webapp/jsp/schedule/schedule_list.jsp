@@ -9,7 +9,7 @@
     <link rel="stylesheet" href="/css/content.css">
     <script src="/js/date_share.js"></script>
 <body>
-<div class="container">
+<div class="container itinerary-list">
     <h1 style="text-align: center">내 일정 목록</h1>
     <div class="content">
         <div class="board" style="display: flex; gap: 20px;">

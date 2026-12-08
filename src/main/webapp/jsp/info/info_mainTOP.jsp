@@ -31,12 +31,12 @@
         <section class="map-layout">
 
             <section class="japan-map" aria-label="일본 도도부현 지도">
-                <div class="map-region hokkaido">
+                <div class="map-region hokkaido" aria-label="홋카이도">
                     <button class="prefecture" data-id="1">홋카이도
                     </button>
                 </div>
 
-                <div class="map-region tohoku">
+                <div class="map-region tohoku" aria-label="도호쿠">
                     <button class="prefecture" data-id="2">아오모리</button>
                     <button class="prefecture" data-id="5">아키타</button>
                     <button class="prefecture" data-id="3">이와테</button>
@@ -45,7 +45,7 @@
                     <button class="prefecture" data-id="7">후쿠시마</button>
                 </div>
 
-                <div class="map-region kanto">
+                <div class="map-region kanto" aria-label="간토">
                     <button class="prefecture" data-id="10">군마</button>
                     <button class="prefecture" data-id="9">도치기</button>
                     <button class="prefecture" data-id="11">사이타마</button>
@@ -55,7 +55,7 @@
                     <button class="prefecture" data-id="14">가나가와</button>
                 </div>
 
-                <div class="map-region chubu">
+                <div class="map-region chubu" aria-label="주부">
                     <button class="prefecture" data-id="17">이시카와</button>
                     <button class="prefecture" data-id="16">도야마</button>
                     <button class="prefecture" data-id="15">니가타</button>
@@ -67,7 +67,7 @@
                     <button class="prefecture" data-id="22">시즈오카</button>
                 </div>
 
-                <div class="map-region kinki">
+                <div class="map-region kinki" aria-label="긴키">
                     <button class="prefecture" data-id="28">효고</button>
                     <button class="prefecture" data-id="26">교토</button>
                     <button class="prefecture" data-id="25">시가</button>
@@ -77,7 +77,7 @@
                     <button class="prefecture" data-id="30">와카야마</button>
                 </div>
 
-                <div class="map-region chugoku">
+                <div class="map-region chugoku" aria-label="주고쿠">
                     <button class="prefecture" data-id="35">야마구치</button>
                     <button class="prefecture" data-id="32">시마네</button>
                     <button class="prefecture" data-id="31">돗토리</button>
@@ -85,14 +85,14 @@
                     <button class="prefecture" data-id="33">오카야마</button>
                 </div>
 
-                <div class="map-region shikoku">
+                <div class="map-region shikoku" aria-label="시코쿠">
                     <button class="prefecture" data-id="38">에히메</button>
                     <button class="prefecture" data-id="39">고치</button>
                     <button class="prefecture" data-id="37">가가와</button>
                     <button class="prefecture" data-id="36">도쿠시마</button>
                 </div>
 
-                <div class="map-region kyushu">
+                <div class="map-region kyushu" aria-label="규슈">
                     <button class="prefecture" data-id="41">사가</button>
                     <button class="prefecture" data-id="40">후쿠오카</button>
                     <button class="prefecture" data-id="44">오이타</button>
@@ -102,7 +102,7 @@
                     <button class="prefecture" data-id="46">가고시마</button>
                 </div>
 
-                <div class="map-region okinawa">
+                <div class="map-region okinawa" aria-label="오키나와">
                     <button class="prefecture" data-id="47">오키나와</button>
                 </div>
 

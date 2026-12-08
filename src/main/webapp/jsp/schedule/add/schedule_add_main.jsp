@@ -14,7 +14,7 @@
 </head>
 <body>
 
-<div style="display : flex; justify-content : end; gap : 16px">
+<div class="itinerary-actions">
     <button onclick="location.href='/schedule/delete?t_no='+${param.t_no}">
         삭제하기
     </button>
@@ -24,7 +24,7 @@
 
 <div id="schedule-upload-wrapper"></div>
 
-<div style="display: flex; flex-direction: row; width: 100%; margin-top : 20px">
+<div class="itinerary-layout">
     <div style="display:flex; flex-direction: column; align-items:center; gap:16px;min-width: 50%;"
          id="all-spot-list">
         <%--        <div class="route-container">--%>
@@ -56,7 +56,7 @@
                 <div>상세 보기</div>
             </div>
 
-            <div id="map-container" style="height: 400px; width: 400px;"></div>
+            <div id="map-container" class="itinerary-map"></div>
             <div id="text-input-card">
                 <input
                         type="text"

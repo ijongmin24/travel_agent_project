@@ -10,7 +10,7 @@
     <script src="/js/board/board.js"></script>
 </head>
 <body>
-<div class="container">
+<div class="container board-index">
     <h1 style="text-align: center">게시판</h1>
     <div class="content">
         <div class="flex-box" style="display: flex; gap: 16px;">
