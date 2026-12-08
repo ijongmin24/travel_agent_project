@@ -4,22 +4,65 @@
 .map-layout { background: #e3edec; padding: clamp(12px,2vw,28px); }
 .japan-map {
     display: grid;
-    grid-template-columns: repeat(15,minmax(0,1fr));
-    grid-template-rows: repeat(11,minmax(24px,auto));
+    grid-template-columns: repeat(13,minmax(0,1fr));
+    grid-template-rows: repeat(14,minmax(24px,auto));
     gap: 2px;
 }
 .map-region { display: grid; gap: 2px; }
-.prefecture { min-width: 0; padding: 4px 1px; border: 1px solid #afc5c5; border-radius: 3px; background: var(--region-color,white); color: #203d46; font: 600 clamp(11px,.9vw,14px)/1.45 var(--sans); overflow-wrap: anywhere; }
+.prefecture { min-width: 0; padding: 4px 1px; border: 1px solid #afc5c5; border-radius: 3px; background: var(--region-color,white); color: #203d46; font: 600 clamp(8px,.7vw,11px)/1.45 var(--sans); overflow-wrap: anywhere; }
 .prefecture:hover, .prefecture.is-selected { background: var(--indigo); color: white; }
-.hokkaido { grid-area: 1 / 13 / 3 / 16; --region-color: #c4dcd9; }
-.tohoku { grid-area: 3 / 13 / 6 / 16; grid-template-columns: repeat(2,1fr); }
-.kanto { grid-area: 6 / 13 / 10 / 16; grid-template-columns: repeat(2,1fr); --region-color: #cddfe6; }
-.chubu { grid-area: 5 / 10 / 10 / 13; grid-template-columns: repeat(2,1fr); }
-.kinki { grid-area: 6 / 7 / 10 / 10; grid-template-columns: repeat(2,1fr); --region-color: #c4dcd9; }
-.chugoku { grid-area: 6 / 4 / 9 / 7; grid-template-columns: repeat(2,1fr); }
-.shikoku { grid-area: 9 / 4 / 12 / 7; grid-template-columns: repeat(2,1fr); --region-color: #d9dfc9; }
-.kyushu { grid-area: 6 / 1 / 10 / 4; grid-template-columns: repeat(2,1fr); --region-color: #cddfe6; }
-.okinawa { grid-area: 11 / 1 / 12 / 4; }
+.hokkaido { grid-area: 1 / 12 / 3 / 14; --region-color: #e5bfdf; }
+.tohoku {
+    grid-area: 3 / 12 / 7 / 14; grid-template-columns: repeat(2,1fr); --region-color: #a8cce4;
+
+    & > button:nth-child(1),
+    & > button:nth-child(6){
+        grid-column: span 2;
+    }
+}
+.kanto {
+    grid-area: 7 / 12 / 11 / 14; grid-template-columns: repeat(2,1fr); --region-color: #f4c18d;
+    & > button:nth-child(6) {
+        grid-row: span 2;
+    }
+}
+.chubu {
+    grid-area: 6 / 9 / 11 / 12; grid-template-columns: repeat(3,1fr); grid-template-rows: repeat(4,1fr); --region-color: #a8dcc7;
+    & > button:nth-child(5),
+    & > button:nth-child(6){
+        grid-row: span 2;
+    }
+    & > button:nth-child(7){
+        grid-column: 2/3;
+    }
+    & > button:nth-child(8){
+        grid-column: 3/4;
+    }
+    & > button:nth-child(9){
+        grid-column: 3/4;
+        grid-row: 5/6;
+    }
+}
+.kinki {
+    grid-area: 8 / 7 / 11 / 10; grid-template-columns: repeat(3,1fr); --region-color: #c9c39b;
+}
+.chugoku {
+    grid-area: 8 / 4 / 10 / 7; grid-template-columns: repeat(3,1fr); grid-template-rows: repeat(2,1fr); --region-color: #f3a0a4;
+    & > button:nth-child(1) {
+        grid-row : span 2;
+    }
+}
+.shikoku { grid-area: 11 / 4 / 13 / 6; grid-template-columns: repeat(2,1fr); --region-color: #f2e47b; }
+.kyushu {
+    grid-area: 8 / 1 / 11 / 4; grid-template-columns: repeat(3,1fr); grid-template-rows: repeat(3,1fr); --region-color: #b7b0dc;
+    & > button:nth-child(7) {
+        grid-column: span 2;
+    }
+    & > button:nth-child(6) {
+        grid-row: span 2;
+    }
+}
+.okinawa { grid-area: 14 / 1 / 15 / 2; --region-color: #b7b0dc;}
 @media (max-width: 740px) {
     .japan-map { grid-template-columns: repeat(2,minmax(0,1fr)); grid-template-rows: auto; gap: 8px; }
     .japan-map .map-region { grid-area: auto; align-content: start; }

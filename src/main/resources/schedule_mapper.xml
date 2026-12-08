@@ -73,7 +73,7 @@
         and S_p_s_no = s_no
         and S_P_SPOT_NO = SPOT_NO
         and r_no = T_R_NO
-        <if test="id != null and id != ''">
+        <if test="(keyword == null and keyword == '') and id != null and id != ''">
             AND t_u_id != #{id}
         </if>
         <if test="r_no != null and r_no != ''">

@@ -38,8 +38,8 @@
 
                 <div class="map-region tohoku" aria-label="도호쿠">
                     <button class="prefecture" data-id="2">아오모리</button>
-                    <button class="prefecture" data-id="5">아키타</button>
                     <button class="prefecture" data-id="3">이와테</button>
+                    <button class="prefecture" data-id="5">아키타</button>
                     <button class="prefecture" data-id="6">야마가타</button>
                     <button class="prefecture" data-id="4">미야기</button>
                     <button class="prefecture" data-id="7">후쿠시마</button>
@@ -56,8 +56,8 @@
                 </div>
 
                 <div class="map-region chubu" aria-label="주부">
-                    <button class="prefecture" data-id="17">이시카와</button>
                     <button class="prefecture" data-id="16">도야마</button>
+                    <button class="prefecture" data-id="17">이시카와</button>
                     <button class="prefecture" data-id="15">니가타</button>
                     <button class="prefecture" data-id="18">후쿠이</button>
                     <button class="prefecture" data-id="21">기후</button>
@@ -87,18 +87,18 @@
 
                 <div class="map-region shikoku" aria-label="시코쿠">
                     <button class="prefecture" data-id="38">에히메</button>
-                    <button class="prefecture" data-id="39">고치</button>
                     <button class="prefecture" data-id="37">가가와</button>
+                    <button class="prefecture" data-id="39">고치</button>
                     <button class="prefecture" data-id="36">도쿠시마</button>
                 </div>
 
                 <div class="map-region kyushu" aria-label="규슈">
+                    <button class="prefecture" data-id="42">나가사키</button>
                     <button class="prefecture" data-id="41">사가</button>
                     <button class="prefecture" data-id="40">후쿠오카</button>
-                    <button class="prefecture" data-id="44">오이타</button>
-                    <button class="prefecture" data-id="42">나가사키</button>
                     <button class="prefecture" data-id="43">구마모토</button>
                     <button class="prefecture" data-id="45">미야자키</button>
+                    <button class="prefecture" data-id="44">오이타</button>
                     <button class="prefecture" data-id="46">가고시마</button>
                 </div>
 

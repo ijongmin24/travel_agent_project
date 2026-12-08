@@ -20,8 +20,12 @@
 <!--        ORDER BY b_view+b_like DESC, b_created_date DESC-->
         ORDER BY NVL(b_like, 0) DESC, b_created_date DESC
         )
+<<<<<<< HEAD
 <!--        where rownum &lt;=10-->
         where rownum &lt;=5
+=======
+        where rownum &lt;= 5
+>>>>>>> e6d8dae504c7c9e52b6cb0b0179cb41bd8239649
         <!--    수정할것 : 조회수 + 좋아요가 많은 게시물    -->
     </select>
     <!--  관광지 특산품 페이지  -->
@@ -56,6 +60,16 @@
         select *
         from event
         where e_sa_no = #{sa_no}
+    </select>
+
+    <!-- 랜덤 지역 특산품 3개 -->
+    <select id="getProduct3" resultType="com.ta.travel_agent.info.InfoProductDTO">
+        select *
+        from (
+            select *
+            from product
+        )
+        where rownum &lt;= 3
     </select>
 
 </mapper>

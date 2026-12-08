@@ -10,7 +10,7 @@ body.travel-app {
     word-break: keep-all;
     overflow-wrap: anywhere;
 }
-button, input, select, textarea { font: inherit; }
+/*button, input, select, textarea { font: inherit; }*/
 button, [onclick] { cursor: pointer; }
 a { color: var(--indigo); text-underline-offset: .2em; }
 ::selection { background: #cadfdf; color: var(--ink); }
@@ -37,7 +37,9 @@ a { color: var(--indigo); text-underline-offset: .2em; }
 .masthead button:hover, .schedule-item:hover h3 { text-decoration: underline; text-underline-offset: .3em; }
 .travel-app > .travel-content {
     width: min(calc(100% - var(--gutter) * 2), var(--measure));
-    margin: clamp(24px, 4vw, 56px) auto 80px;
+    margin: clamp(24px, 4vw, 56px) auto clamp(32px, 5vw, 64px);
+
+    min-height: calc(100vh - 277px - 79px);
 }
 .travel-app :where(h1,h2,h3,h4) { text-wrap: balance; }
 .travel-content > h1, .travel-home h1, .travel-home h2 {
@@ -111,5 +113,12 @@ a { color: var(--indigo); text-underline-offset: .2em; }
 }
 .schedule-item:has(.schedule-img img[src="/upload/schedule/"]) h3 { font-family: var(--display); }
 .travel-home .recommend-slider h1 { font: 600 clamp(20px,2.4vw,34px)/1.35 var(--display); }
+
+.info-mini-board { min-width: 0; padding: 0 0 8px; }
+.info-mini-board #infoBoard-title { margin: 0 0 18px; padding-bottom: 18px; border-bottom: 1px solid var(--rule); font: 600 clamp(26px,3vw,40px)/1.25 var(--display); }
+.info-mini-boards { display: grid; gap: 4px; padding: 14px 0; border-top: 1px solid var(--rule); color: var(--muted); font-size: 14px; line-height: 1.55; cursor: pointer; transition: color .18s ease, padding-left .18s ease; }
+.info-mini-boards:hover { padding-left: 8px; color: var(--indigo); }
+.site-footer { width: 100%; }
+.site-footer > .footer { margin-top: 0; }
 
 .schedule-item:has(.schedule-img img[src="/upload/schedule/"]) { justify-content: center; }

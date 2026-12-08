@@ -27,12 +27,16 @@
 
 /* 게시글 제목 */
 .wrap > div:first-child {
+    display: flex;
     font-size: 25px;
     font-weight: 700;
     color: #222;
     padding-bottom: 20px;
     margin-bottom: 18px;
     border-bottom: 1px solid #e9edf2;
+    &>div{
+        flex-grow: 1;
+    }
 }
 
 /* 주제 및 지역 */
@@ -533,3 +537,24 @@
 .wrap > div:first-child { font: 600 clamp(28px,4vw,44px)/1.35 var(--display); color: var(--ink); }
 .wrap .board_content { line-height: 1.85; }
 .comment_item, .reply_item { overflow-wrap: anywhere; }
+
+.travel-content .wrap > div:first-child { display: flex; align-items: flex-start; justify-content: space-between; gap: 18px; }
+.travel-content .wrap > div:first-child button { float: none; flex: 0 0 auto; min-height: 34px; margin: 0 0 0 6px; padding: 6px 12px; border: 1px solid var(--rule); border-radius: 3px; background: white; color: var(--indigo); font-size: 13px; font-weight: 700; cursor: pointer; transition: background-color .18s ease, color .18s ease, border-color .18s ease; }
+.travel-content .wrap > div:first-child button:hover { border-color: var(--indigo); background: var(--indigo); color: white; }
+.reply-edit-btn { display: flex; justify-content: flex-end; gap: 6px; margin-top: 10px; }
+.reply-edit-btn button, .comment_info .replyBtn { min-height: 30px; padding: 5px 10px; border: 1px solid var(--rule); border-radius: 3px; background: white; color: var(--muted); font-size: 12px; line-height: 1.2; cursor: pointer; transition: background-color .18s ease, border-color .18s ease, color .18s ease; }
+.reply-edit-btn button:hover, .comment_info .replyBtn:hover { border-color: var(--indigo); background: var(--mist); color: var(--indigo); }
+.reply-edit-btn .editSubmitBtn, .reply-edit-btn .replySubmitBtn { border-color: var(--indigo); background: var(--indigo); color: white; }
+.reply-edit-btn .editSubmitBtn:hover, .reply-edit-btn .replySubmitBtn:hover { background: var(--ink); color: white; }
+.comment_info .replyBtn { margin-left: 4px; }
+
+.travel-app > .travel-content {
+    width: auto;
+    margin: auto;
+}
+
+@media (max-width: 600px) {
+    .travel-content .wrap > div:first-child { flex-wrap: wrap; }
+    .travel-content .wrap > div:first-child button { margin-left: 0; }
+    .travel-content .wrap > div:first-child button:first-of-type { margin-left: auto; }
+}

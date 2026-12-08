@@ -29,7 +29,11 @@
 <c:forEach items="${viewSA}" var="sa">
 
     <%-- 클릭할 소도시명 --%>
+<<<<<<< HEAD
     <div class="sa_names">
+=======
+    <div class="sa_names" data-jp-name="${sa.sa_jp_name}">
+>>>>>>> e6d8dae504c7c9e52b6cb0b0179cb41bd8239649
             ${sa.sa_name}
     </div>
 
@@ -38,7 +42,7 @@
 
         <c:forEach items="${sa.products}" var="p">
 
-            <div>
+            <article class="product-card">
 
                     <%-- 제품 사진 --%>
                 <div class="product-info-img">
@@ -55,7 +59,7 @@
                     <div>${p.p_info}</div>
                 </div>
 
-            </div>
+            </article>
 
         </c:forEach>
 
