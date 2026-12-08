@@ -12,6 +12,8 @@ public class InfoC extends HttpServlet {
 
     public void doGet(HttpServletRequest request, HttpServletResponse response) throws IOException, ServletException {
         InfoDAO.viewHotBoard(request);
+        InfoDAO.getProduct3(request);
+        InfoDAO.getRandomSA(request);
 
         request.setAttribute("content", "jsp/info/info_main.jsp");
         request.getRequestDispatcher("/index.jsp").forward(request,response);

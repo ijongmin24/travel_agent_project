@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>dokoe 일본 여행</title>
     <link rel="stylesheet" href="/css/index.css">
+    <link rel="stylesheet" href="/css/footer.css">
 
 </head>
 <body class="travel-app">
@@ -33,7 +34,7 @@
     <jsp:include page="${content}"></jsp:include>
 </div>
 
-<div class="footer">
+<div class="site-footer">
     <jsp:include page="/jsp/footer.jsp"/>
 </div>
 
