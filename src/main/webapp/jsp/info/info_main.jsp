@@ -1,4 +1,5 @@
 <%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
+<%@ taglib prefix="fmt" uri="http://java.sun.com/jsp/jstl/fmt" %>
 <%@ page contentType="text/html;charset=UTF-8" language="java" %>
 <html>
 <head>
@@ -73,7 +74,7 @@
         <c:forEach items="${boards}" var="b">
             <div class="info-mini-boards">
             제목: ${b.b_title}
-            날짜: ${b.b_created_date}
+            날짜: <fmt:formatDate value="${b.b_created_date}" pattern="yyyy-MM-dd"/>
             유저: ${b.u_name}
             </div>
         </c:forEach>
