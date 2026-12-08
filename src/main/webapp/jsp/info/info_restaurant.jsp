@@ -24,7 +24,7 @@
 </div>
 
 <%-- 가게 정보 --%>
-<div style="display: flex">
+<div class="restaurant-regions">
     <c:forEach items="${viewRes}" var="sa" varStatus="st">
         <div class="sa_names" data-jp-name="${sa.sa_jp_name}">${sa.sa_name}</div>
     </c:forEach>

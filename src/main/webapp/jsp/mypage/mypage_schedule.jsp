@@ -9,7 +9,7 @@
     <link rel="stylesheet" href="/css/content.css">
     <script src="/js/date_share.js"></script>
 <body>
-<div class="container">
+<div class="container itinerary-list">
     <h1 style="text-align: center">내가 만든 일정</h1>
     <div class="content">
         <div class="board" style="display: flex; gap: 20px;">
@@ -19,6 +19,7 @@
             <div>종료일</div>
             <div>만든 날짜</div>
             <div>수정한 날짜</div>
+            <div aria-hidden="true"></div>
         </div>
         <c:forEach items="${travels}" var="t">
             <div class="board" style="display: flex; gap: 20px;">

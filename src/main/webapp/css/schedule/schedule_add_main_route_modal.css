@@ -1,3 +1,5 @@
+@import url("../tokens.css");
+
 
 #route-modal {
     width: 420px;
@@ -118,3 +120,8 @@
     background: #4b78a8;
     color: white;
 }
+
+#route-modal { background: var(--surface, white); color: var(--ink); border-radius: 6px; }
+.route-modal-header h2 { font-family: var(--display); font-size: 26px; }
+.route-location { background: var(--mist); }
+.route-modal-footer .save-btn { background: var(--indigo); }
