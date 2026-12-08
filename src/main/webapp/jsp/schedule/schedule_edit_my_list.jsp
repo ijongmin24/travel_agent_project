@@ -19,6 +19,7 @@
             <div>종료일</div>
             <div>만든 날짜</div>
             <div>수정한 날짜</div>
+            <div aria-hidden="true"></div>
         </div>
         <c:forEach items="${travels}" var="t">
             <div class="board" style="display: flex; gap: 20px;">
