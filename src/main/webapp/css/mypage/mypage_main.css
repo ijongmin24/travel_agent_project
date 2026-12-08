@@ -1,3 +1,5 @@
+@import url("../tokens.css");
+
 
 .mypage-wrapper{
     background-color: #f5f7fb;
@@ -200,4 +202,18 @@
     padding: 15px;
     color: #999;
     font-size: 14px;
+}
+
+.mypage-wrapper { max-width: 960px; margin-inline: auto; background: transparent; }
+.mypage-wrapper .profile-container { padding: clamp(18px,4vw,42px); background: var(--indigo); color: white; border-radius: 3px; box-shadow: none; }
+.mypage-wrapper .profile-name { font: 600 clamp(24px,3vw,38px)/1.3 var(--display); overflow-wrap: anywhere; }
+.mypage-wrapper .profile-btn { padding: 8px 12px; border-radius: 3px; }
+.mypage-wrapper .menu-section { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0 24px; padding: 0; background: transparent; box-shadow: none; }
+.mypage-wrapper .menu-title { grid-column: 1 / -1; font: 600 30px/1.4 var(--display); margin: 16px 0; }
+.mypage-wrapper .menu-section .menu-subtitle { margin: 0; padding: 16px 4px; background: transparent; border-block-end: 1px solid var(--rule); border-radius: 0; }
+.mypage-wrapper .activity-item { padding-block: 16px; background: white; }
+.mypage-wrapper .activity-date, .mypage-wrapper .empty-message { color: var(--muted); }
+@media (max-width: 600px) {
+    .mypage-wrapper .menu-section { grid-template-columns: 1fr; }
+    .mypage-wrapper .profile-container { flex-wrap: wrap; gap: 10px; }
 }

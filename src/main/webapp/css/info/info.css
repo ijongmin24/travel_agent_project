@@ -1,329 +1,41 @@
-/*********
- 관광지메인
-**********/
+@import url("../tokens.css");
 
-/* 메인 상단 지도 + 버튼 4개 */
-.main-top {
-    display: flex;
-    margin: 0 auto;
-    margin-left: 195px;
+.main-top { display: grid; grid-template-columns: minmax(0,1.8fr) minmax(210px,1fr); gap: clamp(20px,4vw,60px); align-items: center; }
+.main-top .page { margin: 0; min-width: 0; }
+.main-right h1 { font: 600 clamp(30px,3vw,46px)/1.25 var(--display); margin: 0 0 24px; }
+.main-right button { width: 100%; background: transparent; color: var(--ink); min-height: 52px; padding: 12px 4px; text-align: left; border: 0; border-bottom: 1px solid var(--rule); }
+.main-right button:hover { color: var(--indigo); text-decoration: underline; }
+.single-item, .single-item2 { display: grid; grid-template-columns: auto minmax(0,1fr) auto; align-items: center; gap: 8px; margin: 36px auto; }
+.slider img { width: 100%; height: clamp(180px,30vw,395px); object-fit: cover; }
+.single-item button, .single-item2 button { border: 0; background: white; color: var(--ink); min-height: 44px; }
+.specialty-product-recommend h1, .recommend-board h1 { font: 600 clamp(24px,3vw,38px)/1.35 var(--display); }
+.recommend { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 16px; }
+.recommend img { width: 100%; aspect-ratio: 1.5; object-fit: cover; }
+.recommend-board { display: grid; grid-template-columns: 1.3fr 1fr; gap: clamp(20px,4vw,50px); margin-top: 40px; }
+.recommend-board > * { min-width: 0; }
+.info-mini-boards { padding: 15px 0; border-top: 1px solid var(--rule); }
+.ba_name, .sa_names { margin: 36px 0 16px; color: var(--ink); font: 600 clamp(28px,4vw,48px)/1.3 var(--display); }
+.sa_names { font-size: 28px; }
+.product-info, .area-info { display: flex; align-items: start; gap: clamp(16px,3vw,40px); margin-block: 20px; padding-block: 20px; border-top: 1px solid var(--rule); }
+.area-img, .product-info-img { flex: 0 0 34%; min-width: 0; }
+.area-img img, .product-info-img img, .ba_img img { width: 100%; display: block; aspect-ratio: 1.65; object-fit: cover; }
+.ba_img img { max-height: 520px; }
+.area-name { font: 600 25px/1.4 var(--display); }
+.product-Details, .area-description, .res-description, .ba_info { max-width: 68ch; line-height: 1.8; color: var(--muted); }
+.ba_info { margin: 24px auto; }
+.product-list { display: none; }
+.product-list.active { display: block; }
+@media (max-width: 740px) {
+    .main-top, .recommend-board { grid-template-columns: minmax(0,1fr); }
+    .recommend { gap: 8px; }
+    .area-info, .product-info { flex-direction: column; }
+    .area-img, .product-info-img { width: 100%; }
 }
-/* 상단 버튼 4개 */
-.main-right button {
-    margin-bottom: 50px;
-    margin-left: 10px;
-    background-color: #ffffff;  /* 배경색 */
-    color: #333333;             /* 글자색 */
-    border: 1px solid #cccccc;  /* 테두리 */
-    border-radius: 8px;         /* 모서리 둥글게 */
-    font-size: 20px;            /* 글자 크기 */
-    width: 100%;                 /* 메인버튼 길이 */
-    height: 60px;               /* 메인버튼 높이 */
-    margin-top: 20px;
-}
-/* 버튼 디자인 */
-.main-right button:hover {
-    background-color: #eda37a;
-    cursor: pointer;
-}
-/* 메인 top 오른쪽 전체 */
-.main-right {
-    margin-left: 30%;
-}
-/* 광고 슬라이더 */
-.single-item,
-.single-item2 {
-    width: 280px;
-    margin: 0 auto;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 20px;
-}
-/* 슬라이더 사진부분 넓이 */
-.slider {
-    width: 700px;
-}
-/* 메인 상단 슬라이더 위치조정 */
-.slick-slide img {
-    display: block;
-    margin-top: 100px;
-}
-/* 슬라이더 사진 */
-.slider img {
-    width: 100%;
-    height: 350px;
-    object-fit: cover;
-    display: block;
-}
-/* 슬라이더 < > 버튼 */
-.prev-btn,
-.next-btn,
-.prev-btn2,
-.next-btn2 {
-    background: none;
-    border: none;
-    font-size: 30px;
-    cursor: pointer;
-    margin-top: 70px;
-}
-/* 특산품 추천 */
-.recommend {
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
-    background-color: bisque;
-    padding-top: 15px;
-}
-/* 식당추천 + 미니게시판 */
-.recommend-board {
-    display: flex;
-    justify-content: space-around;
-    align-items: unset;
-    background-color: #b2c7ee;
-    border-radius: 200px;
-    margin-top: 20px;
-}
-/* 특산품 추천 사진 */
-.recommend img {
-    display: block;
-    margin: 0 auto;
-    width: 100%;
-}
-/* 특산품 추천 글자 */
-.recommend span {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
-/* 식당추천 슬라이더 조정 */
-.slider.restaurant-slider {
-    width: 100%;
-}
-/* h1 글자 조정 */
-.recommend-board h1 {
-    margin-top: 20px;
-    margin-bottom: 20px;
-}
-/* 하단 슬라이더 위치조정 (여백) */
-#resH1 {
-    margin-bottom: -75px;
-}
-/* 요즘 많이 찾는 지역 특산품은 뭘까? */
-.specialty-product-recommend h1 {
-    border: 0px solid;
-    border-radius: 20px;
-    background-color: #EDA37AFF;
-    text-align: center;
-    color: #ffffff;
-}
-/* 미니게시판 디자인 */
-.info-mini-board {
-    background-color: white;
-    border-radius: 10px;
-    margin-bottom: 10px;
-    margin-top: 10px;
-}
-/* 미니게시판 타이틀 디자인 */
-#infoBoard-title {
-    background-color: #f0bc9f;
-    height: 60px;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    display: flex;
-    margin-top: 0;
-}
-/* 미니게시판 게시물 디자인 */
-.info-mini-boards {
-    border: 1px solid #8a8a8a;
-    border-radius: 10px;
-    height: 50px;
-    text-align: center;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin-left: 10px;
-    margin-right: 10px;
-    margin-bottom: 5px;
-}
-
-/***********
- 특산품 페이지
-************/
-
-/* 대도시명 */
-.ba_name {
-    background-color: #EDA37AFF;
-    color: #fff;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-size: 30px;
-    border: 0 solid #0c3cdd;
-    border-radius: 10px;
-    width: 50%;
-    height: 50px;
-    text-align: center;
-    padding: 10px;
-    margin: 70px auto 50px;
-}
-/* 소도시명 */
-.sa_names {
-    display: block;
-    font-size: 28px;
-    border: 1px solid #0c3cdd;
-    border-radius: 10px;
-    width: 150px;
-    text-align: center;
-    padding: 10px;
-    margin-bottom: 30px;
-    margin-top: 30px;
-}
-/* 제품 하나의 영역 */
-.product-info {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    width: 100%;
-    box-sizing: border-box;
-    padding: 0 20px;
-}
-/* 특산품 사진 박스 */
-.product-info-img {
-    border-radius: 10px;
-    width: 100%;
-    height: 400px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    box-sizing: border-box;
-}
-/* 특산품 사진 설정 */
-.product-info-img img {
-    width: 100%;
-    height: 100%;
-    border-radius: 10px;
-}
-/* 특산품 상세정보 박스 */
-.product-Details {
-    border: 0 solid;
-    background-color: #758abe;
-    border-radius: 10px;
-    width: 100%;
-    min-height: 150px;
-    padding: 15px;
-    line-height: 1.5;
-    box-sizing: border-box;
-    text-align: center;
-    letter-spacing: 2px;
-    line-height: 50px;
-}
-
-/***********
- 소도시 페이지
-************/
-
-/* 지역 정보 전체 박스 */
-.area-info {
-    display: flex;
-    align-items: center;
-    gap: 30px;
-    width: 80%;
-    min-height: 200px;
-    margin: 0 auto 30px auto;
-    padding: 20px;
-    border: 1px solid #ddd;
-    border-radius: 10px;
-    box-sizing: border-box;
-}
-/* 지역 사진 큰 틀 */
-.area-img {
-    width: 250px;
-    height: 160px;
-    flex-shrink: 0;
-}
-/* 지역 사진 */
-.area-img img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
-/* 지역 이름 + 설명 영역 */
-.area-details {
-    flex: 1;
-    height: 160px;
-    display: flex;
-    flex-direction: column;
-}
-/* 지역 이름 */
-.area-name {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    border: 0 solid;
-    background-color: #758abe;
-    border-radius: 10px;
-    color: #f6f6f8;
-    height: 25px;
-    font-size: 20px;
-    font-weight: bold;
-    text-align: center;
-}
-/* 지역 설명 */
-.area-description {
-    font-size: 16px;
-    line-height: 1.7;
-    color: #555;
-    margin-top: 10px;
-}
-
-/***********
- 가게 페이지
-************/
-
-/* 가게 상세설명 */
-.res-description {
-    padding: 10px;
-    line-height: 2;
-    margin-top: 2px;
-}
-
-/*************
- 관광지 BA 페이지
-**************/
-
-/* 대표 사진 설정 */
-.ba_img img{
-    width: 80%;
-    height: 800px;
-    display: block;
-    margin: 0 auto;
-}
-/* BA 설명란 */
-.ba_info {
-    border-radius: 10px;
-    border: 1px solid;
-    text-align: center;
-    letter-spacing: 2.5px;
-    line-height: 30px;
-    width: 80%;
-    height: 100px;
-    display: flex;
-    margin: 0 auto;
-    justify-content: center;
-    align-items: center;
-}
-
-/*************
- 이벤트/축제 페이지
-**************/
-/* 기본적으로 제품 목록 숨기기 */
-.product-list {
-    display: none;
-}
-
-/* active 클래스가 붙으면 보이기 */
-.product-list.active {
-    display: block;
-}
+.restaurant-regions { display: flex; flex-wrap: wrap; gap: 8px; }
+.restaurant-regions .sa_names { margin: 0; font: 600 16px/1.5 var(--sans); padding: 8px 14px; background: white; border: 1px solid var(--rule); cursor: pointer; }
+.restaurant-wrap { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,260px),1fr)); gap: 18px; margin-top: 24px; }
+.restaurant-wrap > div { padding: 18px; background: white; }
+.restaurant-wrap img { display: block; max-width: 100%; margin-bottom: 12px; }
+.area-info .area-eng-name { flex: 0 1 34%; min-width: 0; }
+.area-info .area-eng-name img { display: block; width: 100%; }
+.travel-content > img { max-width: 100%; height: auto; }

@@ -1,3 +1,5 @@
+@import url("tokens.css");
+
 
 /* ★ 추가: 전체 작성 화면 */
 .board-write-page {
@@ -334,3 +336,9 @@
     font-size: 20px;
     cursor: pointer;
 }
+
+.board-write-page { background: var(--paper); padding: 0; }
+.board-write-container { padding: clamp(20px,4vw,56px); border-radius: 4px; box-shadow: none; }
+.write-header h1, .write-header h2 { font-family: var(--display); font-size: clamp(30px,4vw,44px); }
+.write-guide { background: var(--mist); color: var(--ink); }
+.write-buttons .submit-btn { background: var(--indigo); }

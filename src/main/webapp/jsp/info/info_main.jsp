@@ -54,7 +54,7 @@
 <div class="recommend-board">
     <%-- 식당 추천 --%>
     <div>
-        <h1 id="resH1">유행하는 요즘 맛집 🍚</h1>
+        <h1 id="resH1">요즘 찾는 맛집</h1>
         <div class="single-item2">
             <button class="prev-btn2">❮</button>
 
@@ -69,7 +69,7 @@
     </div>
     <%-- 게시판 --%>
     <div class="info-mini-board">
-        <h1 id="infoBoard-title">현재 <span style="font-size:35px; color:red;">HOT</span>한 커뮤니케이션 💬</h1>
+        <h1 id="infoBoard-title">여행자들의 인기 글</h1>
         <c:forEach items="${boards}" var="b">
             <div class="info-mini-boards">
             제목: ${b.b_title}

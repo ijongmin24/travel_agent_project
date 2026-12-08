@@ -1,0 +1,13 @@
+:root {
+    --paper: #f5f7f6;
+    --surface: #fff;
+    --ink: #172d36;
+    --muted: #53676c;
+    --indigo: #214e69;
+    --rule: #ccd7d6;
+    --mist: #e4ecea;
+    --display: "Batang", "Yu Mincho", "Noto Serif CJK KR", serif;
+    --sans: "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+    --gutter: clamp(20px, 4vw, 64px);
+    --measure: 1200px;
+}

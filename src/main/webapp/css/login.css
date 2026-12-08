@@ -1,73 +1,16 @@
+@import url("tokens.css");
 
-.login-container {
-    margin: 0;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    background-color: #f5f6fa;
-    font-family: Arial, sans-serif;
-
-    form {
-        width: 360px;
-        padding: 40px 32px;
-        display: flex;
-        flex-direction: column;
-        gap: 12px;
-        background-color: #fff;
-        border-radius: 12px;
-        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
-    }
-
-    h1 {
-        margin: 0 0 12px;
-        text-align: center;
-        font-size: 26px;
-        color: #222;
-    }
-
-    label {
-        font-size: 14px;
-        font-weight: 600;
-        color: #444;
-    }
-
-    input {
-        height: 44px;
-        padding: 0 12px;
-        margin-bottom: 8px;
-        border: 1px solid #ddd;
-        border-radius: 6px;
-        font-size: 15px;
-        outline: none;
-        transition: border-color 0.2s;
-    }
-
-    input:focus {
-        border-color: #4778e6;
-    }
-
-    button {
-        height: 46px;
-        margin-top: 8px;
-        border: none;
-        border-radius: 6px;
-        background-color: #4778e6;
-        color: white;
-        font-size: 15px;
-        font-weight: 600;
-        cursor: pointer;
-        transition: background-color 0.2s;
-    }
-
-    button:hover {
-        background-color: #3565d0;
-    }
-
-
-    .error-msg {
-        color : red;
-    }
-
+.login-container { display: grid; grid-template-columns: minmax(200px,.85fr) minmax(0,1.15fr); max-width: 880px; margin: 0 auto; background: white; }
+.login-container::before { content: ""; grid-area: 1 / 1 / 3 / 2; background: var(--mist) url("/img/info/slider-event/yakusima.jpeg") center / cover; }
+.login-container h1, .login-container form { grid-column: 2; margin: 0; padding-inline: clamp(24px, 4vw, 60px); }
+.login-container h1 { padding-top: 40px; font: 600 clamp(30px, 4vw, 48px)/1.3 var(--display); }
+.login-container form { display: grid; padding-block: 24px 44px; }
+.login-container label { font-size: 14px; font-weight: 600; margin-bottom: 5px; }
+.login-container input { min-width: 0; width: 100%; min-height: 44px; border: 1px solid var(--rule); border-radius: 3px; padding: 8px 12px; margin-bottom: 16px; }
+.login-container button { border: 0; padding: 12px; background: var(--indigo); color: white; font-weight: 700; }
+.login-container .error-msg { color: #9b302b; }
+@media (max-width: 650px) {
+    .login-container { display: flex; flex-direction: column; }
+    .login-container::before { min-height: 120px; background-position: center 46%; }
+    .login-container h1 { padding-top: 22px; }
 }
-
