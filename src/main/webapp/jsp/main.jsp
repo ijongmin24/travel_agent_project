@@ -22,9 +22,9 @@
             <div><figure><img src="/img/info/slider-event/matsuyama.jpeg" alt="마쓰야마 여행 풍경"><figcaption>마쓰야마<span lang="ja">松山</span></figcaption></figure></div>
             <div><figure><img src="/img/info/slider-event/nagasaki.jpeg" alt="나가사키 여행 풍경"><figcaption>나가사키<span lang="ja">長崎</span></figcaption></figure></div>
             <div><figure><img src="/img/info/slider-event/yakusima.jpeg" alt="야쿠시마 여행 풍경"><figcaption>야쿠시마<span lang="ja">屋久島</span></figcaption></figure></div>
-            <div><figure><img src="/img/info/slider-event/hachioji.png" alt="하치오지 여행 풍경"><figcaption>하치오지<span lang="ja">八王子</span></figcaption></figure></div>
-            <div><figure><img src="/img/info/slider-event/otaru.png" alt="오타루 여행 풍경"><figcaption>오타루<span lang="ja">小樽</span></figcaption></figure></div>
-            <div><figure><img src="/img/info/slider-event/kanazawa.png" alt="카나자와 여행 풍경"><figcaption>카나자와<span lang="ja">金沢</span></figcaption></figure></div>
+<%--            <div><figure><img src="/img/info/slider-event/hachioji.png" alt="하치오지 여행 풍경"><figcaption>하치오지<span lang="ja">八王子</span></figcaption></figure></div>--%>
+<%--            <div><figure><img src="/img/info/slider-event/otaru.png" alt="오타루 여행 풍경"><figcaption>오타루<span lang="ja">小樽</span></figcaption></figure></div>--%>
+<%--            <div><figure><img src="/img/info/slider-event/kanazawa.png" alt="카나자와 여행 풍경"><figcaption>카나자와<span lang="ja">金沢</span></figcaption></figure></div>--%>
         </div>
         <button type="button" class="custom-next" id="slide1-next" aria-label="다음 슬라이드">❯</button>
     </div>

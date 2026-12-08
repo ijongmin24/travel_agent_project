@@ -66,9 +66,11 @@
         <h1 id="infoBoard-title">여행자들의 인기 글</h1>
         <c:forEach items="${boards}" var="b">
             <div class="info-mini-boards" onclick="location.href='/board/detail?b_no='+${b.b_no}">
-            제목: ${b.b_title}
-            날짜: ${b.b_created_date}
-            유저: ${b.u_name}
+                <span class="mini-board-title">${b.b_title}</span>
+                <span class="mini-board-meta">
+                    <time><span class="mini-board-label">날짜</span>${b.b_created_date}</time>
+                    <span class="mini-board-author"><span class="mini-board-label">유저</span>${b.u_name}</span>
+                </span>
             </div>
         </c:forEach>
     </div>

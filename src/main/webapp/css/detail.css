@@ -548,6 +548,11 @@
 .reply-edit-btn .editSubmitBtn:hover, .reply-edit-btn .replySubmitBtn:hover { background: var(--ink); color: white; }
 .comment_info .replyBtn { margin-left: 4px; }
 
+.travel-app > .travel-content {
+    width: auto;
+    margin: auto;
+}
+
 @media (max-width: 600px) {
     .travel-content .wrap > div:first-child { flex-wrap: wrap; }
     .travel-content .wrap > div:first-child button { margin-left: 0; }

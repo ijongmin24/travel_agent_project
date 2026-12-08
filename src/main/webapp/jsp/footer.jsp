@@ -1,11 +1,5 @@
 
 <%@ page contentType="text/html;charset=UTF-8" language="java" %>
-<html>
-<head>
-    <title>Title</title>
-    <link rel="stylesheet" href="/css/footer.css">
-</head>
-<body>
 <footer class="footer">
     <div class="footer-inner">
 
@@ -47,6 +41,3 @@
         <p>Travel Japan with dokoe.</p>
     </div>
 </footer>
-
-</body>
-</html>
