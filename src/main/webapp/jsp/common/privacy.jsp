@@ -142,7 +142,7 @@
         <div class="privacy-contact">
             <p><strong>서비스명</strong> : dokoe</p>
             <p><strong>담당자</strong> : 서비스 운영자</p>
-            <p><strong>문의처</strong> : [실제 운영자 이메일 기재]</p>
+            <p><strong>문의처</strong> : dokoe@gmail.com</p>
         </div>
     </section>
 
