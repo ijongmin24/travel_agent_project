@@ -14,7 +14,8 @@
 <div class="container">
     <c:forEach items="${boards}" var="b">
     <div class="wrap">
-        <div>${b.b_title}
+        <div>
+            <div>${b.b_title}</div>
             <c:if test="${sessionScope.loginUser.u_id eq b.b_u_id}">
                 <button type="button"
                         onclick="location.href='/board/edit?b_no=${b.b_no}'">

@@ -33,7 +33,7 @@
     <jsp:include page="${content}"></jsp:include>
 </div>
 
-<div class="footer">
+<div class="site-footer">
     <jsp:include page="/jsp/footer.jsp"/>
 </div>
 

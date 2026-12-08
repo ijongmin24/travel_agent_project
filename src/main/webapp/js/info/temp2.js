@@ -14,12 +14,12 @@ const resWrap = document.querySelector(".restaurant-wrap");
 function renderRes(data) {
     let content = "";
     data.forEach((e) => {
-        content += `<div><img src="${e.logo_image}">
-           ${e.name}
-           ${e.address}
-           ${e.budget.name}
-           ${e.access}
-    </div>`
+        content += `<div>
+            <img src="${e.logo_image}">
+            <div class="restaurant-name">${e.name}</div>
+           <div class="restaurant-address">${e.address}</div>
+           <div class="restaurant-access">${e.access}</div>
+        </div>`
     })
     resWrap.innerHTML = content;
 
