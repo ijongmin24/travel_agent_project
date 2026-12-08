@@ -1,4 +1,5 @@
 <%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
+<%@ taglib prefix="fmt" uri="http://java.sun.com/jsp/jstl/fmt" %>
 <%@ page contentType="text/html;charset=UTF-8" language="java" %>
 <html>
 <head>
@@ -68,7 +69,7 @@
             <div class="info-mini-boards" onclick="location.href='/board/detail?b_no='+${b.b_no}">
                 <span class="mini-board-title">${b.b_title}</span>
                 <span class="mini-board-meta">
-                    <time><span class="mini-board-label">날짜</span>${b.b_created_date}</time>
+                    <time><span class="mini-board-label">날짜</span><fmt:formatDate value="${b.b_created_date}" pattern="yyyy-MM-dd"/></time>
                     <span class="mini-board-author"><span class="mini-board-label">유저</span>${b.u_name}</span>
                 </span>
             </div>
