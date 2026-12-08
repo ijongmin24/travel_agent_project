@@ -116,7 +116,7 @@ a { color: var(--indigo); text-underline-offset: .2em; }
 .info-mini-board #infoBoard-title { margin: 0 0 18px; padding-bottom: 18px; border-bottom: 1px solid var(--rule); font: 600 clamp(26px,3vw,40px)/1.25 var(--display); }
 .info-mini-boards { display: grid; gap: 4px; padding: 14px 0; border-top: 1px solid var(--rule); color: var(--muted); font-size: 14px; line-height: 1.55; cursor: pointer; transition: color .18s ease, padding-left .18s ease; }
 .info-mini-boards:hover { padding-left: 8px; color: var(--indigo); }
-.site-footer { width: 100%; }
+.site-footer { width: 100vw; max-width: 100vw; margin-left: calc(50% - 50vw); }
 .site-footer > .footer { margin-top: 0; }
 
 .schedule-item:has(.schedule-img img[src="/upload/schedule/"]) { justify-content: center; }
