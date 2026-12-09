@@ -1,9 +1,21 @@
+const temp = {
+    254 : 3,
+    257 : 6,
+    259 : 8,
+    1 : 0,
+    2 : 1,
+    73 : 2,
+    77 : 6,
+    78 : 7,
+    43 : 4,
+    44 : 5
+}
 
-function translateRes(arr, r_no, idx){
+function translateRes(arr, r_no, sa_no){
 
     let tl_data = null;
     if(tl_all_data[r_no] !== undefined){
-        tl_data = tl_all_data[r_no][idx];
+        tl_data = tl_all_data[r_no][temp[sa_no]];
     }
 
     if( tl_data !== null ){
@@ -20,35 +32,20 @@ function translateRes(arr, r_no, idx){
     return arr;
 }
 
-let prevData = null;
-let prevR_no;
-let faultIdx = 0;
-
 document.querySelectorAll(".sa_names").forEach((element) => {
     const sName = element.dataset.jpName;
     const sa_ba_no = element.dataset.sa_ba_no;
-    const idx = Number(element.dataset.idx);
+    const sa_no = element.dataset.sa_no;
     fetch(`/api/restaurant?address=${sName}`).then(res => res.json()).then((data) => {
         // console.log(data.results.shop)
-        let arr = translateRes(data.results.shop, sa_ba_no, idx);
-        if( arr.length !== 0 ){
-            prevData = arr;
-            prevR_no = sa_ba_no;
-        }
-        renderRes(element, arr, sa_ba_no, faultIdx);
+        let arr = translateRes(data.results.shop, sa_ba_no, sa_no);
+        renderRes(element, arr, sa_ba_no);
     })
 })
 
-function renderRes(element, data, r_no, idx) {
-    if(data.length === 0 && prevData !== null){
-        faultIdx++;
-        renderRes(element, prevData, prevR_no, faultIdx);
-        return;
-    }
-    faultIdx = 0;
-
+function renderRes(element, data, r_no) {
     let content = "";
-    let e = data[idx];
+    let e = data[Math.floor(Math.random() * data.length)];
     content += `<div onclick="location.href='/info/restaurant?r_no=${r_no}'">
         <img src="${e.logo_image}">
        ${e.name}
