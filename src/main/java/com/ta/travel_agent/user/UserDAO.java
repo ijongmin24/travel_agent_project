@@ -98,6 +98,14 @@ public class UserDAO {
             String userPhone = req.getParameter("phone");
             String userEmail = req.getParameter("mail");
 
+            // 아이디 누락 확인
+            if (userId == null || userId.trim().isEmpty()) {
+                req.setAttribute("error", "아이디를 입력해주세요.");
+                req.setAttribute("content", "/jsp/user/register.jsp");
+                req.getRequestDispatcher("/index.jsp").forward(req, res);
+                return;
+            }
+
             // 아이디 중복 확인
             int count = ss.selectOne("users.checkUserId", userId);
 
