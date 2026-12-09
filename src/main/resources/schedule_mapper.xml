@@ -358,8 +358,6 @@
         where rownum &lt;=6
     </select>
 
-
-
     <select id="searchKeywordSchedule" resultType="com.ta.travel_agent.schedule.TravelDTO">
         select distinct t_no, R_NAME, t_title, t_img
         from TRAVEL, Schedule, schedule_place, spot, region
