@@ -27,17 +27,14 @@
     <div class="slider eventslider">
         <div>
             <figure><img src="/img/info/slider-event/hachioji.png" alt="하치오지 여행 풍경">
-                <figcaption>하치오지<span lang="ja">八王子</span></figcaption>
             </figure>
         </div>
         <div>
             <figure><img src="/img/info/slider-event/otaru.png" alt="오타루 여행 풍경">
-                <figcaption>오타루<span lang="ja">小樽</span></figcaption>
             </figure>
         </div>
         <div>
             <figure><img src="/img/info/slider-event/kanazawa.png" alt="카나자와 여행 풍경">
-                <figcaption>카나자와<span lang="ja">金沢</span></figcaption>
             </figure>
         </div>
     </div>
