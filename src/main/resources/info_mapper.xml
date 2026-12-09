@@ -64,6 +64,8 @@
         from (
             select *
             from product
+            where p_ba_no in (2, 14, 28)
+            ORDER BY DBMS_RANDOM.VALUE
         )
         where rownum &lt;= 3
     </select>

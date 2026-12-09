@@ -197,7 +197,7 @@ public class InfoDAO {
         try {
             ss = MyBatis.connect();
 
-            List<InfoSADTO> randomSAs = ss.selectList("bo.getRandomSmallArea");
+            List<InfoSADTO> randomSAs = ss.selectList("bo.getRandomRestaurant");
             request.setAttribute("randomSA6", randomSAs);
 
         } catch (Exception e) {
