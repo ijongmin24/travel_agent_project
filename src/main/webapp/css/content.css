@@ -1,6 +1,12 @@
 @import url("tokens.css");
 
-.container > h1 { font: 600 clamp(34px, 4vw, 52px)/1.25 var(--display); margin: 0 0 28px; }
+.container >  h1 {
+    max-width: 1000px;
+    margin: 40px auto 25px;
+    font-size: 28px;
+    font-weight: 700;
+    color: #222;
+}
 .flex-box, .drop_down, .flex-box .search, .page, .pageNum { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .flex-box { margin-bottom: 24px; }
 .drop_down { margin-inline-start: auto; }
@@ -93,4 +99,28 @@
         width: 100%;
         margin-top: 4px;
     }
+}
+
+/* 좋아요 / 내 게시물 / 댓글 목록 공통 */
+.itinerary-list .content > .board {
+    display: grid !important;
+    grid-auto-flow: unset !important;
+    grid-auto-columns: unset !important;
+    align-items: center;
+}
+
+/* 좋아요 / 내 게시물 : 제목 + 작성 날짜 */
+.itinerary-list .content > .board:has(> div:nth-child(2):last-child) {
+    grid-template-columns: minmax(0, 1fr) 150px !important;
+}
+
+/* 댓글 : 게시글 제목 + 댓글 내용 + 작성 날짜 */
+.itinerary-list .content > .board:has(> div:nth-child(3):last-child) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) 150px !important;
+}
+
+/* 작성 날짜 오른쪽 정렬 */
+.itinerary-list .content > .board > div:last-child {
+    text-align: center !important;
+    justify-self: stretch;
 }

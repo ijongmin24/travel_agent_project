@@ -34,6 +34,34 @@
             </div>
         </c:forEach>
     </div>
+
+    <div class="page">
+        <c:choose>
+            <c:when test="${currentPage != 1}">
+                <button class="board-btn pn" type="button" onclick=
+                        "location.href='/mypage/schedule?p=${currentPage-1}'">이전</button>
+            </c:when>
+            <c:otherwise>
+                <button class="board-btn pn shake" type="button" disabled>이전</button>
+            </c:otherwise>
+        </c:choose>
+        <c:choose>
+            <c:when test="${currentPage != totalPage}">
+                <button class="board-btn pn" type="button" onclick=
+                        "location.href='/mypage/schedule?p=${currentPage + 1}'">다음</button>
+            </c:when>
+            <c:otherwise>
+                <button class="board-btn pn shake" type="button" disabled>다음</button>
+            </c:otherwise>
+        </c:choose>
+    </div>
+    <div class="pageNum">
+        <a href="/mypage/schedule?p=1"> 처음 </a>
+        <c:forEach begin="1" end="${totalPage}" var="i">
+            <a href="/mypage/schedule?p=${i}">${i}</a>
+        </c:forEach>
+        <a href="/mypage/schedule?p=${totalPage}"> 마지막 </a>
+    </div>
 </div>
 </body>
 </html>

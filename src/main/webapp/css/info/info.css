@@ -5,8 +5,8 @@
 .main-right h1 { font: 600 clamp(30px,2vw,46px)/1.25 var(--display); margin: 0 0 24px; }
 .main-right button { width: 100%; background: transparent; color: var(--ink); min-height: 52px; padding: 12px 4px; text-align: left; border: 0; border-bottom: 1px solid var(--rule); }
 .main-right button:hover { color: var(--indigo); text-decoration: underline; }
-.single-item, .single-item2 { display: grid; grid-template-columns: auto minmax(0,1fr) auto; align-items: center; gap: 8px; margin: 36px auto; }
-.slider img { width: 100%; height: clamp(180px,30vw,395px); object-fit: cover; }
+.single-item, .single-item2 { display: grid; grid-template-columns: auto minmax(0,1fr) auto; align-items: center; gap: 8px;}
+.slider img { width: 100%; object-fit: cover; }
 .single-item button, .single-item2 button { border: 0; background: white; color: var(--ink); min-height: 44px; }
 .specialty-product-recommend h1, .recommend-board h1 { font: 600 clamp(24px,3vw,38px)/1.35 var(--display); }
 .recommend { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 16px; }
@@ -58,11 +58,11 @@
 .product-card .product-Details > div:first-of-type { color: var(--indigo); font-weight: 700; }
 
 /* 인기 글 목록: 제목과 메타 정보를 분리해 작은 에디토리얼 리스트로 보이게 한다. */
-.info-mini-board { min-width: 0; padding: 0 0 4px; }
+.info-mini-board { min-width: 0; padding: 0 0 4px; margin-top: 25px }
 .info-mini-board #infoBoard-title {
-    margin: 0 0 18px;
+    margin: 0 0 48px;
     padding: 0 0 16px;
-    border-bottom: 1px solid var(--rule);
+    border-bottom: none;
     color: var(--ink);
     font: 600 clamp(26px, 3vw, 40px)/1.25 var(--display);
 }
