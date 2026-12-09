@@ -70,7 +70,8 @@ public class BoardDAO {
             ss = MyBatis.connect();
             request.setCharacterEncoding("UTF-8");
 
-            String saveRealPath = request.getServletContext().getRealPath("img/uploadImg");
+//            String saveRealPath = request.getServletContext().getRealPath("img/uploadImg");
+            String saveRealPath = "\\\\192.168.1.145\\uploads\\img\\uploadImg";
 
             if (saveRealPath == null) {
                 throw new Exception("이미지 저장 경로를 찾을 수 없습니다.");
