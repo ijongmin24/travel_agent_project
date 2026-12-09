@@ -26,7 +26,7 @@
 <%-- 가게 정보 --%>
 <div class="restaurant-regions">
     <c:forEach items="${viewRes}" var="sa" varStatus="st">
-        <div class="sa_names" data-jp-name="${sa.sa_jp_name}">${sa.sa_name}</div>
+        <div class="sa_names" data-jp-name="${sa.sa_jp_name}" data-index="${st.index}">${sa.sa_name}</div>
     </c:forEach>
 </div>
 <div class="restaurant-wrap"></div>
@@ -34,5 +34,6 @@
 
 </body>
 <script src="/js/config.js"></script>
+<script src="/js/info/restaurant_tl_data.js"></script>
 <script src="/js/info/temp2.js"></script>
 </html>
