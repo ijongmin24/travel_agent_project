@@ -23,6 +23,5 @@ public class RegisterC extends HttpServlet {
 
         UserDAO.register(req, res);
 
-        req.setAttribute("content", "/jsp/user/login.jsp");
     }
 }

@@ -16,7 +16,7 @@
             resultType="int">
         SELECT COUNT(*)
         FROM users
-        WHERE u_id = #{value}
+        WHERE u_id = #{value, jdbcType=VARCHAR}
     </select>
 
     <!-- 회원가입 -->

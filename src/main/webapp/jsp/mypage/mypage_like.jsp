@@ -40,7 +40,7 @@
             </c:when>
 
             <c:otherwise>
-                <div class="empty-message">
+                <div class="empty-message" style="margin-top: 20px; margin-left: 20px;">
                     좋아요 누른 게시물이 없습니다.
                 </div>
             </c:otherwise>

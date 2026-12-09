@@ -22,7 +22,6 @@
 <div class="banner-slider-wrapper">
     <button type="button" class="custom-prev" id="slide1-prev">❮</button>
     <div class="banner-slider">
-        <%--        forEach--%>
         <div><img src="img/info/slider-event/matsuyama.jpeg"></div>
         <div><img src="img/info/slider-event/nagasaki.jpeg"></div>
         <div><img src="img/info/slider-event/yakusima.jpeg"></div>
