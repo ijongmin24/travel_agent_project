@@ -4,6 +4,8 @@ import com.oreilly.servlet.multipart.*;
 import com.ta.travel_agent.MyBatis;
 import com.ta.travel_agent.board.BoardDTO;
 import com.ta.travel_agent.board.CommentsDTO;
+import com.ta.travel_agent.schedule.TravelDTO;
+import com.ta.travel_agent.schedule.spot.ScheduleDTO;
 import org.apache.ibatis.session.SqlSession;
 
 import javax.servlet.ServletException;
@@ -439,4 +441,42 @@ public class UserDAO {
         request.setAttribute("totalPage", totalPage);
         request.setAttribute("comments", items);
     }
+
+    public static void schedulePaging(int pageNum, HttpServletRequest request) {
+
+
+        List<TravelDTO> travels = (List<TravelDTO>) request.getAttribute("travels");
+        request.setAttribute("currentPage", pageNum);
+
+        int total = travels.size();
+        int cnt = 8;
+
+        int totalPage = (int) Math.ceil((double) total / cnt);
+
+        if (totalPage == 0) {
+            totalPage = 1;
+        }
+
+        if (pageNum > totalPage) {
+            pageNum = totalPage;
+        }
+
+        if (pageNum < 1) {
+            pageNum = 1;
+        }
+
+        int start = (pageNum - 1) * cnt;
+        int end = Math.min(start + cnt, total);
+
+        ArrayList<TravelDTO> items = new ArrayList<>();
+
+        for (int i = start; i < end; i++) {
+            items.add(travels.get(i));
+        }
+
+        request.setAttribute("currentPage", pageNum);
+        request.setAttribute("totalPage", totalPage);
+        request.setAttribute("travels", items);
+    }
+
 }

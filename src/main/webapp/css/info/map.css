@@ -52,7 +52,7 @@
         grid-row : span 2;
     }
 }
-.shikoku { grid-area: 11 / 4 / 13 / 6; grid-template-columns: repeat(2,1fr); --region-color: #f2e47b; }
+.shikoku { grid-area: 11 / 5 / 13 / 7; grid-template-columns: repeat(2,1fr); --region-color: #f2e47b; }
 .kyushu {
     grid-area: 8 / 1 / 11 / 4; grid-template-columns: repeat(3,1fr); grid-template-rows: repeat(3,1fr); --region-color: #b7b0dc;
     & > button:nth-child(7) {

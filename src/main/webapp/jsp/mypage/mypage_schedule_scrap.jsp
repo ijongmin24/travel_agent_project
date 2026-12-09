@@ -21,7 +21,7 @@
             <div>수정한 날짜</div>
         </div>
         <c:forEach items="${travels}" var="t">
-            <div class="board" style="display: flex; gap: 20px;" onclick="location.href='/schedule/detail?t_no='+${t.t_no}">
+            <div class="board" style="display: flex; gap: 20px;" onclick="location.href='/schedule/detail?t_no='${t.t_no}">
                 <div>${t.r_name}</div>
                 <div>${t.t_title}</div>
                 <div>${t.t_start_date}</div>
@@ -30,6 +30,34 @@
                 <div>${t.t_updated_date}</div>
             </div>
         </c:forEach>
+    </div>
+
+    <div class="page">
+        <c:choose>
+            <c:when test="${currentPage != 1}">
+                <button class="board-btn pn" type="button" onclick=
+                        "location.href='/mypage/schedule/scrap?p=${currentPage-1}'">이전</button>
+            </c:when>
+            <c:otherwise>
+                <button class="board-btn pn shake" type="button" disabled>이전</button>
+            </c:otherwise>
+        </c:choose>
+        <c:choose>
+            <c:when test="${currentPage != totalPage}">
+                <button class="board-btn pn" type="button" onclick=
+                        "location.href='/mypage/schedule/scrap?p=${currentPage + 1}'">다음</button>
+            </c:when>
+            <c:otherwise>
+                <button class="board-btn pn shake" type="button" disabled>다음</button>
+            </c:otherwise>
+        </c:choose>
+    </div>
+    <div class="pageNum">
+        <a href="/mypage/schedule/scrap?p=1"> 처음 </a>
+        <c:forEach begin="1" end="${totalPage}" var="i">
+            <a href="/mypage/schedule/scrap?p=${i}">${i}</a>
+        </c:forEach>
+        <a href="/mypage/schedule/scrap?p=${totalPage}"> 마지막 </a>
     </div>
 </div>
 </body>

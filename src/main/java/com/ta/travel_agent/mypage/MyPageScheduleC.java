@@ -15,8 +15,20 @@ import java.io.IOException;
 public class MyPageScheduleC extends HttpServlet {
 
     public void doGet(HttpServletRequest req, HttpServletResponse res) throws IOException, ServletException {
+        //       페이징
+        String p = req.getParameter("p");
 
+        int pageNum = 1;
+
+        if (p != null && !p.isEmpty()) {
+            pageNum = Integer.parseInt(p);
+        }
+
+        // 스케쥴 조회
         ScheduleDAO.getMyTravelList(req);
+
+        // 페이징 처리
+        UserDAO.schedulePaging(pageNum, req);
 
         req.setAttribute("content", "/jsp/mypage/mypage_schedule.jsp");
 

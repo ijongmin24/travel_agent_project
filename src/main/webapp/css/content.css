@@ -1,6 +1,12 @@
 @import url("tokens.css");
 
-.container > h1 { font: 600 clamp(34px, 4vw, 52px)/1.25 var(--display); margin: 0 0 28px; }
+.container >  h1 {
+    max-width: 1000px;
+    margin: 40px auto 25px;
+    font-size: 28px;
+    font-weight: 700;
+    color: #222;
+}
 .flex-box, .drop_down, .flex-box .search, .page, .pageNum { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .flex-box { margin-bottom: 24px; }
 .drop_down { margin-inline-start: auto; }
