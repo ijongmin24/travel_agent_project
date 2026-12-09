@@ -16,7 +16,7 @@ public class ScheduleOthersListC extends HttpServlet {
 
         ScheduleDAO.getOthersTravelList(req);
 
-        req.setAttribute("content", "/jsp/schedule/schedule_list.jsp");
+        req.setAttribute("content", "/jsp/schedule/schedule_otherList.jsp");
 
         req.getRequestDispatcher("/index.jsp").forward(req, res);
     }

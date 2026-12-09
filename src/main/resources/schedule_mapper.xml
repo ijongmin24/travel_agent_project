@@ -67,9 +67,10 @@
     </select>
 
     <select id="getOthersTravel" resultType="com.ta.travel_agent.schedule.TravelDTO">
-        select distinct t_no, R_NAME, t_title, t_img, t_start_date, t_end_date, t_created_date, t_updated_date
-        from TRAVEL, Schedule, schedule_place, spot, region
+        select distinct t_no, t_u_id, u_name, R_NAME, t_title, t_img, t_start_date, t_end_date, t_created_date, t_updated_date
+        from TRAVEL, Schedule, schedule_place, spot, region, users
         where S_T_NO = t_no
+        and t_u_id = u_id
         and S_p_s_no = s_no
         and S_P_SPOT_NO = SPOT_NO
         and r_no = T_R_NO

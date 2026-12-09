@@ -15,6 +15,7 @@ public class TravelDTO {
     private String t_r_no;
     private String r_name;
     private String t_u_id;
+    private String u_name;
     private String t_title;
     private String t_img;
     private Date t_start_date;
