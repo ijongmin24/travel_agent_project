@@ -18,9 +18,8 @@
         and board.b_no = board_like.B_NO(+)
         and board.b_status = 'Y'
         ORDER BY b_view+b_like DESC, b_created_date DESC
-<!--        ORDER BY NVL(b_like, 0) DESC, b_created_date DESC-->
         )
-        where rownum &lt;= 5
+        where rownum &lt;= 7
         <!--    수정할것 : 조회수 + 좋아요가 많은 게시물    -->
     </select>
     <!--  관광지 특산품 페이지  -->

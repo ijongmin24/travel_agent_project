@@ -20,23 +20,36 @@
             <div>만든 날짜</div>
             <div>수정한 날짜</div>
         </div>
-        <c:forEach items="${travels}" var="t">
-            <div class="board" style="display: flex; gap: 20px;" onclick="location.href='/schedule/detail?t_no='${t.t_no}">
-                <div>${t.r_name}</div>
-                <div>${t.t_title}</div>
-                <div>${t.t_start_date}</div>
-                <div>${t.t_end_date}</div>
-                <div>${t.t_created_date}</div>
-                <div>${t.t_updated_date}</div>
-            </div>
-        </c:forEach>
+        <c:choose>
+            <c:when test="${not empty travels}">
+                <c:forEach items="${travels}" var="t">
+                    <div class="board" style="display: flex; gap: 20px;"
+                         onclick="location.href='/schedule/detail?t_no='${t.t_no}">
+                        <div>${t.r_name}</div>
+                        <div>${t.t_title}</div>
+                        <div>${t.t_start_date}</div>
+                        <div>${t.t_end_date}</div>
+                        <div>${t.t_created_date}</div>
+                        <div>${t.t_updated_date}</div>
+                    </div>
+                </c:forEach>
+            </c:when>
+
+            <c:otherwise>
+                <div class="empty-message" style="margin-top: 20px; margin-left: 20px;">
+                    스크랩한 일정이 없습니다.
+                </div>
+            </c:otherwise>
+        </c:choose>
+
     </div>
 
     <div class="page">
         <c:choose>
             <c:when test="${currentPage != 1}">
                 <button class="board-btn pn" type="button" onclick=
-                        "location.href='/mypage/schedule/scrap?p=${currentPage-1}'">이전</button>
+                        "location.href='/mypage/schedule/scrap?p=${currentPage-1}'">이전
+                </button>
             </c:when>
             <c:otherwise>
                 <button class="board-btn pn shake" type="button" disabled>이전</button>
@@ -45,7 +58,8 @@
         <c:choose>
             <c:when test="${currentPage != totalPage}">
                 <button class="board-btn pn" type="button" onclick=
-                        "location.href='/mypage/schedule/scrap?p=${currentPage + 1}'">다음</button>
+                        "location.href='/mypage/schedule/scrap?p=${currentPage + 1}'">다음
+                </button>
             </c:when>
             <c:otherwise>
                 <button class="board-btn pn shake" type="button" disabled>다음</button>

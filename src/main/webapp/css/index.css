@@ -43,7 +43,7 @@ a { color: var(--indigo); text-underline-offset: .2em; }
 }
 .travel-app :where(h1,h2,h3,h4) { text-wrap: balance; }
 .travel-content > h1, .travel-home h1, .travel-home h2 {
-    font-family: var(--display); font-weight: 600; letter-spacing: -.035em; line-height: 1.23;
+    font-family: var(--display); font-weight: 600; letter-spacing: -.035em; line-height: 1.23; margin-top: 70px;
 }
 .travel-home { display: grid; grid-template-columns: minmax(0, 2fr) minmax(250px, 1fr); }
 .travel-home > * { min-width: 0; }
