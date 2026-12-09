@@ -45,7 +45,7 @@
             </c:when>
 
             <c:otherwise>
-                <div class="empty-message">
+                <div class="empty-message" style="margin-top: 20px; margin-left: 20px;">
                     작성한 댓글이 없습니다.
                 </div>
             </c:otherwise>

@@ -8,7 +8,7 @@
 <div class="login-container">
     <h1>회원가입</h1>
 
-    <form action="/register" method="post" enctype="multipart/form-data">
+    <form action="${pageContext.request.contextPath}/register" method="post">
 
         <label for="id">아이디</label>
         <input id="id" name="id" maxlength="15" required>
