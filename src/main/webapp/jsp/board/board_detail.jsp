@@ -42,7 +42,7 @@
 
                     <c:when test="${item.BC_TYPE eq 'IMAGE'}">
                         <img class="content_image"
-                             src="${pageContext.request.contextPath}${item.BC_CONTENT}"
+                             src="${pageContext.request.contextPath}/uploads${item.BC_CONTENT}"
                              alt="게시글 이미지">
                     </c:when>
                 </c:choose>

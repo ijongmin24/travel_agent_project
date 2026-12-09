@@ -34,7 +34,7 @@
     <c:forEach items="${top3}" var="t">
         <div class="schedule-item" onclick="location.href='/schedule/detail?t_no='+${t.t_no}">
             <div class="schedule-img">
-                <img src="/upload/schedule/${t.t_img}">
+                <img src="/uploads/upload/schedule/${t.t_img}">
             </div>
             <h3>${t.t_title}</h3>
             <div>${t.r_name}</div>
@@ -62,7 +62,7 @@
             <div onclick="location.href='/schedule/detail?t_no='+${t.t_no}">
                 <h1>${t.t_title}</h1>
                 <div class="schedule-img">
-                    <img src="/upload/schedule/${t.t_img}">
+                    <img src="/uploads/upload/schedule/${t.t_img}">
                 </div>
             </div>
         </c:forEach>

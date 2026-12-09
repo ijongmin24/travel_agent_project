@@ -141,7 +141,7 @@ $(function () {
                     }
                 } else {
                     const img = $("<img>").attr({
-                        src: res.img.url,
+                        src: "/uploads" + res.img.url,
                         alt: res.img.name
                     });
 

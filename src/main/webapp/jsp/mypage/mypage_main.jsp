@@ -11,7 +11,7 @@
         <div class="profile-image">
             <c:choose>
                 <c:when test="${not empty sessionScope.loginUser.u_img}">
-                    <img src="/img/uploadImg/${sessionScope.loginUser.u_img}"
+                    <img src="/uploads/img/uploadImg/${sessionScope.loginUser.u_img}"
                          alt="프로필 사진">
                 </c:when>
                 <c:otherwise>

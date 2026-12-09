@@ -20,8 +20,8 @@ import java.util.UUID;
 
 @WebServlet("/schedule/add/image")
 @MultipartConfig(
-        maxFileSize = 5 * 1024 * 1024,
-        maxRequestSize = 6 * 1024 * 1024
+        maxFileSize = 20 * 1024 * 1024,
+        maxRequestSize = 21 * 1024 * 1024
 )
 public class ScheduleAddImageC extends HttpServlet {
 
@@ -30,8 +30,9 @@ public class ScheduleAddImageC extends HttpServlet {
     @Override
     public void init() {
 
-        uploadPath = getServletContext()
-                .getRealPath("/upload/schedule");
+//        uploadPath = getServletContext()
+//                .getRealPath("/upload/schedule");
+        uploadPath = "\\\\192.168.1.145\\uploads\\upload\\schedule";
 
         File directory = new File(uploadPath);
 
