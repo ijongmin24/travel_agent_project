@@ -1,4 +1,4 @@
-@import url("../tokens.css");
+/*@import url("../tokens.css");*/
 
 .main-top { display: grid; grid-template-columns: minmax(0,1.8fr) minmax(210px,1fr); gap: clamp(20px,4vw,60px); align-items: center; }
 .main-top .page { margin: 0; min-width: 0; }
@@ -6,7 +6,7 @@
 .main-right button { width: 100%; background: transparent; color: var(--ink); min-height: 52px; padding: 12px 4px; text-align: left; border: 0; border-bottom: 1px solid var(--rule); }
 .main-right button:hover { color: var(--indigo); text-decoration: underline; }
 .single-item, .single-item2 { display: grid; grid-template-columns: auto minmax(0,1fr) auto; align-items: center; gap: 8px; margin: 36px auto; }
-.slider img { width: 100%; height: clamp(180px,30vw,395px); object-fit: cover; }
+.slider img { width: 100%; object-fit: cover; }
 .single-item button, .single-item2 button { border: 0; background: white; color: var(--ink); min-height: 44px; }
 .specialty-product-recommend h1, .recommend-board h1 { font: 600 clamp(24px,3vw,38px)/1.35 var(--display); }
 .recommend { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 16px; }
