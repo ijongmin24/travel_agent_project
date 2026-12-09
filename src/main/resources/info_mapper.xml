@@ -18,6 +18,7 @@
         and board.b_no = board_like.B_NO(+)
         and board.b_status = 'Y'
         ORDER BY b_view+b_like DESC, b_created_date DESC
+<!--        ORDER BY NVL(b_like, 0) DESC, b_created_date DESC-->
         )
         where rownum &lt;= 5
         <!--    수정할것 : 조회수 + 좋아요가 많은 게시물    -->
@@ -40,6 +41,7 @@
         from small_area, big_area
         where sa_ba_no = ba_no
         and ba_r_no = #{r_no}
+        order by sa_no
     </select>
     <!--  레스토랑 페이지  -->
     <select id="viewRes" resultType="com.ta.travel_agent.info.InfoRestaurantDTO">
