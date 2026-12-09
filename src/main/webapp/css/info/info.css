@@ -30,6 +30,7 @@
     .recommend { gap: 8px; }
     .area-info, .product-info { flex-direction: column; }
     .area-img, .product-info-img { width: 100%; }
+    .slider img { width: 100%; height: 100px; object-fit: cover; }
 }
 .restaurant-regions { display: flex; flex-wrap: wrap; gap: 8px; }
 .restaurant-regions .sa_names { margin: 0; font: 600 16px/1.5 var(--sans); padding: 8px 14px; background: white; border: 1px solid var(--rule); cursor: pointer; }
