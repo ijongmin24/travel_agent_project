@@ -108,8 +108,9 @@ public class SpotDAO {
 
             params.put("s_no", req.getParameter("s_no"));
             params.put("spot_no", req.getParameter("spot_no"));
+            params.put("s_p_no", req.getParameter("s_p_no"));
 
-//            System.out.println(params);
+            System.out.println(params);
 
             ss.getConnection()
                     .createStatement()

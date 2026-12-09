@@ -37,6 +37,8 @@ function addSpot() {
 function deleteSpot(){
     const s_no = $("#delete-spot-btn").data("s_no");
     const spot_no = $("#delete-spot-btn").data("spot_no");
+    const s_p_no = $("#delete-spot-btn").data("s_p_no");
+    console.log(s_no, spot_no, s_p_no);
     if (s_no === "" || s_no === null || s_no === undefined) {
         console.log("error : no s_no");
         return;
@@ -46,8 +48,9 @@ function deleteSpot(){
         url: '/spot/delete',
         method: 'POST',
         data: {
-            s_no: s_no,
-            spot_no : spot_no
+            s_no : s_no,
+            spot_no : spot_no,
+            s_p_no: s_p_no
         }
     }).done((res) => {
         console.log(res);
