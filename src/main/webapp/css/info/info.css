@@ -6,7 +6,7 @@
 .main-right button { width: 100%; background: transparent; color: var(--ink); min-height: 52px; padding: 12px 4px; text-align: left; border: 0; border-bottom: 1px solid var(--rule); }
 .main-right button:hover { color: var(--indigo); text-decoration: underline; }
 .single-item, .single-item2 { display: grid; grid-template-columns: auto minmax(0,1fr) auto; align-items: center; gap: 8px;}
-.slider img { width: 100%; object-fit: cover; }
+.slider img { width: 100%; height: 500px; object-fit: cover; }
 .single-item button, .single-item2 button { border: 0; background: white; color: var(--ink); min-height: 44px; }
 .specialty-product-recommend h1, .recommend-board h1 { font: 600 clamp(24px,3vw,38px)/1.35 var(--display); }
 .recommend { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 16px; }
@@ -37,7 +37,7 @@
 .restaurant-wrap > div { padding: 18px; background: white; }
 .restaurant-wrap img { display: block; max-width: 100%; margin-bottom: 12px; }
 .area-info .area-eng-name { flex: 0 1 34%; min-width: 0; }
-.area-info .area-eng-name img { display: block; width: 100%; }
+.area-info .area-eng-name img { display: block; width: 100%; height: 300px; }
 .travel-content > img { max-width: 100%; height: auto; }
 
 .restaurant-regions .sa_names:hover { border-color: var(--indigo); background: var(--mist); color: var(--indigo); }
