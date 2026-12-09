@@ -1,3 +1,5 @@
+// 가게 사진 가져오기
+
 document.querySelectorAll(".sa_names").forEach((element) => {
     element.addEventListener("click", (e) => {
         const sName = e.target.dataset.jpName;

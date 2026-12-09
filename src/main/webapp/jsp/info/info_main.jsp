@@ -21,13 +21,25 @@
 
 <%-- Main slider --%>
 <div class="single-item">
-<%--    <h1>현재 진행중인 이벤트 배너</h1>--%>
+    <%--    <h1>현재 진행중인 이벤트 배너</h1>--%>
     <button class="prev-btn">❮</button>
 
     <div class="slider eventslider">
-        <div><figure><img src="/img/info/slider-event/hachioji.png" alt="하치오지 여행 풍경"><figcaption>하치오지<span lang="ja">八王子</span></figcaption></figure></div>
-        <div><figure><img src="/img/info/slider-event/otaru.png" alt="오타루 여행 풍경"><figcaption>오타루<span lang="ja">小樽</span></figcaption></figure></div>
-        <div><figure><img src="/img/info/slider-event/kanazawa.png" alt="카나자와 여행 풍경"><figcaption>카나자와<span lang="ja">金沢</span></figcaption></figure></div>
+        <div>
+            <figure><img src="/img/info/slider-event/hachioji.png" alt="하치오지 여행 풍경">
+                <figcaption>하치오지<span lang="ja">八王子</span></figcaption>
+            </figure>
+        </div>
+        <div>
+            <figure><img src="/img/info/slider-event/otaru.png" alt="오타루 여행 풍경">
+                <figcaption>오타루<span lang="ja">小樽</span></figcaption>
+            </figure>
+        </div>
+        <div>
+            <figure><img src="/img/info/slider-event/kanazawa.png" alt="카나자와 여행 풍경">
+                <figcaption>카나자와<span lang="ja">金沢</span></figcaption>
+            </figure>
+        </div>
     </div>
 
     <button class="next-btn">❯</button>
@@ -55,7 +67,8 @@
 
             <div class="slider restaurant-slider">
                 <c:forEach items="${randomSA6}" var="sa">
-                    <div class="sa_names" data-jp-name="${sa.sa_jp_name}" data-sa_ba_no="${sa.sa_ba_no}">${sa.sa_name}</div>
+                    <div class="sa_names" data-jp-name="${sa.sa_jp_name}"
+                         data-sa_ba_no="${sa.sa_ba_no}">${sa.sa_name}</div>
                 </c:forEach>
             </div>
 
@@ -63,29 +76,30 @@
         </div>
     </div>
     <%-- 게시판 --%>
-    <div class="info-mini-board">
+        <div class="info-mini-board">
         <h1 id="infoBoard-title">여행자들의 인기 글</h1>
         <c:forEach items="${boards}" var="b">
-            <div class="info-mini-boards" onclick="location.href='/board/detail?b_no='+${b.b_no}">
-                <span class="mini-board-title">${b.b_title}</span>
-                <span class="mini-board-meta">
-                    <time><span class="mini-board-label">날짜</span><fmt:formatDate value="${b.b_created_date}" pattern="yyyy-MM-dd"/></time>
+                <div class="info-mini-boards" onclick="location.href='/board/detail?b_no='+${b.b_no}">
+                    <span class="mini-board-title">${b.b_title}</span>
+                    <span class="mini-board-meta">
+                    <time><span class="mini-board-label">날짜</span><fmt:formatDate value="${b.b_created_date}"
+                                                                                  pattern="yyyy-MM-dd"/></time>
                     <span class="mini-board-author"><span class="mini-board-label">유저</span>${b.u_name}</span>
                 </span>
+                </div>
+                </c:forEach>
             </div>
-        </c:forEach>
-    </div>
 </div>
 
-<!-- jQuery -->
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+            <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 
-<!-- Slick JS -->
-<script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <!-- Slick JS -->
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
 
-<%-- Main Slider JS --%>
-<script src="js/info/info_main.js"></script>
-<script src="/js/info/temp3.js"></script>
+    <%-- Main Slider JS --%>
+    <script src="js/info/info_main.js"></script>
+    <script src="/js/info/temp3.js"></script>
 
 </body>
 </html>
