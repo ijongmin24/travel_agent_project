@@ -64,7 +64,7 @@
 
             <div class="slider restaurant-slider">
                 <c:forEach items="${randomSA6}" var="sa">
-                    <div class="sa_names" data-jp-name="${sa.sa_jp_name}" data-sa_ba_no="${sa.sa_ba_no}" data-idx="${sa.sa_info}">${sa.sa_name}</div>
+                    <div class="sa_names" data-jp-name="${sa.sa_jp_name}" data-sa_ba_no="${sa.sa_ba_no}" data-sa_no="${sa.sa_no}">${sa.sa_name}</div>
                 </c:forEach>
             </div>
 
