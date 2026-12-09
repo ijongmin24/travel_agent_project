@@ -65,7 +65,7 @@
                                 <div class="editor-image"
                                      contenteditable="false"
                                      data-existing-image="${item.BC_CONTENT}">
-                                    <img src="${pageContext.request.contextPath}${item.BC_CONTENT}"
+                                    <img src="${pageContext.request.contextPath}/uploads${item.BC_CONTENT}"
                                          alt="게시글 이미지">
                                     <button type="button" class="delete-image">×</button>
                                 </div>
