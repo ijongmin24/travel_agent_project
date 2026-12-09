@@ -339,10 +339,11 @@
 
     <!-- 임시 -->
     <select id="getRandomSmallArea" resultType="com.ta.travel_agent.info.InfoSADTO">
-        select sa_no, SA_JP_NAME, SA_NAME, BA_R_NO as SA_BA_NO
-        from (select sa_no, SA_JP_NAME, SA_NAME, BA_R_NO
+        select sa_no, SA_JP_NAME, SA_NAME, BA_R_NO as SA_BA_NO, IDX-1 AS sa_info
+        from (select sa_no, SA_JP_NAME, SA_NAME, BA_R_NO, ROW_NUMBER() over (partition by BA_R_NO ORDER BY SA_NO) AS IDX
         from SMALL_AREA, BIG_AREA
-        Where SA_BA_NO = BA_NO)
+        Where SA_BA_NO = BA_NO
+        ORDER BY DBMS_RANDOM.VALUE)
         where rownum &lt;=6
     </select>
 

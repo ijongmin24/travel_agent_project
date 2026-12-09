@@ -67,8 +67,7 @@
 
             <div class="slider restaurant-slider">
                 <c:forEach items="${randomSA6}" var="sa">
-                    <div class="sa_names" data-jp-name="${sa.sa_jp_name}"
-                         data-sa_ba_no="${sa.sa_ba_no}">${sa.sa_name}</div>
+                    <div class="sa_names" data-jp-name="${sa.sa_jp_name}" data-sa_ba_no="${sa.sa_ba_no}" data-idx="${sa.sa_info}">${sa.sa_name}</div>
                 </c:forEach>
             </div>
 
@@ -97,9 +96,10 @@
     <!-- Slick JS -->
     <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
 
-    <%-- Main Slider JS --%>
-    <script src="js/info/info_main.js"></script>
-    <script src="/js/info/temp3.js"></script>
+<%-- Main Slider JS --%>
+<script src="/js/info/info_main.js"></script>
+<script src="/js/info/restaurant_tl_data.js"></script>
+<script src="/js/info/temp3.js"></script>
 
 </body>
 </html>
