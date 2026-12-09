@@ -30,9 +30,11 @@ function renderAddSpot(s_no, s_date) {
 
 async function handleViewPlace(dom) {
     // detail db에서 가져오기
+    console.log(dom);
 
     const s_date = $(dom).data("s_date");
     const s_no = $(dom).data("s_no");
+    const s_p_no = $(dom).data("s_p_no");
 
     const spot_no = $(dom).data("spot_no");
     const spot_name = $(dom).data("spot_name");
@@ -73,6 +75,8 @@ async function handleViewPlace(dom) {
     if( $("#delete-spot-btn") ){
         $("#delete-spot-btn").data("s_no", s_no );
         $("#delete-spot-btn").data("spot_no", spot_no );
+        $("#delete-spot-btn").data("s_p_no", s_p_no );
+        console.log(s_p_no)
         $("#delete-spot-btn").prop("disabled", false);
         $("#add-spot-btn").prop("disabled", true);
     }
@@ -205,6 +209,7 @@ function renderSpot(spots, s_no, s_date, routes) {
             <button class="route-point spot-item"
                 data-s_date="${s_date}"
                 data-s_no="${s_no}"
+                data-s_p_no="${v.s_p_no}"
                 data-spot_price="${v.s_p_price}"
                 data-spot_no="${v.spot_no}"
                 data-spot_name="${v.spot_name}"

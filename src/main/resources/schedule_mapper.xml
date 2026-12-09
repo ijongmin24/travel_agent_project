@@ -224,14 +224,12 @@
     <select id="getVisitOrder" resultType="java.lang.Integer">
         select s_p_visit_order
         from schedule_place
-        where s_p_s_no = #{s_no}
-            and s_p_spot_no = #{spot_no}
+        where s_p_no = #{s_p_no}
     </select>
 
     <delete id="deleteSchedulePlace">
         DELETE schedule_place
-        WHERE s_p_s_no = #{s_no}
-        AND s_p_spot_no = #{spot_no}
+        WHERE s_p_no = #{s_p_no}
     </delete>
 
     <update id="updateVisitOrderAfterDelete">
