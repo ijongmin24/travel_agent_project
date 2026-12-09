@@ -14,6 +14,7 @@
     <div class="content">
         <div class="board" style="display: flex; gap: 20px;">
             <div>지역</div>
+            <div>작성자</div>
             <div>제목</div>
             <div>시작일</div>
             <div>종료일</div>
@@ -26,6 +27,7 @@
                     <div class="board" style="display: flex; gap: 20px;"
                          onclick="location.href='/schedule/detail?t_no='${t.t_no}">
                         <div>${t.r_name}</div>
+                        <div>${t.u_name}</div>
                         <div>${t.t_title}</div>
                         <div>${t.t_start_date}</div>
                         <div>${t.t_end_date}</div>
