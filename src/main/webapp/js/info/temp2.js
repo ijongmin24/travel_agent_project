@@ -32,15 +32,7 @@ document.querySelectorAll(".sa_names").forEach((element) => {
 
             renderRes(translated);
 
-            // json_data.push( data.results.shop.map( (v) => {
-            //     return {
-            //         name : v.name,
-            //         address : v.address,
-            //         access : v.access,
-            //     }
-            // }) );
-            //
-            // console.log(json_data);
+
         })
     })
 })
