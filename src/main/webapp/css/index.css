@@ -74,7 +74,7 @@ a { color: var(--indigo); text-underline-offset: .2em; }
 .search-filter :is(button,select) { border: 0; padding: 10px 14px; min-height: 46px; border-radius: 3px; background: white; color: var(--ink); }
 .search-filter button { background: #d2e4e5; font-weight: 700; }
 .travel-home h2 { margin: clamp(40px, 5vw, 76px) 0 20px; font-size: clamp(28px, 3vw, 40px); }
-.schedule { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 16px 28px; }
+.schedule { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 16px 28px; text-align: center;}
 .schedule-item { min-width: 0; }
 .schedule .schedule-item:first-child { grid-row: span 2; }
 .schedule .schedule-item:only-child { grid-column: 1 / -1; }
