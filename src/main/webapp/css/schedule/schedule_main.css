@@ -9,7 +9,7 @@
 .banner-slider-wrapper > button { position: absolute; bottom: 18px; }
 .banner-slider-wrapper .custom-next { right: 16px; }
 .banner-slider-wrapper .custom-prev { right: 64px; }
-.top3-schedule { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 20px; }
+.top3-schedule { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; }
 .top3-schedule img { aspect-ratio: 1.55; }
 .top3-schedule .schedule-item > div:not(.schedule-img) { color: var(--muted); font-size: 14px; }
 .recommend-slider h1 { font-size: clamp(16px,2vw,24px); }
