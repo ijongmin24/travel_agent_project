@@ -95,6 +95,46 @@
     ORDER BY bl.B_L_CREATED_DATE DESC
     </select>
 
+    <insert id="insertImage">
+        INSERT INTO IMAGE_FILE (
+        IMG_NAME,
+        IMG_TYPE,
+        IMG_DATA
+        ) VALUES (
+        #{name},
+        #{type},
+        #{data, jdbcType=BLOB}
+        )
+    </insert>
+
+    <resultMap id="imageResultMap"
+               type="com.ta.travel_agent.image.ImageDTO">
+
+        <id column="IMG_NAME"
+            property="name"/>
+
+        <result column="IMG_TYPE"
+                property="contentType"/>
+
+        <result column="IMG_DATA"
+                property="data"
+                jdbcType="BLOB"
+                typeHandler="org.apache.ibatis.type.ByteArrayTypeHandler"/>
+
+    </resultMap>
+
+    <select id="getImage"
+            parameterType="string"
+            resultMap="imageResultMap">
+
+        SELECT IMG_NAME,
+        IMG_TYPE,
+        IMG_DATA
+        FROM IMAGE_FILE
+        WHERE IMG_NAME = #{name}
+
+    </select>
+
 </mapper>
 
 

@@ -141,7 +141,9 @@ $(function () {
                     }
                 } else {
                     const img = $("<img>").attr({
-                        src: "/uploads" + res.img.url,
+                        // 서버가 반환한 context path 포함 URL을 그대로 사용한다.
+                        // 임의로 /uploads를 덧붙이면 배포 context에 따라 중복 경로가 된다.
+                        src: res.img.url,
                         alt: res.img.name
                     });
 
