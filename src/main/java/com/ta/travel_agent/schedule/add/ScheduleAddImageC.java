@@ -1,5 +1,8 @@
 package com.ta.travel_agent.schedule.add;
 
+import com.google.gson.Gson;
+import com.ta.travel_agent.image.ImageDAO;
+import com.ta.travel_agent.image.ImageStorage;
 import com.ta.travel_agent.MyBatis;
 import org.apache.ibatis.session.SqlSession;
 
@@ -10,36 +13,22 @@ import javax.servlet.http.HttpServlet;
 import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
 import javax.servlet.http.Part;
-import java.io.File;
+
 import java.io.IOException;
-import java.nio.file.Paths;
-import java.util.Arrays;
+import java.io.InputStream;
+import java.net.URLEncoder;
 import java.util.HashMap;
 import java.util.Map;
-import java.util.UUID;
+import java.util.Collections;
+
+// ImageDAO는 실제 패키지 경로에 맞게 import
 
 @WebServlet("/schedule/add/image")
 @MultipartConfig(
-        maxFileSize = 20 * 1024 * 1024,
-        maxRequestSize = 21 * 1024 * 1024
+        maxFileSize = 5 * 1024 * 1024,
+        maxRequestSize = 6 * 1024 * 1024
 )
 public class ScheduleAddImageC extends HttpServlet {
-
-    private String uploadPath;
-
-    @Override
-    public void init() {
-
-//        uploadPath = getServletContext()
-//                .getRealPath("/upload/schedule");
-        uploadPath = "\\\\192.168.1.145\\uploads\\upload\\schedule";
-
-        File directory = new File(uploadPath);
-
-        if (!directory.exists()) {
-            directory.mkdirs();
-        }
-    }
 
     // 이미지 업로드
     @Override
@@ -62,67 +51,99 @@ public class ScheduleAddImageC extends HttpServlet {
                 return;
             }
 
-            String contentType = part.getContentType();
+            String t_no = request.getParameter("t_no");
 
-            if (contentType == null ||
-                    !contentType.startsWith("image/")) {
+            if (t_no == null || t_no.trim().isEmpty()) {
+                response.sendError(400, "여행 번호가 없습니다.");
+                return;
+            }
+
+            String contentType = ImageStorage.normalizeContentType(part.getContentType());
+
+            if (!ImageStorage.isAllowedContentType(contentType)) {
                 response.sendError(400, "이미지 파일만 가능합니다.");
                 return;
             }
 
-            String originalName = Paths.get(
-                    part.getSubmittedFileName()
-            ).getFileName().toString();
-
-            String extension = originalName.contains(".")
-                    ? originalName.substring(
-                    originalName.lastIndexOf(".")
-            ).toLowerCase()
-                    : "";
+            // 기존 파일명 추출 (Windows, Mac 경로 대응)
+            String originalName = ImageStorage.safeOriginalName(part.getSubmittedFileName());
+            String extension = ImageStorage.extensionOf(originalName);
 
             // 허용 확장자 확인
-            if (!Arrays.asList(".jpg", ".jpeg", ".png", ".gif", ".webp")
-                    .contains(extension)) {
-                response.sendError(400, "지원하지 않는 이미지 형식입니다.");
+            if (extension.isEmpty()) {
+                response.sendError(
+                        400, "지원하지 않는 이미지 형식입니다."
+                );
                 return;
             }
 
-            String savedName = UUID.randomUUID() + extension;
-
-            File file = new File(uploadPath, savedName);
-
-            part.write(file.getAbsolutePath());
-
-            String imageUrl = request.getContextPath()
-                    + "/upload/schedule/" + savedName;
-
             ss = MyBatis.connect();
 
+            String savedName = ImageStorage.createStoredName(originalName);
+
+            // Oracle BLOB에 이미지 저장
+            try (InputStream input = part.getInputStream()) {
+
+                ImageDAO.save(
+                        ss,
+                        savedName,
+                        contentType,
+                        input
+                );
+            }
+
+            // 이미지 조회 URL
+            String imageUrl = request.getContextPath()
+                    + "/api/image?name="
+                    + URLEncoder.encode(savedName, "UTF-8");
+
+            // 기존 여행 테이블에 이미지 이름 저장
             Map<String, Object> params = new HashMap<>();
-            params.put("t_no", request.getParameter("t_no"));
+
+            params.put("t_no", t_no);
             params.put("savedName", savedName);
 
             int row = ss.update("bo.updateTravelImage", params);
 
-            if(row == 1){
-                ss.commit();
+            if (row != 1) {
+                throw new Exception("여행 이미지 등록 실패");
             }
 
-            response.getWriter().write(
-                    "{\"name\":\"" + savedName +
-                            "\",\"url\":\"" + imageUrl + "\"}"
-            );
+            // 이미지 저장 및 여행 정보 수정 일괄 커밋
+            ss.commit();
 
+            // 응답 JSON
+            Map<String, Object> result = new HashMap<>();
+
+            result.put("name", savedName);
+            result.put("url", imageUrl);
+
+            response.getWriter().write(new Gson().toJson(result));
 
         } catch (Exception e) {
+
             e.printStackTrace();
+
+            if (ss != null) {
+                ss.rollback();
+            }
+
+            if (!response.isCommitted()) {
+                response.setStatus(HttpServletResponse.SC_INTERNAL_SERVER_ERROR);
+                response.getWriter().write(new Gson().toJson(
+                        Collections.singletonMap("error", "이미지 업로드에 실패했습니다.")));
+            }
+
         } finally {
-            ss.close();
+
+            if (ss != null) {
+                ss.close();
+            }
         }
     }
 
 
-    // 이미지 목록 조회
+    // 이미지 조회
     @Override
     protected void doGet(
             HttpServletRequest request,
@@ -135,30 +156,40 @@ public class ScheduleAddImageC extends HttpServlet {
 
         try (SqlSession ss = MyBatis.connect()) {
 
-            String name = ss.selectOne("bo.getTravelImage", t_no);
+            String name = ss.selectOne(
+                    "bo.getTravelImage",
+                    t_no
+            );
 
-            StringBuilder json = new StringBuilder("{");
+            Map<String, Object> result = new HashMap<>();
 
-            json.append("\"t_no\":\"").append(t_no).append("\"");
+            result.put("t_no", t_no);
 
             if (name != null && !name.isEmpty()) {
 
                 String url = request.getContextPath()
-                        + "/upload/schedule/" + name;
+                        + "/api/image?name="
+                        + URLEncoder.encode(name, "UTF-8");
 
-                json.append(",\"img\":{");
-                json.append("\"name\":\"").append(name).append("\",");
-                json.append("\"url\":\"").append(url).append("\"");
-                json.append("}");
+                Map<String, Object> img = new HashMap<>();
+
+                img.put("name", name);
+                img.put("url", url);
+
+                result.put("img", img);
             }
 
-            json.append("}");
-
-            response.getWriter().write(json.toString());
+            response.getWriter().write(
+                    new Gson().toJson(result)
+            );
 
         } catch (Exception e) {
+
             e.printStackTrace();
-            response.setStatus(HttpServletResponse.SC_INTERNAL_SERVER_ERROR);
+
+            response.setStatus(
+                    HttpServletResponse.SC_INTERNAL_SERVER_ERROR
+            );
         }
     }
 }

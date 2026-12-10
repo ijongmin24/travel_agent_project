@@ -77,7 +77,7 @@
             <div style="display: flex; align-items: center; justify-content: center; gap: 16px">
                 <button id="add-spot-btn" data-s_no="" onclick="addSpot()" disabled>등록</button>
                 <button id="update-spot-btn" data-s_no="" data-spot_no="" onclick="updateSpot()" disabled>수정</button>
-                <button id="delete-spot-btn" data-s_no="" data-spot_no="" data-spot_visit_order=""
+                <button id="delete-spot-btn" data-s_no="" data-spot_no="" data-spot_visit_order="" data-s_p_no=""
                         onclick="deleteSpot()" disabled>삭제
                 </button>
             </div>

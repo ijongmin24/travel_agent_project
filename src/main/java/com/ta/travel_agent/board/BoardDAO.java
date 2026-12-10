@@ -4,8 +4,12 @@ import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
 import com.google.gson.Gson;
 import com.google.gson.reflect.TypeToken;
+
+import java.io.InputStream;
 import java.lang.reflect.Type;
 import com.oreilly.servlet.multipart.*;
+import com.ta.travel_agent.image.ImageDAO;
+import com.ta.travel_agent.image.ImageStorage;
 import com.ta.travel_agent.MyBatis;
 import org.apache.ibatis.session.SqlSession;
 import com.ta.travel_agent.user.UserDTO;
@@ -62,34 +66,27 @@ public class BoardDAO {
     }
 
     public static int add(HttpServletRequest request) {
-        SqlSession ss = null;
 
-        List<File> savedFiles = new ArrayList<>();
+        SqlSession ss = null;
 
         try {
             ss = MyBatis.connect();
             request.setCharacterEncoding("UTF-8");
 
-//            String saveRealPath = request.getServletContext().getRealPath("img/uploadImg");
-            String saveRealPath = "\\\\192.168.1.145\\uploads\\img\\uploadImg";
+            // 로그인 확인
+            UserDTO user = UserDAO.getUserInfo(request);
 
-            if (saveRealPath == null) {
-                throw new Exception("이미지 저장 경로를 찾을 수 없습니다.");
+            if (user == null) {
+                throw new Exception("로그인이 필요합니다.");
             }
 
-            File saveDir = new File(saveRealPath);
-
-            if (!saveDir.exists() && !saveDir.mkdirs()) {
-                throw new Exception("이미지 저장 폴더 생성 실패");
-            }
+            // 게시글 번호 미리 생성
+            int b_no = ss.selectOne("jmqqq.getBoardNo");
 
             Map<String, String> params = new HashMap<>();
 
             // 업로드된 이미지 경로 목록
             List<String> imagePaths = new ArrayList<>();
-
-            // 본문 JSON
-            String contentJson = null;
 
             MultipartParser mr = new MultipartParser(
                     request,
@@ -122,48 +119,52 @@ public class BoardDAO {
                         continue;
                     }
 
-                    String contentType = filePart.getContentType();
+                    String contentType = ImageStorage.normalizeContentType(filePart.getContentType());
 
-                    if (contentType == null || !contentType.startsWith("image/")) {
-                        throw new Exception("이미지 파일만 업로드할 수 있습니다.");
+                    if (!ImageStorage.isAllowedContentType(contentType)) {
+                        throw new Exception(
+                                "이미지 파일만 업로드할 수 있습니다."
+                        );
                     }
 
-                    filePart.setRenamePolicy(new DefaultFileRenamePolicy());
-                    filePart.writeTo(saveDir);
+                    String originalName = ImageStorage.safeOriginalName(filePart.getFileName());
+                    if (ImageStorage.extensionOf(originalName).isEmpty()) {
+                        throw new Exception("지원하지 않는 이미지 형식입니다.");
+                    }
+                    String savedName = ImageStorage.createStoredName(originalName);
 
-                    String fileName = filePart.getFileName();
+                    // Oracle DB에 이미지 BLOB 저장
+                    try (InputStream input = filePart.getInputStream()) {
 
-                    savedFiles.add(new File(saveDir, fileName));
+                        ImageDAO.save(
+                                ss,
+                                savedName,
+                                contentType,
+                                input
+                        );
+                    }
 
-                    imagePaths.add("/img/uploadImg/" + fileName);
+                    // 이미지 조회 URL 저장
+                    imagePaths.add("/api/image?name=" + savedName);
                 }
             }
 
-            // MultipartParser가 읽은 파라미터 확인
+            // 전송된 파라미터 확인
             System.out.println("===== 전송된 파라미터 확인 =====");
 
             for (String key : params.keySet()) {
                 System.out.println(key + " = " + params.get(key));
             }
 
-            contentJson = params.get("contentData");
+            String contentJson = params.get("contentData");
 
             System.out.println("===== contentData 확인 =====");
             System.out.println("contentJson = " + contentJson);
 
-            // 게시글 번호
-            int b_no = ss.selectOne("jmqqq.getBoardNo");
-
+            // 게시글 기본 정보 설정
             params.put("b_no", String.valueOf(b_no));
             params.put("b_view", "0");
             params.put("b_status", "Y");
-
-            UserDTO user = UserDAO.getUserInfo(request);
-
-            if (user == null) {
-                throw new Exception("로그인이 필요합니다.");
-            }
-
             params.put("b_u_id", user.getU_id());
             params.put("b_region_no", params.get("b_region"));
             params.put("b_cg_no", params.get("b_category"));
@@ -172,19 +173,23 @@ public class BoardDAO {
                 throw new Exception("본문 데이터가 없습니다.");
             }
 
-// JSON 파싱
+            // JSON 파싱
             Gson gson = new Gson();
 
-            Type listType = new TypeToken<List<Map<String, Object>>>() {}.getType();
+            Type listType = new TypeToken<
+                    List<Map<String, Object>>
+                    >() {}.getType();
 
             List<Map<String, Object>> contentList =
                     gson.fromJson(contentJson, listType);
 
-// 기존 BOARD 테이블의 B_CONTENT에 넣을 텍스트 추출
+            // 기존 BOARD 테이블의 B_CONTENT에 넣을 텍스트 추출
             StringBuilder bContent = new StringBuilder();
 
             for (Map<String, Object> content : contentList) {
+
                 if ("TEXT".equals(content.get("type"))) {
+
                     String text = (String) content.get("content");
 
                     if (text != null) {
@@ -202,8 +207,9 @@ public class BoardDAO {
                 throw new Exception("게시글 등록 실패");
             }
 
-            // 기존 image 테이블에도 이미지 저장
+            // 기존 IMAGE 테이블에도 이미지 URL 저장
             for (int i = 0; i < imagePaths.size(); i++) {
+
                 BoardImgDTO img = new BoardImgDTO();
 
                 img.setI_b_no(b_no);
@@ -232,7 +238,8 @@ public class BoardDAO {
 
                 } else if ("IMAGE".equals(type)) {
 
-                    int fileIndex = ((Number) content.get("fileIndex")).intValue();
+                    int fileIndex = ((Number) content.get("fileIndex"))
+                            .intValue();
 
                     if (fileIndex < 0 || fileIndex >= imagePaths.size()) {
                         throw new Exception("잘못된 이미지 번호입니다.");
@@ -247,6 +254,7 @@ public class BoardDAO {
                 ss.insert("jmqqq.addBoardContent", data);
             }
 
+            // 게시글 및 이미지 일괄 커밋
             ss.commit();
 
             System.out.println("게시글 등록 성공");
@@ -255,19 +263,15 @@ public class BoardDAO {
             return b_no;
 
         } catch (Exception e) {
+
             e.printStackTrace();
 
             if (ss != null) {
                 ss.rollback();
             }
 
-            for (File file : savedFiles) {
-                if (file.exists()) {
-                    file.delete();
-                }
-            }
-
         } finally {
+
             if (ss != null) {
                 ss.close();
             }
@@ -556,23 +560,20 @@ public class BoardDAO {
 
                     if ("b_file".equals(filePart.getName())) {
 
-                        String fileName = filePart.getFileName();
+                        String originalName = ImageStorage.safeOriginalName(filePart.getFileName());
 
-                        if (fileName == null || fileName.trim().isEmpty()) {
+                        if (originalName.isEmpty()) {
                             continue;
                         }
 
                         String contentType = filePart.getContentType();
 
-                        if (contentType == null ||
-                                !contentType.startsWith("image/")) {
+                        if (!ImageStorage.isAllowedContentType(contentType)
+                                || ImageStorage.extensionOf(originalName).isEmpty()) {
                             throw new Exception("이미지 파일만 업로드할 수 있습니다.");
                         }
 
-                        filePart.setRenamePolicy(new DefaultFileRenamePolicy());
-
-                        fileName = filePart.getFileName();
-
+                        String fileName = ImageStorage.createStoredName(originalName);
                         File savedFile = new File(saveDir, fileName);
                         filePart.writeTo(savedFile);
 
