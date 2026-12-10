@@ -947,7 +947,7 @@ button {
 }
 
 .itinerary-layout { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: clamp(12px,2vw,32px); margin-top: 24px; align-items: start; }
-.itinerary-layout #all-spot-list { width: 100%; min-height: 240px; height: min(76vh,900px); background: var(--mist); }
+.itinerary-layout #all-spot-list { width: 100%; min-height: 240px; background: var(--mist); }
 .itinerary-layout .map-wrapper { width: 100%; min-width: 0; max-width: none; background: white; }
 .itinerary-layout .map-wrapper > div { max-width: 100%; width: 100%; }
 .itinerary-layout .itinerary-map { width: 100%; height: clamp(220px,30vw,400px); background: var(--mist); }

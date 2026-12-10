@@ -280,13 +280,6 @@ function getSpots() {
                     </div>
         
                     ${renderAddSpot(v.s_no, formatDate(v.s_date))}
-        
-                    <div class="route-line"></div>
-        
-                    <button class="route-point end" id="dest">
-                        <span class="point-icon">E</span>
-                        <span>${last_spot} → ${first_spot}</span>
-                    </button>
                 </div>
                 `);
         })
