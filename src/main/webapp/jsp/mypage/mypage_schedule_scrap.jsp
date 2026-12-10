@@ -25,7 +25,7 @@
             <c:when test="${not empty travels}">
                 <c:forEach items="${travels}" var="t">
                     <div class="board" style="display: flex; gap: 20px;"
-                         onclick="location.href='/schedule/detail?t_no='${t.t_no}">
+                         onclick="location.href='/schedule/detail?t_no=${t.t_no}'">
                         <div>${t.r_name}</div>
                         <div>${t.u_name}</div>
                         <div>${t.t_title}</div>
