@@ -1,11 +1,11 @@
 package com.ta.travel_agent.user;
 
 import com.oreilly.servlet.multipart.*;
+import com.ta.travel_agent.image.ImageStorage;
 import com.ta.travel_agent.MyBatis;
 import com.ta.travel_agent.board.BoardDTO;
 import com.ta.travel_agent.board.CommentsDTO;
 import com.ta.travel_agent.schedule.TravelDTO;
-import com.ta.travel_agent.schedule.spot.ScheduleDTO;
 import org.apache.ibatis.session.SqlSession;
 
 import javax.servlet.ServletException;
@@ -216,42 +216,18 @@ public class UserDAO {
                         continue;
                     }
 
-                    String contentType = filePart.getContentType();
+                    String contentType = ImageStorage.normalizeContentType(filePart.getContentType());
 
-                    if (contentType == null || !contentType.startsWith("image/")) {
+                    String originalName = ImageStorage.safeOriginalName(filePart.getFileName());
+                    if (!ImageStorage.isAllowedContentType(contentType)
+                            || ImageStorage.extensionOf(originalName).isEmpty()) {
                         throw new Exception("이미지 파일만 업로드할 수 있습니다.");
                     }
 
-                    // 파일명 중복 방지
-                    filePart.setRenamePolicy(new DefaultFileRenamePolicy());
-
-                    filePart.writeTo(saveDir);
-
-                    String fileName = filePart.getFileName();
-
-                    File uploadedFile = new File(saveDir, fileName);
-
-                    // DB에 저장할 파일명을 짧게 생성
-                    String extension = "";
-
-                    int dot = fileName.lastIndexOf(".");
-
-                    if (dot >= 0) {
-                        extension = fileName.substring(dot).toLowerCase();
-                    }
-
-                    String newFileName =
-                            UUID.randomUUID().toString().replace("-", "").substring(0, 12)
-                                    + extension;
-
-                    savedFile = new File(saveDir, newFileName);
-
-                    if (!uploadedFile.renameTo(savedFile)) {
-                        uploadedFile.delete();
-                        throw new Exception("프로필 사진 저장 실패");
-                    }
-
-                    newImg = newFileName;
+                    String fileName = ImageStorage.createStoredName(originalName);
+                    savedFile = new File(saveDir, fileName);
+                    filePart.writeTo(savedFile);
+                    newImg = fileName;
                 }
             }
 

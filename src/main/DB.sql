@@ -482,3 +482,10 @@ CREATE SEQUENCE BOARD_CONTENT_SEQ
     NOCACHE;
 
 select * from BOARD_CONTENT;
+
+CREATE TABLE IMAGE_FILE (
+                            IMG_NAME VARCHAR2(255) PRIMARY KEY,
+                            IMG_TYPE VARCHAR2(100) NOT NULL,
+                            IMG_DATA BLOB NOT NULL,
+                            IMG_CREATED_AT DATE DEFAULT SYSDATE
+);
